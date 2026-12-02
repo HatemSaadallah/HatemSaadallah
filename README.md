@@ -20,6 +20,33 @@
 <table>
   <tr>
     <td width="55%" valign="top">
+      <h4>🧪 <a href="https://github.com/HatemSaadallah/hlab">hlab: a checked studio for AI research agents</a></h4>
+      <p><sub>AI Research Agents · Reproducibility · Desktop Studio</sub></p>
+      <p>
+        A cross-platform desktop studio where coding agents (<strong>Claude Code</strong>, <strong>Codex</strong>, and <strong>AGY</strong>) plan and run AI research studies, and every result is checked before it counts. Studies run as approved dependency graphs with mechanical gates, run fingerprinting, anti-cherry-picking checks, and an independent read-only checker agent.
+      </p>
+      <p>
+        <strong>Built for real compute:</strong> runs locally, over SSH, on Slurm clusters (with per-target VPNs and job-limit queuing), or on Hugging Face Jobs with spending caps — and exports verified claims directly to LaTeX macros and reproducibility archives.
+      </p>
+      <p>
+        <em>Rust · Tauri 2 · Svelte 5 · TypeScript · MCP · Slurm · Hugging Face · Linux / macOS / Windows</em>
+      </p>
+      <p>
+        <a href="https://github.com/HatemSaadallah/hlab">📦 Repo</a> &nbsp;·&nbsp;
+        <a href="https://github.com/HatemSaadallah/hlab/releases">⬇️ Releases</a>
+      </p>
+    </td>
+    <td width="45%" valign="top">
+      <a href="https://github.com/HatemSaadallah/hlab">
+        <img src="https://raw.githubusercontent.com/HatemSaadallah/hlab/main/docs/images/workflow.png" alt="hlab: workflow graph, live substep, and project chat" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="55%" valign="top">
       <h4>👁️ <a href="https://github.com/HatemSaadallah/aemon">aemon: a strategy-investigation agent</a></h4>
       <p><sub>LLM Agents · Agentic Fine-tuning · Evaluation</sub></p>
       <p>
