@@ -157,63 +157,59 @@
 
 ### 🛠️ Tech stack
 
-**Machine Learning & Deep Learning**
+**Machine Learning & AI**
 
 <p align="left">
-  <a href="https://pytorch.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pytorch-colored.svg" width="36" height="36" alt="PyTorch" /></a>
-  <a href="https://scikit-learn.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/scikit-learn/scikit-learn-icon.svg" width="36" height="36" alt="scikit-learn" /></a>
-  <a href="https://numpy.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/numpy-colored.svg" width="36" height="36" alt="NumPy" /></a>
-  <a href="https://huggingface.co/" target="_blank"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="36" height="36" alt="Hugging Face" /></a>
-  <a href="https://onnx.ai/" target="_blank"><img src="https://www.vectorlogo.zone/logos/onnxai/onnxai-icon.svg" width="36" height="36" alt="ONNX" /></a>
+  <a href="https://pytorch.org/" target="_blank"><img src="https://img.shields.io/badge/PyTorch-1c1917?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" /></a>
+  <a href="https://scikit-learn.org/" target="_blank"><img src="https://img.shields.io/badge/scikit--learn-1c1917?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" /></a>
+  <a href="https://numpy.org/" target="_blank"><img src="https://img.shields.io/badge/NumPy-1c1917?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy" /></a>
+  <a href="https://huggingface.co/" target="_blank"><img src="https://img.shields.io/badge/Hugging%20Face-1c1917?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" /></a>
+  <a href="https://onnx.ai/" target="_blank"><img src="https://img.shields.io/badge/ONNX-1c1917?style=for-the-badge&logo=onnx&logoColor=FFFFFF" alt="ONNX" /></a>
 </p>
 
 **Languages**
 
 <p align="left">
-  <a href="https://www.python.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a>
-  <a href="https://docs.microsoft.com/en-us/cpp/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a>
+  <a href="https://www.python.org/" target="_blank"><img src="https://img.shields.io/badge/Python-1c1917?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" /></a>
+  <a href="https://www.rust-lang.org/" target="_blank"><img src="https://img.shields.io/badge/Rust-1c1917?style=for-the-badge&logo=rust&logoColor=DEA584" alt="Rust" /></a>
+  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://img.shields.io/badge/TypeScript-1c1917?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" /></a>
+  <a href="https://isocpp.org/" target="_blank"><img src="https://img.shields.io/badge/C%2B%2B-1c1917?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" /></a>
 </p>
 
 **Backend & Infrastructure**
 
 <p align="left">
-  <a href="https://docs.nestjs.com/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg" width="36" height="36" alt="NestJS" /></a>
-  <a href="https://www.postgresql.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a>
-  <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a>
-  <a href="https://aws.amazon.com/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored_1.svg" width="36" height="36" alt="AWS" /></a>
+  <a href="https://nestjs.com/" target="_blank"><img src="https://img.shields.io/badge/NestJS-1c1917?style=for-the-badge&logo=nestjs&logoColor=E0234E" alt="NestJS" /></a>
+  <a href="https://www.postgresql.org/" target="_blank"><img src="https://img.shields.io/badge/PostgreSQL-1c1917?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /></a>
+  <a href="https://www.docker.com/" target="_blank"><img src="https://img.shields.io/badge/Docker-1c1917?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" /></a>
+  <a href="https://aws.amazon.com/" target="_blank"><img src="https://img.shields.io/badge/AWS-1c1917?style=for-the-badge&logo=icloud&logoColor=FF9900" alt="AWS" /></a>
+  <a href="https://www.kernel.org/" target="_blank"><img src="https://img.shields.io/badge/Linux-1c1917?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" /></a>
 </p>
 
-**Frontend**
+**Desktop & Frontend**
 
 <p align="left">
-  <a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
+  <a href="https://tauri.app/" target="_blank"><img src="https://img.shields.io/badge/Tauri-1c1917?style=for-the-badge&logo=tauri&logoColor=24C8DB" alt="Tauri" /></a>
+  <a href="https://svelte.dev/" target="_blank"><img src="https://img.shields.io/badge/Svelte-1c1917?style=for-the-badge&logo=svelte&logoColor=FF3E00" alt="Svelte" /></a>
+  <a href="https://react.dev/" target="_blank"><img src="https://img.shields.io/badge/React-1c1917?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /></a>
 </p>
 
 ---
 
 ### 🎯 What I'm working on
 
-- 🕵️ **LLM agents and agentic fine-tuning** — distilling an investigative procedure into small open models, guarded tool use, and blind LLM-judge evaluation (see aemon above).
-- 🔬 **Computer vision research** — transformer detectors, small-object detection, attention-based refinement (see RT-DETR above).
+- 🧪 **Checked AI research workflows** — building [hlab](https://github.com/HatemSaadallah/hlab), a cross-platform Rust/Tauri studio where coding agents plan, run, and verify ML studies with mechanical gates, run fingerprints, and traceable claims.
+- 🕵️ **LLM agents and agentic fine-tuning** — distilling an investigative procedure into small open models, guarded tool use, and blind LLM-judge evaluation (see [aemon](https://github.com/HatemSaadallah/aemon) above).
+- 🔬 **Computer vision research** — transformer detectors, small-object detection, attention-based refinement (see [RT-DETR](https://github.com/HatemSaadallah/feedback-augmented-rtdetr) above).
 - 🛠️ **ML systems engineering** — bridging research code and production: reproducible training pipelines, ablation harnesses, ONNX export, GPU profiling.
-- 📚 **Learning** — currently deepening into RL for sequential decision-making and the latest LLM-as-a-tool literature.
 
 ---
 
-### 📊 GitHub stats
+### 📊 GitHub activity
 
 <p align="left">
   <a href="https://github.com/HatemSaadallah">
-    <img src="https://github-readme-stats.vercel.app/api?username=HatemSaadallah&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="HatemSaadallah's GitHub stats" />
-  </a>
-  <a href="https://github.com/HatemSaadallah">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=HatemSaadallah&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="GitHub Streak" />
-  </a>
-</p>
-<p align="left">
-  <a href="https://github.com/HatemSaadallah">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HatemSaadallah&langs_count=8&layout=compact&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" alt="Top Languages" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=HatemSaadallah&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="HatemSaadallah's GitHub streak" />
   </a>
 </p>
 
@@ -222,9 +218,9 @@
 ### 🤝 Connect
 
 <p align="left">
-  <a href="https://github.com/HatemSaadallah" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/hatem-r-sadallah/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" /></a>
-  <a href="mailto:saadallah.r.hatem@gmail.com"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/gmail.svg" width="32" height="32" alt="Gmail" /></a>
+  <a href="https://github.com/HatemSaadallah" target="_blank"><img src="https://img.shields.io/badge/GitHub-HatemSaadallah-1c1917?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/hatem-r-sadallah/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Hatem%20Saadallah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:saadallah.r.hatem@gmail.com"><img src="https://img.shields.io/badge/Email-saadallah.r.hatem%40gmail.com-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <sub>Open to collaborations on applied ML, computer vision, and ML systems work. Drop me an email.</sub>
