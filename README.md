@@ -110,7 +110,7 @@
 <table>
   <tr>
     <td width="55%" valign="top">
-      <h4>🔤 <a href="https://github.com/HatemSaadallah/irab_project">I'rāb-Guided Arabic Diacritization</a></h4>
+      <h4>🔤 <a href="https://github.com/HatemSaadallah/structured-irab-reasoning">I'rāb-Guided Arabic Diacritization</a></h4>
       <p><sub>NLP · Multi-task Learning · Low-resource Languages</sub></p>
       <p>
         An <strong>explainable</strong> Arabic NLP system. Unlike pure neural diacritizers, every predicted diacritic comes with a <em>grammatical justification</em> — the i'rāb head doubles as auxiliary training signal (regularizing the encoder) and as an interpretability layer (exposing the model's syntactic reasoning).
@@ -122,7 +122,7 @@
         <em>PyTorch Lightning · Transformers · LoRA / QLoRA · SentencePiece · Streamlit · HuggingFace</em>
       </p>
       <p>
-        <a href="https://github.com/HatemSaadallah/irab_project">📦 Repo</a>
+        <a href="https://github.com/HatemSaadallah/structured-irab-reasoning">📦 Repo</a>
       </p>
     </td>
     <td width="45%" valign="top">
