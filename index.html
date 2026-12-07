@@ -1,69 +1,115 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="paper">
+<html lang="en" data-theme="ink">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hatem Saadallah — ML Engineer &amp; Senior Software Engineer</title>
-  <meta name="description" content="Hatem Saadallah — Machine Learning Engineer, Senior Software Engineer, and MSc AI student at Bocconi University in Milan. Var Group Hackathon 2026 Winner (quo-captain), Lexsi AI Hackathon 2026 Stage 2 (aemon), hlab, RT-DETR, and production systems." />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" id="themeColorMeta" content="#090B0F" />
+  <title>Hatem Saadallah — Reinforcement Learning, ML Compilers &amp; Agentic AI</title>
+  <meta name="description" content="Hatem Saadallah — Machine Learning Engineer &amp; Senior Software Engineer specialized in Reinforcement Learning, ML Compilers, and Agentic AI. MSc AI at Bocconi University in Milan. Var Group Hackathon 2026 Winner (quo-captain), Lexsi AI Hackathon 2026 Stage 2 (aemon), hlab, RT-DETR." />
+  <link rel="canonical" href="https://hatemsaadallah.github.io/HatemSaadallah/" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hatemsaadallah.github.io/HatemSaadallah/" />
+  <meta property="og:title" content="Hatem Saadallah — Reinforcement Learning, ML Compilers &amp; Agentic AI" />
+  <meta property="og:description" content="Specialized in Reinforcement Learning, ML Compilers, and Agentic AI. Models whose gains survive a held-out test, and systems other people can actually run." />
+  <meta property="og:image" content="https://raw.githubusercontent.com/HatemSaadallah/hlab/main/docs/images/workflow.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hatem Saadallah — Reinforcement Learning, ML Compilers &amp; Agentic AI" />
+  <meta name="twitter:description" content="Machine Learning Engineer &amp; Senior SWE specialized in Reinforcement Learning, ML Compilers, and Agentic AI. MSc AI @ Bocconi." />
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/HatemSaadallah/hlab/main/docs/images/workflow.png" />
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23090B0F'/%3E%3Crect x='2' y='2' width='60' height='60' rx='10' fill='none' stroke='%236EA8FF' stroke-opacity='0.35' stroke-width='2'/%3E%3Ctext x='11' y='44' font-family='Georgia,serif' font-size='32' fill='%23F3EFE6'%3EHS%3C/text%3E%3Ccircle cx='53' cy='42' r='4' fill='%23FF7849'/%3E%3C/svg%3E" />
+
+  <!-- Synchronous zero-FOUC theme init (Ink dark mode by default) -->
+  <script>
+    try {
+      const saved = localStorage.getItem('hs-theme-v2');
+      if (saved === 'paper' || saved === 'ink') {
+        document.documentElement.setAttribute('data-theme', saved);
+      }
+    } catch (_) {}
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
+    /* ───── DEFAULT: INK (DARK MODE FIRST) ───── */
     :root,
+    html[data-theme="ink"] {
+      --bg: #090B0F;
+      --bg-elevated: #10141C;
+      --bg-card: #131822;
+      --bg-subtle: #181E2B;
+      --bg-glass: rgba(9, 11, 15, 0.82);
+      --ink: #F3EFE6;
+      --ink-2: #C9C4B8;
+      --muted: #8E95A5;
+      --rule: rgba(243, 239, 230, 0.10);
+      --rule-strong: rgba(243, 239, 230, 0.20);
+      --rule-highlight: rgba(255, 255, 255, 0.08);
+      --cobalt: #6EA8FF;
+      --cobalt-strong: #4F8BFF;
+      --cobalt-soft: rgba(110, 168, 255, 0.11);
+      --cobalt-border: rgba(110, 168, 255, 0.34);
+      --vermilion: #FF7849;
+      --vermilion-soft: rgba(255, 120, 73, 0.12);
+      --vermilion-border: rgba(255, 120, 73, 0.36);
+      --sage: #3FE096;
+      --sage-soft: rgba(63, 224, 150, 0.14);
+      --shadow-sm: 0 6px 24px rgba(0, 0, 0, 0.42);
+      --shadow-lg: 0 32px 84px rgba(0, 0, 0, 0.68);
+      --spotlight: rgba(110, 168, 255, 0.09);
+      --dot-rgb: 226, 232, 244;
+      --accent-rgb: 110, 168, 255;
+      --warm-rgb: 255, 120, 73;
+      --hero-glow-1: rgba(79, 139, 255, 0.14);
+      --hero-glow-2: rgba(255, 120, 73, 0.09);
+      --plate-bg: #EAE6DC;
+      --font-serif: 'Instrument Serif', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+      --font-arabic: 'Amiri', 'Noto Naskh Arabic', serif;
+      --radius: 8px;
+      --max-w: 1200px;
+    }
+
+    /* ───── OPTIONAL: PAPER (LIGHT MODE) ───── */
     html[data-theme="paper"] {
       --bg: #F4F1EA;
       --bg-elevated: #FAF8F3;
+      --bg-card: #FFFFFF;
       --bg-subtle: #EAE5D9;
       --bg-glass: rgba(244, 241, 234, 0.86);
       --ink: #141413;
       --ink-2: #34322D;
       --muted: #5E5A51;
-      --rule: rgba(20, 20, 19, 0.14);
-      --rule-strong: rgba(20, 20, 19, 0.28);
+      --rule: rgba(20, 20, 19, 0.13);
+      --rule-strong: rgba(20, 20, 19, 0.25);
+      --rule-highlight: rgba(255, 255, 255, 0.7);
       --cobalt: #1D4ED8;
+      --cobalt-strong: #1E40AF;
       --cobalt-soft: rgba(29, 78, 216, 0.08);
-      --cobalt-border: rgba(29, 78, 216, 0.26);
+      --cobalt-border: rgba(29, 78, 216, 0.28);
       --vermilion: #C4421A;
       --vermilion-soft: rgba(196, 66, 26, 0.09);
       --vermilion-border: rgba(196, 66, 26, 0.30);
       --sage: #186A4D;
-      --sage-soft: rgba(24, 106, 77, 0.10);
-      --shadow-sm: 0 2px 10px rgba(20, 20, 19, 0.05);
+      --sage-soft: rgba(24, 106, 77, 0.12);
+      --shadow-sm: 0 4px 16px rgba(20, 20, 19, 0.06);
       --shadow-lg: 0 24px 64px rgba(20, 20, 19, 0.14);
+      --spotlight: rgba(29, 78, 216, 0.06);
       --dot-rgb: 20, 20, 19;
       --accent-rgb: 29, 78, 216;
-      --font-serif: 'Instrument Serif', Georgia, serif;
-      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
-      --font-arabic: 'Amiri', 'Noto Naskh Arabic', serif;
-      --radius: 6px;
-      --max-w: 1200px;
-    }
-
-    html[data-theme="ink"] {
-      --bg: #0D0F12;
-      --bg-elevated: #14171C;
-      --bg-subtle: #1B1F27;
-      --bg-glass: rgba(13, 15, 18, 0.86);
-      --ink: #EFECE5;
-      --ink-2: #CBC6BA;
-      --muted: #928E84;
-      --rule: rgba(239, 236, 229, 0.12);
-      --rule-strong: rgba(239, 236, 229, 0.26);
-      --cobalt: #7BA4FF;
-      --cobalt-soft: rgba(123, 164, 255, 0.12);
-      --cobalt-border: rgba(123, 164, 255, 0.32);
-      --vermilion: #F27A4C;
-      --vermilion-soft: rgba(242, 122, 76, 0.12);
-      --vermilion-border: rgba(242, 122, 76, 0.34);
-      --sage: #4ADE9A;
-      --sage-soft: rgba(74, 222, 154, 0.12);
-      --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.32);
-      --shadow-lg: 0 28px 72px rgba(0, 0, 0, 0.56);
-      --dot-rgb: 239, 236, 229;
-      --accent-rgb: 123, 164, 255;
+      --warm-rgb: 196, 66, 26;
+      --hero-glow-1: rgba(29, 78, 216, 0.06);
+      --hero-glow-2: rgba(196, 66, 26, 0.05);
+      --plate-bg: #FAF8F3;
     }
 
     html {
@@ -78,19 +124,28 @@
       font-size: 15px;
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
       overflow-x: hidden;
       transition: background-color 0.25s ease, color 0.25s ease;
     }
 
-    /* Subtle archival paper grain */
+    /* Subtle archival grain */
     body::after {
       content: '';
       position: fixed;
       inset: 0;
       pointer-events: none;
       z-index: 999;
-      opacity: 0.025;
+      opacity: 0.028;
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+    }
+
+    ::selection {
+      background: var(--cobalt);
+      color: #090B0F;
+    }
+    html[data-theme="paper"] ::selection {
+      color: #FFFFFF;
     }
 
     a { color: inherit; }
@@ -107,12 +162,30 @@
     .mono { font-family: var(--font-mono); }
     .serif { font-family: var(--font-serif); }
 
-    /* Focus visibility */
     :focus-visible {
       outline: 2px solid var(--cobalt);
       outline-offset: 2px;
       border-radius: 3px;
     }
+
+    /* Spotlight hover utility */
+    .spotlight-card {
+      position: relative;
+      isolation: isolate;
+    }
+    .spotlight-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.28s ease;
+      background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), var(--spotlight), transparent 65%);
+      z-index: 0;
+    }
+    .spotlight-card:hover::after { opacity: 1; }
+    .spotlight-card > * { position: relative; z-index: 1; }
 
     /* ───── TOP TELEMETRY BAR ───── */
     .topbar {
@@ -120,10 +193,24 @@
       top: 0; left: 0; right: 0;
       z-index: 100;
       background: var(--bg-glass);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(18px) saturate(140%);
+      -webkit-backdrop-filter: blur(18px) saturate(140%);
       border-bottom: 1px solid var(--rule);
       transition: background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .scroll-progress {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      height: 2px;
+      width: 100%;
+      background: linear-gradient(90deg, var(--cobalt), var(--vermilion));
+      transform: scaleX(0);
+      transform-origin: left center;
+      will-change: transform;
+      pointer-events: none;
+      z-index: 2;
     }
 
     .topbar-inner {
@@ -146,7 +233,8 @@
 
     .brand-mark {
       font-family: var(--font-serif);
-      font-size: 24px;
+      font-weight: 400;
+      font-size: 25px;
       line-height: 1;
       text-decoration: none;
       letter-spacing: -0.02em;
@@ -155,13 +243,15 @@
       align-items: baseline;
       gap: 2px;
       flex-shrink: 0;
+      transition: opacity 0.18s ease;
     }
+    .brand-mark:hover { opacity: 0.85; }
     .brand-mark span { color: var(--vermilion); }
 
     .telemetry-pill {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 9px;
       font-family: var(--font-mono);
       font-size: 11px;
       letter-spacing: 0.04em;
@@ -172,31 +262,63 @@
     }
 
     .status-dot {
+      position: relative;
       width: 7px;
       height: 7px;
       border-radius: 50%;
       background: var(--sage);
-      box-shadow: 0 0 0 3px var(--sage-soft);
       flex-shrink: 0;
+    }
+    .status-dot::after {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      border: 1.5px solid var(--sage);
+      opacity: 0.65;
+      animation: statusPulse 2.4s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+    }
+    @keyframes statusPulse {
+      0% { transform: scale(0.7); opacity: 0.8; }
+      70% { transform: scale(1.75); opacity: 0; }
+      100% { transform: scale(1.75); opacity: 0; }
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 22px;
       list-style: none;
     }
 
     .nav-links a {
+      position: relative;
       font-family: var(--font-mono);
       font-size: 11.5px;
       letter-spacing: 0.05em;
       text-transform: uppercase;
       text-decoration: none;
       color: var(--muted);
+      padding: 6px 0;
       transition: color 0.18s ease;
     }
-    .nav-links a:hover { color: var(--ink); }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 1.5px;
+      background: var(--cobalt);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.22s ease;
+    }
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--ink);
+    }
+    .nav-links a.active::after {
+      transform: scaleX(1);
+    }
 
     .topbar-actions {
       display: flex;
@@ -210,24 +332,30 @@
       align-items: center;
       gap: 6px;
       height: 32px;
-      padding: 0 10px;
-      border-radius: 4px;
+      padding: 0 11px;
+      border-radius: 5px;
       border: 1px solid var(--rule-strong);
       background: var(--bg-elevated);
       color: var(--ink);
       font-family: var(--font-mono);
       font-size: 11px;
       letter-spacing: 0.03em;
-      transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+      transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease, transform 0.15s ease;
     }
     .icon-btn:hover {
       border-color: var(--cobalt);
       color: var(--cobalt);
+      transform: translateY(-1px);
+    }
+    .icon-btn svg {
+      width: 13px;
+      height: 13px;
+      flex-shrink: 0;
     }
 
     .kbd {
       font-family: var(--font-mono);
-      font-size: 10.5px;
+      font-size: 10px;
       padding: 1px 5px;
       border-radius: 3px;
       background: var(--bg-subtle);
@@ -271,9 +399,13 @@
     /* ───── HERO ───── */
     .hero {
       position: relative;
-      padding: 118px 0 0;
+      padding: 116px 0 0;
       overflow: hidden;
       border-bottom: 1px solid var(--rule);
+      background:
+        radial-gradient(ellipse 68% 58% at 14% 12%, var(--hero-glow-1), transparent 64%),
+        radial-gradient(ellipse 52% 46% at 86% 24%, var(--hero-glow-2), transparent 62%),
+        var(--bg);
     }
 
     #heroCanvas {
@@ -283,17 +415,25 @@
       height: 100%;
       pointer-events: none;
       z-index: 0;
-      opacity: 0.85;
+      opacity: 0.92;
     }
 
     .hero-inner {
       position: relative;
       z-index: 1;
       display: grid;
-      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+      grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.88fr);
       gap: 48px;
       align-items: end;
-      padding-bottom: 56px;
+      padding-bottom: 58px;
+    }
+    .hero-inner > *,
+    .dossier-grid > *,
+    .contact-grid > *,
+    .exp-row > *,
+    .hackathon-spread > *,
+    .edu-spread > * {
+      min-width: 0;
     }
 
     .folio-kicker {
@@ -302,10 +442,10 @@
       gap: 10px;
       font-family: var(--font-mono);
       font-size: 11px;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.13em;
       text-transform: uppercase;
       color: var(--vermilion);
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
     .folio-kicker::before {
       content: '';
@@ -317,9 +457,9 @@
     .hero-title {
       font-family: var(--font-serif);
       font-weight: 400;
-      font-size: clamp(56px, 7.6vw, 108px);
-      line-height: 0.92;
-      letter-spacing: -0.025em;
+      font-size: clamp(58px, 7.8vw, 112px);
+      line-height: 0.91;
+      letter-spacing: -0.028em;
       color: var(--ink);
       margin-bottom: 24px;
     }
@@ -330,12 +470,128 @@
 
     .hero-thesis {
       font-family: var(--font-serif);
-      font-size: clamp(24px, 2.6vw, 34px);
-      line-height: 1.22;
+      font-size: clamp(24px, 2.6vw, 35px);
+      line-height: 1.2;
       color: var(--ink);
-      max-width: 620px;
-      margin-bottom: 18px;
+      max-width: 630px;
+      margin-bottom: 16px;
       letter-spacing: -0.01em;
+    }
+
+    .spec-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .spec-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--cobalt-border);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      color: var(--ink);
+      text-decoration: none;
+      transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.16s ease, color 0.18s ease;
+    }
+    .spec-pill span {
+      color: var(--cobalt);
+      font-size: 10px;
+    }
+    .spec-pill.vermilion { border-color: var(--vermilion-border); }
+    .spec-pill.vermilion span { color: var(--vermilion); }
+    .spec-pill.sage { border-color: rgba(63, 224, 150, 0.34); }
+    .spec-pill.sage span { color: var(--sage); }
+    .spec-pill:hover {
+      transform: translateY(-1px);
+      background: var(--cobalt-soft);
+      border-color: var(--cobalt);
+    }
+
+    /* ───── CORE SPECIALIZATION TRIPTYCH ───── */
+    .focus-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .focus-grid > * { min-width: 0; }
+    .focus-card {
+      position: relative;
+      background: var(--bg-card);
+      border: 1px solid var(--rule-strong);
+      box-shadow: inset 0 1px 0 var(--rule-highlight), var(--shadow-sm);
+      border-radius: var(--radius);
+      padding: 26px 24px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+    .focus-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2.5px;
+      background: linear-gradient(90deg, var(--cobalt), transparent 88%);
+      z-index: 2;
+    }
+    .focus-card.vermilion-top::before {
+      background: linear-gradient(90deg, var(--vermilion), transparent 88%);
+    }
+    .focus-card.sage-top::before {
+      background: linear-gradient(90deg, var(--sage), transparent 88%);
+    }
+    .focus-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--cobalt-border);
+    }
+    .focus-num {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--cobalt);
+      margin-bottom: 10px;
+    }
+    .focus-card.vermilion-top .focus-num { color: var(--vermilion); }
+    .focus-card.sage-top .focus-num { color: var(--sage); }
+    .focus-title {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 33px;
+      line-height: 1.05;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .focus-sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .focus-body {
+      font-size: 14px;
+      color: var(--ink-2);
+      line-height: 1.68;
+      margin-bottom: 18px;
+    }
+    .focus-body strong { color: var(--ink); font-weight: 600; }
+    .focus-body code {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      padding: 1px 5px;
+      border-radius: 3px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--rule);
+      color: var(--cobalt);
     }
 
     .hero-bio {
@@ -343,7 +599,7 @@
       color: var(--ink-2);
       max-width: 590px;
       line-height: 1.72;
-      margin-bottom: 32px;
+      margin-bottom: 30px;
     }
     .hero-bio strong { color: var(--ink); font-weight: 600; }
 
@@ -351,35 +607,38 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 12px;
+      gap: 11px;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 11px 18px;
-      border-radius: 4px;
+      padding: 11px 19px;
+      border-radius: 5px;
       font-family: var(--font-mono);
       font-size: 12px;
       font-weight: 500;
       letter-spacing: 0.03em;
       text-decoration: none;
       border: 1px solid transparent;
-      transition: transform 0.16s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+      transition: transform 0.16s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
     }
-    .btn:hover { transform: translateY(-1px); }
+    .btn:hover { transform: translateY(-1.5px); }
 
     .btn-primary {
       background: var(--ink);
       color: var(--bg);
       border-color: var(--ink);
+      box-shadow: 0 4px 18px rgba(110, 168, 255, 0.12);
     }
     .btn-primary:hover {
       background: var(--cobalt);
       border-color: var(--cobalt);
-      color: #FFFFFF;
+      color: #090B0F;
+      box-shadow: 0 8px 26px rgba(110, 168, 255, 0.30);
     }
+    html[data-theme="paper"] .btn-primary:hover { color: #FFFFFF; }
 
     .btn-secondary {
       background: var(--bg-elevated);
@@ -387,7 +646,8 @@
       border-color: var(--rule-strong);
     }
     .btn-secondary:hover {
-      border-color: var(--ink);
+      border-color: var(--cobalt);
+      color: var(--cobalt);
     }
 
     .btn-text {
@@ -399,12 +659,15 @@
 
     /* Hero Right: Monograph Colophon Card */
     .colophon-card {
-      position: relative;
-      background: var(--bg-elevated);
+      background: var(--bg-card);
       border: 1px solid var(--rule-strong);
+      box-shadow: inset 0 1px 0 var(--rule-highlight), var(--shadow-sm);
       border-radius: var(--radius);
       padding: 24px 24px 20px;
-      box-shadow: var(--shadow-sm);
+      transition: border-color 0.22s ease;
+    }
+    .colophon-card:hover {
+      border-color: var(--cobalt-border);
     }
 
     .corner-mark {
@@ -413,6 +676,7 @@
       font-size: 11px;
       line-height: 1;
       color: var(--muted);
+      opacity: 0.7;
       user-select: none;
     }
     .corner-mark.tl { top: 6px; left: 8px; }
@@ -425,7 +689,7 @@
       justify-content: space-between;
       align-items: center;
       padding-bottom: 14px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       border-bottom: 1px solid var(--rule);
       font-family: var(--font-mono);
       font-size: 10.5px;
@@ -436,7 +700,7 @@
 
     .colophon-row {
       display: grid;
-      grid-template-columns: 92px 1fr;
+      grid-template-columns: 88px 1fr;
       gap: 12px;
       padding: 8px 0;
       border-bottom: 1px dashed var(--rule);
@@ -466,13 +730,13 @@
 
     .colophon-highlight {
       margin-top: 14px;
-      padding: 12px 14px;
+      padding: 13px 14px;
       background: var(--vermilion-soft);
       border: 1px solid var(--vermilion-border);
-      border-radius: 4px;
+      border-radius: 5px;
       font-size: 12.5px;
       color: var(--ink);
-      line-height: 1.5;
+      line-height: 1.52;
     }
     .colophon-highlight-title {
       font-family: var(--font-mono);
@@ -481,7 +745,9 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--vermilion);
-      display: block;
+      display: flex;
+      align-items: center;
+      gap: 6px;
       margin-bottom: 5px;
     }
     .colophon-highlight strong { font-weight: 600; color: var(--ink); }
@@ -493,7 +759,7 @@
     }
     .colophon-highlight a:hover { border-bottom-color: var(--cobalt); }
 
-    /* Proof Ledger Strip */
+    /* Interactive Proof Ledger Strip */
     .proof-ledger {
       position: relative;
       z-index: 1;
@@ -510,23 +776,55 @@
     }
 
     .proof-cell {
-      padding: 22px 20px 22px 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: left;
+      background: transparent;
+      border: none;
       border-right: 1px solid var(--rule);
-      padding-left: 20px;
+      padding: 22px 20px;
+      color: inherit;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
     }
     .proof-cell:first-child { padding-left: 0; }
     .proof-cell:last-child { border-right: none; padding-right: 0; }
+    .proof-cell:hover { background: rgba(110, 168, 255, 0.04); }
+    html[data-theme="paper"] .proof-cell:hover { background: rgba(29, 78, 216, 0.04); }
+
+    .proof-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
 
     .proof-num {
       font-family: var(--font-serif);
-      font-size: 36px;
+      font-weight: 400;
+      font-size: 38px;
       line-height: 1;
       color: var(--ink);
-      margin-bottom: 6px;
       letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
     }
     .proof-num.cobalt { color: var(--cobalt); }
     .proof-num.vermilion { color: var(--vermilion); }
+
+    .proof-arrow {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+      opacity: 0.45;
+      transition: opacity 0.18s ease, transform 0.18s ease, color 0.18s ease;
+    }
+    .proof-cell:hover .proof-arrow {
+      opacity: 1;
+      color: var(--cobalt);
+      transform: translate(2px, -2px);
+    }
 
     .proof-label {
       font-family: var(--font-mono);
@@ -562,7 +860,7 @@
     .section-title {
       font-family: var(--font-serif);
       font-weight: 400;
-      font-size: clamp(38px, 4.6vw, 60px);
+      font-size: clamp(38px, 4.6vw, 62px);
       line-height: 0.98;
       letter-spacing: -0.02em;
       color: var(--ink);
@@ -570,10 +868,10 @@
     .section-title em { font-style: italic; color: var(--muted); }
 
     .section-note {
-      max-width: 380px;
+      max-width: 390px;
       font-size: 14px;
       color: var(--muted);
-      line-height: 1.6;
+      line-height: 1.62;
     }
 
     /* ───── SELECTED WORK: SPECIMEN LEDGER ───── */
@@ -605,7 +903,7 @@
       letter-spacing: 0.03em;
       transition: all 0.18s ease;
     }
-    .filter-btn:hover { color: var(--ink); border-color: var(--ink); }
+    .filter-btn:hover { color: var(--ink); border-color: var(--cobalt-border); }
     .filter-btn.active {
       background: var(--ink);
       color: var(--bg);
@@ -642,12 +940,13 @@
       background: transparent;
       border: none;
       text-align: left;
-      padding: 24px 12px;
+      padding: 24px 14px;
       display: grid;
-      grid-template-columns: 52px minmax(0, 1.15fr) minmax(0, 1.3fr) auto 34px;
+      grid-template-columns: 48px minmax(0, 1.15fr) minmax(0, 1.28fr) auto 34px;
       gap: 20px;
       align-items: center;
       color: var(--ink);
+      border-radius: 6px;
       transition: background-color 0.18s ease;
     }
     .work-summary:hover { background: var(--bg-elevated); }
@@ -658,6 +957,7 @@
       color: var(--muted);
       letter-spacing: 0.06em;
     }
+    .work-item.open .work-idx { color: var(--cobalt); }
 
     .work-head-col { min-width: 0; }
 
@@ -671,7 +971,8 @@
 
     .work-name {
       font-family: var(--font-serif);
-      font-size: 30px;
+      font-weight: 400;
+      font-size: 31px;
       line-height: 1.05;
       letter-spacing: -0.015em;
       color: var(--ink);
@@ -687,7 +988,7 @@
       letter-spacing: 0.06em;
       text-transform: uppercase;
       padding: 3px 8px;
-      border-radius: 3px;
+      border-radius: 4px;
       white-space: nowrap;
     }
     .badge-vermilion {
@@ -699,6 +1000,11 @@
       background: var(--cobalt-soft);
       color: var(--cobalt);
       border: 1px solid var(--cobalt-border);
+    }
+    .badge-sage {
+      background: var(--sage-soft);
+      color: var(--sage);
+      border: 1px solid rgba(63, 224, 150, 0.30);
     }
     .badge-neutral {
       background: var(--bg-subtle);
@@ -725,9 +1031,9 @@
       font-weight: 500;
       color: var(--ink);
       background: var(--bg-subtle);
-      border: 1px solid var(--rule);
+      border: 1px solid var(--rule-strong);
       padding: 5px 10px;
-      border-radius: 4px;
+      border-radius: 5px;
       white-space: nowrap;
     }
 
@@ -742,41 +1048,39 @@
       font-family: var(--font-mono);
       font-size: 15px;
       color: var(--muted);
-      transition: transform 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+      transition: transform 0.22s ease, border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
     }
     .work-item.open .work-chevron {
       transform: rotate(45deg);
       border-color: var(--cobalt);
+      background: var(--cobalt-soft);
       color: var(--cobalt);
     }
 
     .work-dossier {
       display: none;
-      padding: 8px 12px 34px 64px;
+      padding: 6px 14px 36px 62px;
     }
     .work-item.open .work-dossier {
       display: block;
-      animation: dossierIn 0.24s ease;
+      animation: dossierIn 0.26s cubic-bezier(0.2, 0.8, 0.2, 1);
     }
 
     @keyframes dossierIn {
-      from { opacity: 0; transform: translateY(-6px); }
+      from { opacity: 0; transform: translateY(-8px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
     .dossier-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
       gap: 32px;
       align-items: start;
       padding: 26px;
-      background: var(--bg-elevated);
+      background: var(--bg-card);
       border: 1px solid var(--rule-strong);
+      box-shadow: inset 0 1px 0 var(--rule-highlight), var(--shadow-sm);
       border-radius: var(--radius);
-    }
-
-    .dossier-grid.single-col {
-      grid-template-columns: 1fr;
     }
 
     .dossier-copy p {
@@ -786,16 +1090,25 @@
       margin-bottom: 14px;
     }
     .dossier-copy strong { color: var(--ink); font-weight: 600; }
+    .dossier-copy code {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      padding: 1px 5px;
+      border-radius: 3px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--rule);
+      color: var(--cobalt);
+    }
 
     .result-callout {
       padding: 14px 16px;
       border-left: 3px solid var(--cobalt);
       background: var(--cobalt-soft);
-      border-radius: 0 4px 4px 0;
+      border-radius: 0 5px 5px 0;
       margin: 16px 0 18px;
       font-size: 13.5px;
       color: var(--ink);
-      line-height: 1.6;
+      line-height: 1.62;
     }
     .result-callout.vermilion {
       border-left-color: var(--vermilion);
@@ -813,7 +1126,7 @@
       font-family: var(--font-mono);
       font-size: 10.5px;
       padding: 3px 8px;
-      border-radius: 3px;
+      border-radius: 4px;
       background: var(--bg-subtle);
       border: 1px solid var(--rule);
       color: var(--muted);
@@ -824,7 +1137,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 10px 18px;
-      padding-top: 12px;
+      padding-top: 13px;
       border-top: 1px solid var(--rule);
     }
 
@@ -839,14 +1152,14 @@
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      transition: gap 0.16s ease, opacity 0.16s ease;
+      transition: gap 0.16s ease, opacity 0.16s ease, color 0.16s ease;
     }
-    .doc-link:hover { gap: 8px; opacity: 0.85; }
+    .doc-link:hover { gap: 8px; color: var(--ink); }
 
     /* Archival Figure Box */
     .figure-box {
-      border: 1px solid var(--rule);
-      border-radius: 4px;
+      border: 1px solid var(--rule-strong);
+      border-radius: 6px;
       overflow: hidden;
       background: var(--bg);
     }
@@ -855,7 +1168,9 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 8px 12px;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 9px 12px;
       border-bottom: 1px solid var(--rule);
       background: var(--bg-subtle);
       font-family: var(--font-mono);
@@ -866,16 +1181,52 @@
     .figure-media {
       position: relative;
       background: var(--bg-elevated);
-      min-height: 160px;
+      min-height: 170px;
       display: flex;
       align-items: center;
       justify-content: center;
+      overflow: hidden;
+    }
+    .figure-media.light-plate {
+      background: var(--plate-bg);
+      padding: 12px;
     }
     .figure-media img {
       width: 100%;
       height: auto;
       object-fit: cover;
+      transition: transform 0.28s ease;
     }
+    .figure-media.zoomable {
+      cursor: zoom-in;
+    }
+    .figure-media.zoomable:hover img {
+      transform: scale(1.015);
+    }
+    .zoom-hint {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border-radius: 4px;
+      background: rgba(9, 11, 15, 0.78);
+      color: #F3EFE6;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(6px);
+      opacity: 0;
+      transform: translateY(3px);
+      transition: opacity 0.18s ease, transform 0.18s ease;
+      pointer-events: none;
+    }
+    .figure-media.zoomable:hover .zoom-hint {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
     .figure-media.img-failed::after {
       content: 'Figure preview unavailable offline — open repository link to view.';
       font-family: var(--font-mono);
@@ -884,7 +1235,8 @@
       padding: 32px 20px;
       text-align: center;
     }
-    .figure-media.img-failed img { display: none; }
+    .figure-media.img-failed img,
+    .figure-media.img-failed .zoom-hint { display: none; }
 
     .figure-caption {
       padding: 10px 12px;
@@ -895,34 +1247,102 @@
       line-height: 1.5;
     }
 
-    /* Aemon 2x2 Matrix + Visual Tabs */
+    /* Visual Tabs (shared across hlab, aemon, rtdetr, irab) */
     .visual-tabs {
       display: flex;
-      gap: 6px;
+      flex-wrap: wrap;
+      gap: 5px;
     }
     .visual-tab {
       font-family: var(--font-mono);
       font-size: 10px;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
       padding: 3px 8px;
       border-radius: 3px;
       border: 1px solid var(--rule-strong);
       background: transparent;
       color: var(--muted);
+      transition: all 0.16s ease;
     }
+    .visual-tab:hover { color: var(--ink); border-color: var(--cobalt-border); }
     .visual-tab.active {
       background: var(--ink);
       color: var(--bg);
       border-color: var(--ink);
     }
 
-    .aemon-pane { display: none; }
-    .aemon-pane.active { display: block; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
 
+    /* Video Facade inside Aemon */
+    .video-facade {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      cursor: pointer;
+      border: none;
+      padding: 0;
+      display: block;
+      overflow: hidden;
+    }
+    .video-facade img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.86;
+      transition: transform 0.3s ease, opacity 0.2s ease;
+    }
+    .video-facade:hover img {
+      transform: scale(1.03);
+      opacity: 1;
+    }
+    .video-play-btn {
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: rgba(9, 11, 15, 0.82);
+      border: 1.5px solid var(--cobalt);
+      box-shadow: 0 0 32px rgba(110, 168, 255, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #F3EFE6;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+    .video-facade:hover .video-play-btn {
+      transform: scale(1.08);
+      background: var(--cobalt);
+      color: #090B0F;
+    }
+    .video-badge-label {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      padding: 4px 9px;
+      border-radius: 4px;
+      background: rgba(9, 11, 15, 0.82);
+      color: #F3EFE6;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .video-iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 0;
+      display: block;
+    }
+
+    /* Aemon 2x2 Matrix with Score Bars */
     .ablation-table-wrap {
       padding: 16px;
       background: var(--bg-elevated);
+      overflow-x: auto;
     }
     .ablation-table {
       width: 100%;
@@ -935,6 +1355,8 @@
       padding: 10px 8px;
       border-bottom: 1px solid var(--rule);
       text-align: left;
+      vertical-align: middle;
+      white-space: nowrap;
     }
     .ablation-table th {
       font-size: 10px;
@@ -947,23 +1369,39 @@
       color: var(--cobalt);
       font-weight: 600;
       background: var(--cobalt-soft);
+      border-radius: 3px;
     }
     .ablation-table .cell-delta {
       color: var(--vermilion);
       font-weight: 600;
     }
+    .mini-bar-track {
+      margin-top: 5px;
+      height: 4px;
+      width: 100%;
+      background: var(--bg-subtle);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+    .mini-bar-fill {
+      height: 100%;
+      border-radius: 2px;
+      background: var(--muted);
+    }
+    .mini-bar-fill.cobalt { background: var(--cobalt); }
+    .mini-bar-fill.vermilion { background: var(--vermilion); }
 
     .aemon-mini-stats {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 8px;
-      margin-top: 12px;
+      margin-top: 14px;
     }
     .aemon-mini-stat {
-      padding: 10px;
+      padding: 10px 11px;
       background: var(--bg-subtle);
       border: 1px solid var(--rule);
-      border-radius: 4px;
+      border-radius: 5px;
     }
     .aemon-mini-stat strong {
       display: block;
@@ -980,7 +1418,7 @@
     /* Interactive Quo-Captain Mini-Widget */
     .widget-box {
       border: 1px solid var(--rule-strong);
-      border-radius: 4px;
+      border-radius: 6px;
       background: var(--bg);
       overflow: hidden;
     }
@@ -989,6 +1427,8 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
       padding: 9px 14px;
       background: var(--bg-subtle);
       border-bottom: 1px solid var(--rule);
@@ -1023,7 +1463,7 @@
       font-family: var(--font-mono);
       font-size: 10.5px;
       padding: 5px 9px;
-      border-radius: 3px;
+      border-radius: 4px;
       border: 1px solid var(--rule-strong);
       background: var(--bg-elevated);
       color: var(--ink-2);
@@ -1032,15 +1472,50 @@
     .preset-btn:hover { border-color: var(--cobalt); color: var(--cobalt); }
     .preset-btn.active {
       background: var(--cobalt);
-      color: #FFFFFF;
+      color: #090B0F;
       border-color: var(--cobalt);
+      font-weight: 600;
+    }
+    html[data-theme="paper"] .preset-btn.active { color: #FFFFFF; }
+
+    /* Live Blueprint SVG for Quo-Captain */
+    .quo-blueprint {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 14px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--rule);
+      border-radius: 5px;
+      margin-bottom: 14px;
+    }
+    .quo-svg-wrap {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 82px;
+    }
+    .quo-blueprint-meta {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--muted);
+      line-height: 1.65;
+      min-width: 122px;
+      border-left: 1px dashed var(--rule);
+      padding-left: 12px;
+    }
+    .quo-blueprint-meta strong {
+      color: var(--ink);
+      font-weight: 600;
     }
 
     .quo-controls {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 10px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .quo-field label {
@@ -1055,23 +1530,28 @@
     .quo-field input {
       width: 100%;
       padding: 7px 9px;
-      border-radius: 3px;
+      border-radius: 4px;
       border: 1px solid var(--rule-strong);
       background: var(--bg-elevated);
       color: var(--ink);
       font-family: var(--font-mono);
       font-size: 12.5px;
+      transition: border-color 0.16s ease;
+    }
+    .quo-field input:focus {
+      outline: none;
+      border-color: var(--cobalt);
     }
 
     .formula-bar {
       padding: 8px 10px;
       background: var(--bg-subtle);
       border: 1px solid var(--rule);
-      border-radius: 3px;
+      border-radius: 4px;
       font-family: var(--font-mono);
       font-size: 11px;
       color: var(--ink-2);
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       overflow-x: auto;
       white-space: nowrap;
     }
@@ -1086,7 +1566,7 @@
       padding: 12px;
       background: var(--bg-elevated);
       border: 1px solid var(--rule);
-      border-radius: 4px;
+      border-radius: 5px;
     }
     .quo-metric-label {
       font-family: var(--font-mono);
@@ -1101,8 +1581,43 @@
       font-size: 19px;
       font-weight: 600;
       color: var(--ink);
+      font-variant-numeric: tabular-nums;
     }
     .quo-metric-val.accent { color: var(--vermilion); }
+
+    /* Cost composition stacked bar */
+    .quo-breakdown {
+      margin-top: 12px;
+    }
+    .quo-stack-bar {
+      display: flex;
+      height: 6px;
+      border-radius: 3px;
+      overflow: hidden;
+      background: var(--bg-subtle);
+      margin-bottom: 7px;
+      gap: 2px;
+    }
+    .quo-seg-mat { background: var(--cobalt); transition: width 0.2s ease; }
+    .quo-seg-mdo { background: var(--sage); transition: width 0.2s ease; }
+    .quo-seg-eng { background: var(--vermilion); transition: width 0.2s ease; }
+    .quo-legend {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--muted);
+    }
+    .quo-legend i {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 2px;
+      margin-right: 4px;
+      vertical-align: middle;
+    }
 
     .quo-meta-foot {
       margin-top: 12px;
@@ -1117,7 +1632,196 @@
       color: var(--muted);
     }
 
-    /* Interactive Arabic I'rab Stepper */
+    /* Aemon Guarded AuditKIT Trace Replay */
+    .trace-wrap {
+      padding: 15px 16px;
+      background: var(--bg-elevated);
+    }
+    .trace-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .trace-steps {
+      display: flex;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+    .trace-step-btn {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      padding: 4px 8px;
+      border-radius: 4px;
+      border: 1px solid var(--rule-strong);
+      background: var(--bg);
+      color: var(--muted);
+      transition: all 0.15s ease;
+    }
+    .trace-step-btn:hover { color: var(--ink); border-color: var(--cobalt-border); }
+    .trace-step-btn.active {
+      background: var(--cobalt);
+      color: #090B0F;
+      border-color: var(--cobalt);
+      font-weight: 600;
+    }
+    html[data-theme="paper"] .trace-step-btn.active { color: #FFFFFF; }
+    .trace-next-btn {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      padding: 4px 9px;
+      border-radius: 4px;
+      border: 1px solid var(--cobalt-border);
+      background: var(--cobalt-soft);
+      color: var(--cobalt);
+    }
+    .trace-next-btn:hover { background: var(--cobalt); color: #090B0F; }
+    html[data-theme="paper"] .trace-next-btn:hover { color: #FFFFFF; }
+    .trace-card {
+      padding: 13px 14px;
+      background: var(--bg);
+      border: 1px solid var(--rule-strong);
+      border-radius: 5px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      min-height: 158px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .trace-call {
+      color: var(--cobalt);
+      font-weight: 600;
+      font-size: 11px;
+    }
+    .trace-body {
+      color: var(--ink-2);
+      line-height: 1.58;
+      font-size: 11.5px;
+    }
+    .trace-verdict {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      align-self: flex-start;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 10px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    .trace-verdict.refused {
+      background: var(--vermilion-soft);
+      color: var(--vermilion);
+      border: 1px solid var(--vermilion-border);
+    }
+    .trace-verdict.accepted {
+      background: var(--sage-soft);
+      color: var(--sage);
+      border: 1px solid rgba(63, 224, 150, 0.32);
+    }
+
+    /* RT-DETR Gate Curve SVG */
+    .gate-curve-box {
+      padding: 10px 12px 6px;
+      background: var(--bg);
+      border: 1px solid var(--rule);
+      border-radius: 5px;
+      margin-bottom: 12px;
+    }
+    .gate-curve-svg {
+      width: 100%;
+      height: 92px;
+      display: block;
+    }
+    .ar-preset-btn {
+      font-family: var(--font-arabic);
+      font-size: 16px;
+      line-height: 1.25;
+      padding: 3px 11px 5px;
+      direction: rtl;
+    }
+    /* RT-DETR Gate Simulator */
+    .gate-sim {
+      padding: 16px;
+      background: var(--bg-elevated);
+      overflow-x: auto;
+    }
+    .gate-slider-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .gate-slider-row strong { color: var(--ink); }
+    .gate-range {
+      width: 100%;
+      accent-color: var(--cobalt);
+      margin-bottom: 14px;
+      cursor: pointer;
+    }
+    .gate-compare {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .gate-card {
+      padding: 12px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--rule);
+      border-radius: 5px;
+    }
+    .gate-card.v2 {
+      border-color: var(--cobalt-border);
+      background: var(--cobalt-soft);
+    }
+    .gate-card-label {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .gate-card-val {
+      font-family: var(--font-mono);
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .gate-card.v2 .gate-card-val { color: var(--cobalt); }
+    .gate-card-formula {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--muted);
+    }
+
+    /* Interactive Arabic I'rab Stepper & Cross-Register Chart */
+    .irab-examples {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .irab-ex-label {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
     .irab-steps {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -1126,7 +1830,7 @@
     }
     .irab-step-btn {
       padding: 7px 8px;
-      border-radius: 3px;
+      border-radius: 4px;
       border: 1px solid var(--rule-strong);
       background: var(--bg-elevated);
       color: var(--muted);
@@ -1134,6 +1838,7 @@
       font-size: 10.5px;
       transition: all 0.16s ease;
     }
+    .irab-step-btn:hover { color: var(--ink); border-color: var(--cobalt-border); }
     .irab-step-btn.active {
       background: var(--ink);
       color: var(--bg);
@@ -1144,9 +1849,9 @@
       padding: 20px 16px;
       background: var(--bg-elevated);
       border: 1px solid var(--rule);
-      border-radius: 4px;
+      border-radius: 5px;
       text-align: center;
-      min-height: 158px;
+      min-height: 166px;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -1154,19 +1859,20 @@
     }
     .arabic-sample {
       font-family: var(--font-arabic);
-      font-size: 36px;
+      font-size: 38px;
       line-height: 1.5;
       color: var(--ink);
       direction: rtl;
     }
     .irab-gloss {
       font-family: var(--font-mono);
-      font-size: 11.5px;
+      font-size: 11px;
       color: var(--muted);
+      line-height: 1.5;
     }
     .irab-parse-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
       gap: 10px;
       text-align: left;
     }
@@ -1174,7 +1880,7 @@
       padding: 10px 12px;
       background: var(--bg-subtle);
       border: 1px solid var(--rule);
-      border-radius: 4px;
+      border-radius: 5px;
     }
     .irab-token .ar {
       font-family: var(--font-arabic);
@@ -1198,6 +1904,90 @@
       color: var(--muted);
     }
 
+    /* Cross-register chart bars */
+    .xreg-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 16px;
+      background: var(--bg-elevated);
+    }
+    .xreg-row-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      margin-bottom: 6px;
+    }
+    .xreg-row-head strong { color: var(--ink); }
+    .xreg-delta { color: var(--vermilion); font-weight: 600; }
+    .xreg-delta.stable { color: var(--sage); }
+    .xreg-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .xreg-bar-line {
+      display: grid;
+      grid-template-columns: 78px 1fr 44px;
+      gap: 8px;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--muted);
+    }
+    .xreg-track {
+      height: 7px;
+      background: var(--bg-subtle);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+    .xreg-fill-msa { height: 100%; background: var(--cobalt); border-radius: 3px; }
+    .xreg-fill-qur { height: 100%; background: var(--vermilion); border-radius: 3px; }
+    .xreg-fill-qur.stable { background: var(--sage); }
+
+    /* SellAbroad Architecture Card */
+    .arch-flow {
+      padding: 18px;
+      background: var(--bg-elevated);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .arch-step {
+      padding: 12px 14px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--rule);
+      border-radius: 5px;
+    }
+    .arch-step-label {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cobalt);
+      margin-bottom: 4px;
+    }
+    .arch-step-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .arch-step-sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .arch-arrow {
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1;
+    }
+
     /* ───── HACKATHONS & AWARDS ───── */
     .hackathon-spread {
       display: grid;
@@ -1207,26 +1997,29 @@
     }
 
     .hack-card {
-      position: relative;
-      background: var(--bg-elevated);
+      background: var(--bg-card);
       border: 1px solid var(--rule-strong);
+      box-shadow: inset 0 1px 0 var(--rule-highlight), var(--shadow-sm);
       border-radius: var(--radius);
       padding: 28px 28px 24px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       overflow: hidden;
-      transition: transform 0.2s ease, border-color 0.2s ease;
+      transition: transform 0.22s ease, border-color 0.22s ease;
     }
     .hack-card::before {
       content: '';
       position: absolute;
       top: 0; left: 0; right: 0;
       height: 3px;
-      background: var(--vermilion);
+      background: linear-gradient(90deg, var(--vermilion), rgba(255, 120, 73, 0.35));
+      z-index: 2;
     }
-    .hack-card.cobalt-top::before { background: var(--cobalt); }
-    .hack-card:hover { transform: translateY(-2px); border-color: var(--ink); }
+    .hack-card.cobalt-top::before {
+      background: linear-gradient(90deg, var(--cobalt), rgba(110, 168, 255, 0.35));
+    }
+    .hack-card:hover { transform: translateY(-3px); border-color: var(--cobalt-border); }
 
     .hack-top-row {
       display: flex;
@@ -1246,10 +2039,12 @@
 
     .hack-title {
       font-family: var(--font-serif);
-      font-size: 32px;
-      line-height: 1.08;
+      font-weight: 400;
+      font-size: 35px;
+      line-height: 1.06;
+      letter-spacing: -0.015em;
       color: var(--ink);
-      margin-bottom: 6px;
+      margin-bottom: 8px;
     }
 
     .hack-org {
@@ -1283,15 +2078,17 @@
       grid-template-columns: 96px minmax(0, 1.1fr) minmax(0, 1.4fr) 72px;
       gap: 20px;
       align-items: baseline;
-      padding: 18px 8px;
+      padding: 18px 10px;
       border-bottom: 1px solid var(--rule);
+      border-radius: 4px;
       transition: background-color 0.16s ease;
     }
     .honor-row:hover { background: var(--bg-elevated); }
 
     .honor-rank {
       font-family: var(--font-serif);
-      font-size: 26px;
+      font-weight: 400;
+      font-size: 27px;
       line-height: 1;
       color: var(--vermilion);
     }
@@ -1326,8 +2123,10 @@
 
     .exp-company {
       font-family: var(--font-serif);
-      font-size: 30px;
+      font-weight: 400;
+      font-size: 32px;
       line-height: 1.05;
+      letter-spacing: -0.015em;
       color: var(--ink);
       margin-bottom: 8px;
     }
@@ -1368,11 +2167,14 @@
     }
 
     .edu-card {
-      background: var(--bg-elevated);
+      background: var(--bg-card);
       border: 1px solid var(--rule-strong);
+      box-shadow: inset 0 1px 0 var(--rule-highlight), var(--shadow-sm);
       border-radius: var(--radius);
       padding: 26px 28px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
     }
+    .edu-card:hover { border-color: var(--cobalt-border); transform: translateY(-2px); }
 
     .edu-date {
       font-family: var(--font-mono);
@@ -1385,10 +2187,12 @@
 
     .edu-degree {
       font-family: var(--font-serif);
-      font-size: 30px;
-      line-height: 1.08;
+      font-weight: 400;
+      font-size: 33px;
+      line-height: 1.06;
+      letter-spacing: -0.015em;
       color: var(--ink);
-      margin-bottom: 6px;
+      margin-bottom: 8px;
     }
 
     .edu-school {
@@ -1403,6 +2207,7 @@
       color: var(--muted);
       line-height: 1.65;
     }
+    .edu-notes strong { color: var(--ink); }
 
     .stack-grid {
       display: grid;
@@ -1410,7 +2215,8 @@
       border: 1px solid var(--rule-strong);
       border-radius: var(--radius);
       overflow: hidden;
-      background: var(--bg-elevated);
+      background: var(--bg-card);
+      box-shadow: inset 0 1px 0 var(--rule-highlight);
     }
 
     .stack-col {
@@ -1442,20 +2248,71 @@
       font-family: var(--font-mono);
       font-size: 12.5px;
       color: var(--ink-2);
+    }
+    .stack-link {
+      position: relative;
+      width: 100%;
       display: flex;
+      align-items: center;
+      background: transparent;
+      border: none;
+      padding: 3px 6px;
+      margin: -3px -6px;
+      border-radius: 4px;
+      color: var(--ink-2);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      text-align: left;
+      text-decoration: none;
+      transition: background-color 0.16s ease, color 0.16s ease;
+    }
+    .stack-link-left {
+      display: inline-flex;
       align-items: center;
       gap: 8px;
     }
-    .stack-list li::before {
+    .stack-link-left::before {
       content: '—';
-      color: var(--muted);
+      color: var(--cobalt);
+      opacity: 0.65;
       font-size: 11px;
+    }
+    .stack-proof {
+      position: absolute;
+      right: 6px;
+      font-size: 9.5px;
+      letter-spacing: 0.04em;
+      color: var(--cobalt);
+      background: var(--bg-card);
+      padding: 1px 5px;
+      border-radius: 3px;
+      opacity: 0;
+      transform: translateX(-3px);
+      pointer-events: none;
+      transition: opacity 0.16s ease, transform 0.16s ease;
+      white-space: nowrap;
+    }
+    .stack-link:hover,
+    .stack-link:focus-visible {
+      background: var(--cobalt-soft);
+      color: var(--ink);
+    }
+    .stack-link:hover .stack-proof,
+    .stack-link:focus-visible .stack-proof {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .copied-ok {
+      border-color: var(--sage) !important;
+      color: var(--sage) !important;
     }
 
     /* ───── CONTACT & FOOTER ───── */
     .contact-section {
-      padding: 92px 0;
+      padding: 96px 0;
       border-bottom: 1px solid var(--rule);
+      background: radial-gradient(ellipse 60% 55% at 20% 80%, var(--hero-glow-1), transparent 65%);
     }
 
     .contact-grid {
@@ -1468,7 +2325,7 @@
     .contact-headline {
       font-family: var(--font-serif);
       font-weight: 400;
-      font-size: clamp(44px, 5.2vw, 72px);
+      font-size: clamp(44px, 5.2vw, 74px);
       line-height: 0.96;
       letter-spacing: -0.025em;
       color: var(--ink);
@@ -1481,6 +2338,20 @@
       color: var(--ink-2);
       line-height: 1.72;
       max-width: 440px;
+      margin-bottom: 24px;
+    }
+
+    .availability-card {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 6px;
+      background: var(--bg-card);
+      border: 1px solid var(--rule-strong);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-2);
     }
 
     .contact-list {
@@ -1492,14 +2363,15 @@
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      padding: 18px 8px;
+      padding: 18px 10px;
       border-bottom: 1px solid var(--rule);
       text-decoration: none;
+      border-radius: 4px;
       transition: background-color 0.16s ease, padding-left 0.16s ease;
     }
     a.contact-row:hover {
       background: var(--bg-elevated);
-      padding-left: 14px;
+      padding-left: 16px;
     }
 
     .contact-label {
@@ -1526,7 +2398,7 @@
 
     .copy-mini {
       padding: 5px 10px;
-      border-radius: 3px;
+      border-radius: 4px;
       border: 1px solid var(--rule-strong);
       background: var(--bg-elevated);
       color: var(--ink);
@@ -1544,7 +2416,7 @@
     }
 
     footer {
-      padding: 28px 0 40px;
+      padding: 28px 0 42px;
       font-family: var(--font-mono);
       font-size: 11.5px;
       color: var(--muted);
@@ -1558,13 +2430,13 @@
       flex-wrap: wrap;
     }
 
-    /* ───── COMMAND PALETTE (⌘K) ───── */
+    /* ───── COMMAND PALETTE (⌘K / Ctrl K) ───── */
     .cmd-backdrop {
       position: fixed;
       inset: 0;
       z-index: 500;
-      background: rgba(13, 15, 18, 0.56);
-      backdrop-filter: blur(6px);
+      background: rgba(5, 7, 10, 0.72);
+      backdrop-filter: blur(8px);
       display: none;
       align-items: flex-start;
       justify-content: center;
@@ -1575,9 +2447,9 @@
     .cmd-dialog {
       width: 100%;
       max-width: 560px;
-      background: var(--bg-elevated);
+      background: var(--bg-card);
       border: 1px solid var(--rule-strong);
-      border-radius: 8px;
+      border-radius: 10px;
       box-shadow: var(--shadow-lg);
       overflow: hidden;
     }
@@ -1609,7 +2481,7 @@
     .cmd-input::placeholder { color: var(--muted); }
 
     .cmd-list {
-      max-height: 340px;
+      max-height: 360px;
       overflow-y: auto;
       padding: 8px;
     }
@@ -1621,7 +2493,7 @@
       justify-content: space-between;
       gap: 12px;
       padding: 10px 12px;
-      border-radius: 4px;
+      border-radius: 5px;
       border: none;
       background: transparent;
       color: var(--ink);
@@ -1661,6 +2533,67 @@
       color: var(--muted);
     }
 
+    /* ───── FIGURE LIGHTBOX MODAL ───── */
+    .lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 550;
+      background: rgba(5, 7, 10, 0.86);
+      backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+    }
+    .lightbox-backdrop.open { display: flex; }
+
+    .lightbox-panel {
+      width: 100%;
+      max-width: 1060px;
+      max-height: 92vh;
+      background: var(--bg-card);
+      border: 1px solid var(--rule-strong);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-lg);
+    }
+    .lightbox-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--rule);
+      background: var(--bg-subtle);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .lightbox-body {
+      overflow: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: var(--bg);
+    }
+    .lightbox-body.light-plate { background: var(--plate-bg); }
+    .lightbox-body img {
+      max-height: 74vh;
+      width: auto;
+      max-width: 100%;
+      border-radius: 4px;
+    }
+    .lightbox-caption {
+      padding: 11px 16px;
+      border-top: 1px solid var(--rule);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-2);
+    }
+
     /* ───── TOAST ───── */
     .toast {
       position: fixed;
@@ -1668,7 +2601,7 @@
       right: 24px;
       z-index: 600;
       padding: 11px 16px;
-      border-radius: 4px;
+      border-radius: 6px;
       background: var(--ink);
       color: var(--bg);
       font-family: var(--font-mono);
@@ -1681,26 +2614,32 @@
     }
     .toast.show { opacity: 1; transform: translateY(0); }
 
-    /* ───── SCROLL REVEAL ───── */
+    /* ───── SCROLL REVEAL (Progressive Enhancement) ───── */
     .reveal {
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.55s ease, transform 0.55s ease;
+      opacity: 1;
+      transform: none;
+      transition: opacity 0.5s ease, transform 0.5s ease;
     }
-    .reveal.visible {
+    .reveal.will-reveal {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    .reveal.will-reveal.visible {
       opacity: 1;
       transform: translateY(0);
     }
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      .reveal { opacity: 1; transform: none; transition: none; }
+      .reveal, .reveal.will-reveal { opacity: 1; transform: none; transition: none; }
+      .status-dot::after { animation: none; }
       *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
     }
 
     /* ───── RESPONSIVE ───── */
     @media (max-width: 1040px) {
       .hero-inner { grid-template-columns: 1fr; gap: 36px; }
+      .focus-grid { grid-template-columns: 1fr; }
       .proof-grid { grid-template-columns: repeat(3, 1fr); }
       .proof-cell { border-bottom: 1px solid var(--rule); padding: 18px 14px; }
       .proof-cell:nth-child(3) { border-right: none; }
@@ -1716,16 +2655,22 @@
     @media (max-width: 820px) {
       .container, .topbar-inner, .proof-grid { padding-left: 20px; padding-right: 20px; }
       .nav-links, .telemetry-pill { display: none; }
+      .topbar-actions [data-shortcut-kbd] { display: none; }
       .menu-toggle { display: inline-flex; }
       .hero { padding-top: 96px; }
+      .folio-kicker { font-size: 10px; letter-spacing: 0.08em; }
+      .hero-title { font-size: clamp(46px, 13vw, 68px); }
+      .colophon-card { padding: 20px 18px 18px; }
+      .colophon-row { grid-template-columns: 78px minmax(0, 1fr); gap: 10px; }
       section, .contact-section { padding: 64px 0; }
       .proof-grid { grid-template-columns: 1fr 1fr; }
       .proof-cell { border-right: none; padding: 16px 8px; border-bottom: 1px solid var(--rule); }
-      .proof-cell:last-child { grid-column: 1 / -1; border-bottom: none; }
-      .work-summary { grid-template-columns: 34px minmax(0, 1fr) 28px; gap: 12px; padding: 20px 4px; }
+      .proof-cell:first-child { padding-left: 8px; }
+      .proof-cell:last-child { grid-column: 1 / -1; border-bottom: none; padding-right: 8px; }
+      .work-summary { grid-template-columns: 34px minmax(0, 1fr) 28px; gap: 12px; padding: 20px 6px; }
       .work-metric { display: none; }
       .work-dossier { padding: 4px 0 24px 0; }
-      .dossier-grid { padding: 18px; gap: 22px; }
+      .dossier-grid { padding: 16px; gap: 20px; }
       .hackathon-spread, .edu-spread, .contact-grid { grid-template-columns: 1fr; gap: 20px; }
       .honor-row { grid-template-columns: 64px minmax(0, 1fr) auto; gap: 10px 14px; }
       .honor-detail { grid-column: 2 / -1; }
@@ -1733,19 +2678,22 @@
       .stack-grid { grid-template-columns: 1fr; }
       .stack-col { border-right: none; border-bottom: 1px solid var(--rule); }
       .stack-col:last-child { border-bottom: none; }
-      .quo-controls { grid-template-columns: 1fr; }
+      .quo-controls, .gate-compare { grid-template-columns: 1fr; }
+      .quo-blueprint { flex-direction: column; align-items: stretch; }
+      .quo-blueprint-meta { border-left: none; border-top: 1px dashed var(--rule); padding-left: 0; padding-top: 10px; }
       .irab-parse-grid { grid-template-columns: 1fr; }
       .aemon-mini-stats { grid-template-columns: 1fr; }
     }
   </style>
 </head>
-<body>
+<body id="top">
 
   <!-- TOP TELEMETRY BAR -->
   <header class="topbar">
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
     <div class="topbar-inner">
       <div class="brand-group">
-        <a href="#top" class="brand-mark" aria-label="Hatem Saadallah Home">H.S<span>.</span></a>
+        <a href="#top" class="brand-mark" id="brandTop" aria-label="Hatem Saadallah Home">H.S<span>.</span></a>
         <div class="telemetry-pill" aria-label="Location and local time">
           <span class="status-dot" aria-hidden="true"></span>
           <span>MILAN · <span id="milanClock">--:-- CET</span> · OPEN TO ROLES</span>
@@ -1753,7 +2701,8 @@
       </div>
 
       <nav aria-label="Primary navigation">
-        <ul class="nav-links">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#focus">Focus</a></li>
           <li><a href="#work">Work</a></li>
           <li><a href="#hackathons">Hackathons</a></li>
           <li><a href="#experience">Experience</a></li>
@@ -1764,11 +2713,18 @@
 
       <div class="topbar-actions">
         <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch color theme">
-          <span id="themeLabel">Ink</span>
+          <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="themeIconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none;" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span id="themeLabel">Paper</span>
         </button>
         <button type="button" class="icon-btn" id="cmdOpen" aria-label="Open command palette">
           <span>Index</span>
-          <span class="kbd">⌘K</span>
+          <span class="kbd" data-shortcut-kbd>⌘K</span>
         </button>
         <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle menu">
           ☰
@@ -1778,6 +2734,7 @@
 
     <div class="mobile-nav" id="mobileNav">
       <ul>
+        <li><a href="#focus">Core Specialization</a></li>
         <li><a href="#work">Selected Work</a></li>
         <li><a href="#hackathons">Hackathons &amp; Awards</a></li>
         <li><a href="#experience">Experience</a></li>
@@ -1788,18 +2745,23 @@
   </header>
 
   <!-- HERO -->
-  <main id="top">
+  <main>
     <div class="hero">
       <canvas id="heroCanvas" aria-hidden="true"></canvas>
 
       <div class="container hero-inner">
         <div>
-          <div class="folio-kicker">Folio № 06 · ML Research &amp; Production Systems</div>
+          <div class="folio-kicker">Folio № 06 · Reinforcement Learning · ML Compilers · Agentic AI</div>
           <h1 class="hero-title">Hatem<br /><em>Saadallah</em></h1>
           <p class="hero-thesis">Models whose gains survive a held-out test, and systems other people can actually run.</p>
+          <div class="spec-pills" aria-label="Core specializations">
+            <a href="#focus" class="spec-pill"><span>01</span>Reinforcement Learning</a>
+            <a href="#focus" class="spec-pill vermilion"><span>02</span>ML Compilers &amp; Kernels</a>
+            <a href="#focus" class="spec-pill sage"><span>03</span>Agentic AI Systems</a>
+          </div>
           <p class="hero-bio">
-            <strong>Machine Learning Engineer</strong>, <strong>Senior Software Engineer</strong>, and <strong>MSc Artificial Intelligence</strong> student at <strong>Bocconi University</strong>.
-            Working across auditable LLM agents, computer vision, and production fintech &amp; commerce infrastructure — based in <strong>Milan</strong>, originally from <strong>Gaza</strong>.
+            <strong>Machine Learning Engineer</strong>, <strong>Senior Software Engineer</strong>, and <strong>MSc Artificial Intelligence</strong> student at <strong>Bocconi University</strong> — specialized in <strong>Reinforcement Learning</strong>, <strong>ML Compilers</strong>, and <strong>Agentic AI</strong>.
+            Working across sequential policy &amp; trajectory optimization, GPU graph/kernel lowering, and verifiable agent systems — based in <strong>Milan</strong>, originally from <strong>Gaza</strong>.
           </p>
           <div class="hero-actions">
             <a href="#work" class="btn btn-primary">Explore Selected Work ↓</a>
@@ -1809,7 +2771,7 @@
           </div>
         </div>
 
-        <aside class="colophon-card" aria-label="Current dossier overview">
+        <aside class="colophon-card spotlight-card" aria-label="Current dossier overview">
           <span class="corner-mark tl" aria-hidden="true">+</span>
           <span class="corner-mark tr" aria-hidden="true">+</span>
           <span class="corner-mark bl" aria-hidden="true">+</span>
@@ -1821,20 +2783,24 @@
           </div>
 
           <div class="colophon-row">
+            <span class="colophon-key">Specialty</span>
+            <span class="colophon-val">Reinforcement Learning · ML Compilers · Agentic AI</span>
+          </div>
+          <div class="colophon-row">
             <span class="colophon-key">Building</span>
-            <span class="colophon-val"><a href="https://github.com/HatemSaadallah/hlab" target="_blank" rel="noopener noreferrer">hlab</a> — checked Rust/Tauri studio for AI research agents</span>
+            <span class="colophon-val"><a href="#work-hlab" data-open-dossier="work-hlab">hlab</a> — checked Rust/Tauri studio for AI research agents</span>
           </div>
           <div class="colophon-row">
             <span class="colophon-key">Studying</span>
-            <span class="colophon-val">MSc Artificial Intelligence · Bocconi University, Milan (Full-time)</span>
+            <span class="colophon-val">MSc Artificial Intelligence · Bocconi University, Milan</span>
           </div>
           <div class="colophon-row">
             <span class="colophon-key">Previously</span>
             <span class="colophon-val">Founding Lead Engineer @ SellAbroad · Senior SWE @ CharityStack &amp; Nsave</span>
           </div>
           <div class="colophon-row">
-            <span class="colophon-key">Stack</span>
-            <span class="colophon-val">PyTorch · Rust · TypeScript · NestJS · Tauri · Slurm</span>
+            <span class="colophon-key">Systems</span>
+            <span class="colophon-val">PyTorch · CUDA / Triton · MLIR / ONNX · Rust · C++ · Slurm</span>
           </div>
 
           <div class="colophon-highlight">
@@ -1844,52 +2810,151 @@
         </aside>
       </div>
 
-      <!-- PROOF LEDGER STRIP -->
+      <!-- INTERACTIVE PROOF LEDGER STRIP -->
       <div class="proof-ledger">
         <div class="proof-grid">
-          <div class="proof-cell">
-            <div class="proof-num">5+ yrs</div>
+          <a href="#experience" class="proof-cell spotlight-card">
+            <div class="proof-top">
+              <div class="proof-num">5+ yrs</div>
+              <span class="proof-arrow" aria-hidden="true">↗</span>
+            </div>
             <div class="proof-label">Production engineering across fintech, commerce &amp; cloud</div>
-          </div>
-          <div class="proof-cell">
-            <div class="proof-num vermilion">$10k</div>
+          </a>
+          <a href="#work-sellabroad" class="proof-cell spotlight-card" data-open-dossier="work-sellabroad">
+            <div class="proof-top">
+              <div class="proof-num vermilion">$10k</div>
+              <span class="proof-arrow" aria-hidden="true">↗</span>
+            </div>
             <div class="proof-label">MRR reached in 2 months at SellAbroad · $500k seed</div>
-          </div>
-          <div class="proof-cell">
-            <div class="proof-num cobalt">+0.70</div>
+          </a>
+          <a href="#work-aemon" class="proof-cell spotlight-card" data-open-dossier="work-aemon">
+            <div class="proof-top">
+              <div class="proof-num cobalt">+0.70</div>
+              <span class="proof-arrow" aria-hidden="true">↗</span>
+            </div>
             <div class="proof-label">aemon 8B blind quality gain across 12/12 unseen companies</div>
-          </div>
-          <div class="proof-cell">
-            <div class="proof-num">508/538</div>
+          </a>
+          <a href="#work-quo-captain" class="proof-cell spotlight-card" data-open-dossier="work-quo-captain">
+            <div class="proof-top">
+              <div class="proof-num">508/538</div>
+              <span class="proof-arrow" aria-hidden="true">↗</span>
+            </div>
             <div class="proof-label">quo-captain Excel sheets reproduced exact to €0.01</div>
-          </div>
-          <div class="proof-cell">
-            <div class="proof-num vermilion">2× 1st</div>
+          </a>
+          <a href="#hackathons" class="proof-cell spotlight-card">
+            <div class="proof-top">
+              <div class="proof-num vermilion">2× 1st</div>
+              <span class="proof-arrow" aria-hidden="true">↗</span>
+            </div>
             <div class="proof-label">Var Group Hackathon '26 Winner &amp; ACM Palestine Champion</div>
-          </div>
+          </a>
         </div>
       </div>
     </div>
+
+    <!-- CORE SPECIALIZATION TRIPTYCH -->
+    <section id="focus">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-kicker">01 / Core Specialization</div>
+            <h2 class="section-title">Three pillars, <em>one stack.</em></h2>
+          </div>
+          <p class="section-note">
+            From multi-turn policy optimization and verifiable agent harnesses down to graph lowering, GPU kernels, and low-latency runtimes.
+          </p>
+        </div>
+
+        <div class="focus-grid">
+          <article class="focus-card spotlight-card reveal">
+            <div>
+              <div class="focus-num">01 · Pillar I</div>
+              <h3 class="focus-title">Reinforcement Learning</h3>
+              <div class="focus-sub">Sequential Decision · Policy &amp; Trajectory Optimization</div>
+              <p class="focus-body">
+                Multi-turn policy optimization (<code>RL</code>, <code>GRPO</code>, <code>DPO</code>, trajectory distillation) and credit assignment over long-horizon tool-use rollouts. Designing <strong>non-gameable mechanical verifiers</strong> and pre-registered evaluation harnesses where policy gains survive held-out environments.
+              </p>
+            </div>
+            <div>
+              <div class="tag-row">
+                <span class="tag">Policy Gradients</span>
+                <span class="tag">GRPO / TRL</span>
+                <span class="tag">Verifiable Rewards</span>
+                <span class="tag">Rollout Replay</span>
+              </div>
+              <div class="link-row">
+                <a href="#work-aemon" class="doc-link" data-open-dossier="work-aemon">Trajectory Post-Training (aemon) →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="focus-card vermilion-top spotlight-card reveal">
+            <div>
+              <div class="focus-num">02 · Pillar II</div>
+              <h3 class="focus-title">ML Compilers</h3>
+              <div class="focus-sub">Graph Lowering · GPU Kernels · Quantized Runtimes</div>
+              <p class="focus-body">
+                Bridging high-level PyTorch models and hardware execution: graph capture &amp; compiler IRs (<code>torch.compile</code> / TorchInductor, <code>MLIR</code>, <code>LLVM</code>, <code>ONNX</code>), operator fusion &amp; custom GPU kernels (<code>CUDA</code>, <code>Triton</code>), A100 profiling, and quantized C++/Rust inference (<code>llama.cpp</code> 4-bit <code>GGUF</code> at <strong>$0.019/run</strong>).
+              </p>
+            </div>
+            <div>
+              <div class="tag-row">
+                <span class="tag">MLIR / LLVM</span>
+                <span class="tag">CUDA / Triton</span>
+                <span class="tag">TorchInductor</span>
+                <span class="tag">ONNX / GGUF</span>
+              </div>
+              <div class="link-row">
+                <a href="#work-rtdetr" class="doc-link" data-open-dossier="work-rtdetr">A100 CUDA &amp; Gate Ablation →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="focus-card sage-top spotlight-card reveal">
+            <div>
+              <div class="focus-num">03 · Pillar III</div>
+              <h3 class="focus-title">Agentic AI</h3>
+              <div class="focus-sub">Guarded Tool Harnesses · Checked Research Studios</div>
+              <p class="focus-body">
+                Building auditable agent systems where weights and runtime guards act as complements: distilling investigative procedures into small open models (<code>aemon</code> 3B/8B with <code>AgentTune</code> &amp; <code>AuditKIT</code>) and orchestrating DAG-gated AI research agents in <code>hlab</code> (Rust, Tauri 2, <code>MCP</code>, Slurm).
+              </p>
+            </div>
+            <div>
+              <div class="tag-row">
+                <span class="tag">AgentTune</span>
+                <span class="tag">AuditKIT</span>
+                <span class="tag">MCP / Tool Guards</span>
+                <span class="tag">Rust / Tauri DAGs</span>
+              </div>
+              <div class="link-row">
+                <a href="#work-hlab" class="doc-link" data-open-dossier="work-hlab">Checked Agent Studio (hlab) →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
     <!-- SELECTED WORK: INTERACTIVE SPECIMEN LEDGER -->
     <section id="work">
       <div class="container">
         <div class="section-head reveal">
           <div>
-            <div class="section-kicker">01 / Selected Work</div>
+            <div class="section-kicker">02 / Selected Work</div>
             <h2 class="section-title">Specimen <em>ledger.</em></h2>
           </div>
           <p class="section-note">
-            Research artifacts, hackathon builds, and production systems. Expand any entry for benchmarks, real figures, or interactive demos.
+            Agentic systems, post-training &amp; architecture studies, hackathon builds, and production infrastructure. Expand any entry for live simulators or ablations.
           </p>
         </div>
 
         <div class="work-toolbar reveal">
           <div class="filter-group" role="tablist" aria-label="Filter selected work">
             <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All (6)</button>
-            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="ai">AI &amp; ML (5)</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="agents">Agentic AI &amp; RL (3)</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="ml">ML &amp; Compilers (4)</button>
             <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="hackathons">Hackathons (2)</button>
-            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="systems">Systems &amp; Products (3)</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="systems">Production Systems (3)</button>
           </div>
           <button type="button" class="expand-all-btn" id="toggleAllDossiers">Expand all dossiers</button>
         </div>
@@ -1897,7 +2962,7 @@
         <div class="work-ledger" id="workLedger">
 
           <!-- 01 HLAB -->
-          <article class="work-item open reveal" id="work-hlab" data-cats="ai systems">
+          <article class="work-item open reveal" id="work-hlab" data-cats="agents ml systems">
             <button type="button" class="work-summary work-toggle" aria-expanded="true">
               <span class="work-idx">01</span>
               <span class="work-head-col">
@@ -1938,13 +3003,19 @@
 
                 <figure class="figure-box">
                   <div class="figure-bar">
-                    <span>FIG 1.1 · WORKFLOW GRAPH</span>
-                    <span>LINUX / MACOS / WINDOWS</span>
+                    <span id="hlabFigLabel">FIG 1.1 · WORKFLOW DAG</span>
+                    <div class="visual-tabs" role="tablist" aria-label="hlab studio screenshots">
+                      <button type="button" class="visual-tab active" role="tab" aria-selected="true" data-hlab-tab="workflow">DAG</button>
+                      <button type="button" class="visual-tab" role="tab" aria-selected="false" data-hlab-tab="runs">Live Runs</button>
+                      <button type="button" class="visual-tab" role="tab" aria-selected="false" data-hlab-tab="fingerprint">Tamper Gate</button>
+                      <button type="button" class="visual-tab" role="tab" aria-selected="false" data-hlab-tab="compute">Slurm</button>
+                    </div>
                   </div>
-                  <div class="figure-media">
-                    <img src="https://raw.githubusercontent.com/HatemSaadallah/hlab/main/docs/images/workflow.png" alt="hlab workflow graph, live substep execution, and studio project chat" onerror="this.parentElement.classList.add('img-failed')" />
+                  <div class="figure-media zoomable" data-lightbox-src="https://raw.githubusercontent.com/HatemSaadallah/hlab/main/docs/images/workflow.png" data-lightbox-caption="hlab: Approved experiment DAG with live substep verification gates, fingerprint tracking, and studio chat." id="hlabMediaBox">
+                    <img id="hlabGalleryImg" src="https://raw.githubusercontent.com/HatemSaadallah/hlab/main/docs/images/workflow.png" alt="hlab workflow graph, live substep execution, and studio project chat" onerror="this.parentElement.classList.add('img-failed')" />
+                    <span class="zoom-hint">Click to zoom</span>
                   </div>
-                  <figcaption class="figure-caption">
+                  <figcaption class="figure-caption" id="hlabFigCaption">
                     Approved experiment DAG with live substep verification gates, fingerprint tracking, and studio chat.
                   </figcaption>
                 </figure>
@@ -1953,7 +3024,7 @@
           </article>
 
           <!-- 02 AEMON (LEXSI HACKATHON) -->
-          <article class="work-item open reveal" id="work-aemon" data-cats="ai hackathons">
+          <article class="work-item open reveal" id="work-aemon" data-cats="agents ml hackathons">
             <button type="button" class="work-summary work-toggle" aria-expanded="true">
               <span class="work-idx">02</span>
               <span class="work-head-col">
@@ -2005,38 +3076,52 @@
                   <div class="figure-bar">
                     <span>FIG 2.1 · STAGE 2 EVIDENCE</span>
                     <div class="visual-tabs" role="tablist" aria-label="aemon visual views">
-                      <button type="button" class="visual-tab active" data-aemon-tab="matrix">2×2 Ablation</button>
-                      <button type="button" class="visual-tab" data-aemon-tab="slides">Slides</button>
-                      <button type="button" class="visual-tab" data-aemon-tab="chart">Stage 1 Chart</button>
+                      <button type="button" class="visual-tab active" role="tab" aria-selected="true" data-aemon-tab="matrix">2×2 Ablation</button>
+                      <button type="button" class="visual-tab" role="tab" aria-selected="false" data-aemon-tab="replay">Guard Replay</button>
+                      <button type="button" class="visual-tab" role="tab" aria-selected="false" data-aemon-tab="video">Video</button>
+                      <button type="button" class="visual-tab" role="tab" aria-selected="false" data-aemon-tab="slides">Slides</button>
+                      <button type="button" class="visual-tab" role="tab" aria-selected="false" data-aemon-tab="chart">Stage 1</button>
                     </div>
                   </div>
 
-                  <div class="aemon-pane active" id="aemonPaneMatrix">
+                  <div class="tab-pane active" id="aemonPaneMatrix">
                     <div class="ablation-table-wrap">
                       <table class="ablation-table" aria-label="Weights and harness complementarity on test set 3">
                         <thead>
                           <tr>
-                            <th>Aya Expanse 8B (Test 3)</th>
+                            <th>Arm (12 Unseen Co.)</th>
                             <th>No Guards</th>
                             <th>Six Guards</th>
-                            <th>Guards Add</th>
+                            <th>Δ Guards</th>
                           </tr>
                         </thead>
                         <tbody>
                           <tr>
                             <td>Prompted 8B</td>
-                            <td>0.87 (1/96)</td>
-                            <td>1.01 (2/96)</td>
+                            <td>
+                              0.87 (1/96)
+                              <div class="mini-bar-track"><div class="mini-bar-fill" style="width:29%"></div></div>
+                            </td>
+                            <td>
+                              1.01 (2/96)
+                              <div class="mini-bar-track"><div class="mini-bar-fill" style="width:34%"></div></div>
+                            </td>
                             <td>+0.14</td>
                           </tr>
                           <tr>
                             <td><strong>Fine-tuned 8B</strong></td>
-                            <td>1.23 (34/96)</td>
-                            <td class="cell-best">1.71 (81/96)</td>
+                            <td>
+                              1.23 (34/96)
+                              <div class="mini-bar-track"><div class="mini-bar-fill cobalt" style="width:41%"></div></div>
+                            </td>
+                            <td class="cell-best">
+                              1.71 (81/96)
+                              <div class="mini-bar-track"><div class="mini-bar-fill cobalt" style="width:84%"></div></div>
+                            </td>
                             <td class="cell-delta">+0.48</td>
                           </tr>
                           <tr>
-                            <td>Fine-tuning adds</td>
+                            <td>Fine-tuning Δ</td>
                             <td>+0.36</td>
                             <td class="cell-delta">+0.70 [0.61, 0.79]</td>
                             <td>Complements</td>
@@ -2060,15 +3145,44 @@
                     </div>
                   </div>
 
-                  <div class="aemon-pane" id="aemonPaneSlides">
-                    <div class="figure-media">
-                      <img src="https://raw.githubusercontent.com/HatemSaadallah/aemon/main/docs/stage2/figures/slides_preview.png" alt="aemon Stage 2 presentation slides preview" loading="lazy" onerror="this.parentElement.classList.add('img-failed')" />
+                  <div class="tab-pane" id="aemonPaneReplay">
+                    <div class="trace-wrap" aria-label="AuditKIT guarded tool replay">
+                      <div class="trace-bar">
+                        <div class="trace-steps" role="tablist" aria-label="Investigation trace steps">
+                          <button type="button" class="trace-step-btn active" role="tab" aria-selected="true" data-trace-step="0">01 Frame</button>
+                          <button type="button" class="trace-step-btn" role="tab" aria-selected="false" data-trace-step="1">02 Guard Refusal</button>
+                          <button type="button" class="trace-step-btn" role="tab" aria-selected="false" data-trace-step="2">03 Verbatim Fix</button>
+                          <button type="button" class="trace-step-btn" role="tab" aria-selected="false" data-trace-step="3">04 Falsify</button>
+                        </div>
+                        <button type="button" class="trace-next-btn" id="traceNextBtn">Next step →</button>
+                      </div>
+                      <div class="trace-card" id="aemonTraceCard"></div>
                     </div>
                   </div>
 
-                  <div class="aemon-pane" id="aemonPaneChart">
-                    <div class="figure-media">
-                      <img id="aemonQualityImg" src="https://raw.githubusercontent.com/HatemSaadallah/aemon/main/docs/figures/quality-light.png" alt="aemon Stage 1 blind quality chart: 1.48 fine-tuned vs 0.65 base model" loading="lazy" onerror="this.parentElement.classList.add('img-failed')" />
+                  <div class="tab-pane" id="aemonPaneVideo">
+                    <div id="aemonVideoSlot">
+                      <button type="button" class="video-facade" id="aemonPlayBtn" aria-label="Play aemon Stage 2 presentation video on YouTube">
+                        <img src="https://img.youtube.com/vi/ChovfdwBemo/maxresdefault.jpg" alt="aemon Stage 2 YouTube presentation thumbnail" loading="lazy" />
+                        <span class="video-play-btn" aria-hidden="true">
+                          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"></polygon></svg>
+                        </span>
+                        <span class="video-badge-label">PLAY PRESENTATION · YOUTUBE</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="tab-pane" id="aemonPaneSlides">
+                    <div class="figure-media zoomable" data-lightbox-src="https://raw.githubusercontent.com/HatemSaadallah/aemon/main/docs/stage2/figures/slides_preview.png" data-lightbox-caption="aemon Stage 2: 15-slide presentation deck preview — +0.70 blind quality across 12/12 unseen companies.">
+                      <img src="https://raw.githubusercontent.com/HatemSaadallah/aemon/main/docs/stage2/figures/slides_preview.png" alt="aemon Stage 2 presentation slides preview" loading="lazy" onerror="this.parentElement.classList.add('img-failed')" />
+                      <span class="zoom-hint">Click to zoom</span>
+                    </div>
+                  </div>
+
+                  <div class="tab-pane" id="aemonPaneChart">
+                    <div class="figure-media zoomable" id="aemonQualityWrap" data-lightbox-src="https://raw.githubusercontent.com/HatemSaadallah/aemon/main/docs/figures/quality-dark.png" data-lightbox-caption="aemon Stage 1 blind quality chart: 1.48 fine-tuned Tiny Aya 3.35B vs 0.65 base model.">
+                      <img id="aemonQualityImg" src="https://raw.githubusercontent.com/HatemSaadallah/aemon/main/docs/figures/quality-dark.png" alt="aemon Stage 1 blind quality chart: 1.48 fine-tuned vs 0.65 base model" loading="lazy" onerror="this.parentElement.classList.add('img-failed')" />
+                      <span class="zoom-hint">Click to zoom</span>
                     </div>
                   </div>
 
@@ -2081,7 +3195,7 @@
           </article>
 
           <!-- 03 QUO-CAPTAIN (VAR GROUP HACKATHON WINNER) -->
-          <article class="work-item open reveal" id="work-quo-captain" data-cats="hackathons systems ai">
+          <article class="work-item open reveal" id="work-quo-captain" data-cats="agents hackathons systems">
             <button type="button" class="work-summary work-toggle" aria-expanded="true">
               <span class="work-idx">03</span>
               <span class="work-head-col">
@@ -2130,9 +3244,26 @@
                   </div>
                   <div class="widget-body">
                     <div class="preset-row" role="group" aria-label="Historical catalog presets">
-                      <button type="button" class="preset-btn active" data-quo-preset="balcony">2560×1600 Balcony Glass</button>
+                      <button type="button" class="preset-btn active" data-quo-preset="balcony">2560×1600 Balcony</button>
                       <button type="button" class="preset-btn" data-quo-preset="door">1800×2100 Cabin Slider</button>
                       <button type="button" class="preset-btn" data-quo-preset="panoramic">3200×1400 Panoramic</button>
+                    </div>
+
+                    <!-- Live Proportional Marine Glass Blueprint -->
+                    <div class="quo-blueprint">
+                      <div class="quo-svg-wrap">
+                        <svg id="quoSvg" width="190" height="82" viewBox="0 0 190 82" aria-label="Live glass panel schematic">
+                          <rect id="quoPanelRect" x="35" y="14" width="110" height="52" rx="2" fill="rgba(110,168,255,0.16)" stroke="var(--cobalt)" stroke-width="1.5" />
+                          <line id="quoMullion" x1="90" y1="14" x2="90" y2="66" stroke="var(--cobalt)" stroke-opacity="0.7" stroke-dasharray="3 2" />
+                          <text id="quoDimW" x="90" y="10" text-anchor="middle" fill="var(--ink-2)" font-family="JetBrains Mono, monospace" font-size="9.5">2560 mm</text>
+                          <text id="quoDimH" x="152" y="43" text-anchor="start" fill="var(--ink-2)" font-family="JetBrains Mono, monospace" font-size="9.5">1600</text>
+                        </svg>
+                      </div>
+                      <div class="quo-blueprint-meta">
+                        <div>Area: <strong id="quoAreaSqm">4.10 m²</strong></div>
+                        <div>Scale: <strong id="quoScalePct">100%</strong> ref</div>
+                        <div>Batch: <strong id="quoBatchSqm">196.6 m²</strong></div>
+                      </div>
                     </div>
 
                     <div class="quo-controls">
@@ -2151,7 +3282,7 @@
                     </div>
 
                     <div class="formula-bar" id="quoFormula">
-                      <span>fx</span>=ROUND(MAT*(W*H/4.096e6) + MDO + ENG_FIXED/QTY, 2)
+                      <span>fx</span>=ROUND(1240*(2560*1600/4.096e6) + 510 + 8760/48, 2)
                     </div>
 
                     <div class="quo-result-grid" id="quoOutput">
@@ -2162,6 +3293,19 @@
                       <div class="quo-metric">
                         <div class="quo-metric-label">Line Total (ELENCO COSTI)</div>
                         <div class="quo-metric-val accent" id="quoLineTotal">€92,760.00</div>
+                      </div>
+                    </div>
+
+                    <div class="quo-breakdown">
+                      <div class="quo-stack-bar" aria-label="Unit cost breakdown">
+                        <div class="quo-seg-mat" id="quoBarMat" style="width:64%"></div>
+                        <div class="quo-seg-mdo" id="quoBarMdo" style="width:26%"></div>
+                        <div class="quo-seg-eng" id="quoBarEng" style="width:10%"></div>
+                      </div>
+                      <div class="quo-legend">
+                        <span><i style="background:var(--cobalt)"></i>Mat <span id="quoPctMat">64%</span></span>
+                        <span><i style="background:var(--sage)"></i>MDO <span id="quoPctMdo">26%</span></span>
+                        <span><i style="background:var(--vermilion)"></i>Eng/unit <span id="quoPctEng">10%</span></span>
                       </div>
                     </div>
 
@@ -2176,7 +3320,7 @@
           </article>
 
           <!-- 04 RT-DETR -->
-          <article class="work-item reveal" id="work-rtdetr" data-cats="ai">
+          <article class="work-item reveal" id="work-rtdetr" data-cats="ml">
             <button type="button" class="work-summary work-toggle" aria-expanded="false">
               <span class="work-idx">04</span>
               <span class="work-head-col">
@@ -2195,10 +3339,10 @@
               <div class="dossier-grid">
                 <div class="dossier-copy">
                   <p>
-                    Introduces a <strong>decoder-to-encoder cross-attention feedback module</strong> for real-time transformer detection. Identifies a subtle optimization failure — an unconstrained learnable gate can be silently driven to zero by the optimizer — and fixes it with a one-line gate-floor reparameterization paired with a P2/P3-only feature-level mask.
+                    Introduces a <strong>decoder-to-encoder cross-attention feedback module</strong> for real-time transformer detection. Identifies a subtle optimization failure — an unconstrained learnable gate can be silently driven toward zero by the optimizer — and fixes it with a zero-parameter gate-floor reparameterization paired with a P2/P3-only feature-level mask.
                   </p>
                   <div class="result-callout">
-                    <strong>Causal ablation on COCO val2017:</strong> <strong>+0.99 AP<sub>S</sub></strong> same-checkpoint contribution (33.26 → 34.25), where the unconstrained v1 baseline of the exact same mechanism contributed 0.00.
+                    <strong>Causal ablation on COCO val2017:</strong> <strong>+0.99 AP<sub>S</sub></strong> same-checkpoint contribution (33.26 → 34.25) and <strong>+0.57 AP</strong> overall, where the unconstrained v1 baseline of the exact same mechanism contributed 0.00 AP<sub>S</sub>.
                   </div>
                   <div class="tag-row">
                     <span class="tag">PyTorch</span>
@@ -2216,12 +3360,67 @@
 
                 <figure class="figure-box">
                   <div class="figure-bar">
-                    <span>FIG 4.1 · SAME-CHECKPOINT ABLATION</span>
-                    <span>COCO VAL2017</span>
+                    <span>FIG 4.1 · COCO VAL2017</span>
+                    <div class="visual-tabs" role="tablist" aria-label="RT-DETR visual views">
+                      <button type="button" class="visual-tab active" role="tab" aria-selected="true" data-rtdetr-tab="gate">Gate Curve &amp; Δ</button>
+                      <button type="button" class="visual-tab" role="tab" aria-selected="false" data-rtdetr-tab="ablation">Paper Plot</button>
+                    </div>
                   </div>
-                  <div class="figure-media">
-                    <img src="https://raw.githubusercontent.com/HatemSaadallah/feedback-augmented-rtdetr/main/report/figures/ablation_bars.png" alt="v2 same-checkpoint ablation showing +0.99 AP_S gain" loading="lazy" onerror="this.parentElement.classList.add('img-failed')" />
+
+                  <div class="tab-pane active" id="rtdetrPaneGate">
+                    <div class="gate-sim">
+                      <div class="gate-slider-row">
+                        <span>Learned gate logit <strong>α = <span id="gateAlphaVal">-2.00</span></strong></span>
+                        <span>floor = 0.10 · P2/P3 mask</span>
+                      </div>
+                      <input type="range" id="gateAlphaSlider" class="gate-range" min="-5" max="3" step="0.1" value="-2" aria-label="Gate logit alpha slider" />
+
+                      <div class="gate-curve-box">
+                        <svg class="gate-curve-svg" viewBox="0 0 280 86" aria-label="v1 sigmoid vs v2 floored gate curve">
+                          <!-- Floor line y=0.10 (mapped to y=68 in [10..76]) -->
+                          <line x1="24" y1="76" x2="268" y2="76" stroke="var(--rule-strong)" stroke-width="1" />
+                          <line x1="24" y1="69.4" x2="268" y2="69.4" stroke="var(--vermilion)" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="3 3" />
+                          <text x="26" y="66.5" fill="var(--vermilion)" font-family="JetBrains Mono, monospace" font-size="8">floor = 0.10</text>
+                          <path id="gatePathV1" d="" fill="none" stroke="var(--muted)" stroke-width="1.6" stroke-dasharray="3 2" />
+                          <path id="gatePathV2" d="" fill="none" stroke="var(--cobalt)" stroke-width="2" />
+                          <line id="gateCursorLine" x1="115" y1="10" x2="115" y2="76" stroke="var(--rule-strong)" stroke-width="1" />
+                          <circle id="gateDotV1" cx="115" cy="68" r="3.5" fill="var(--muted)" />
+                          <circle id="gateDotV2" cx="115" cy="62" r="4.2" fill="var(--cobalt)" stroke="var(--bg)" stroke-width="1.2" />
+                        </svg>
+                      </div>
+
+                      <div class="gate-compare">
+                        <div class="gate-card">
+                          <div class="gate-card-label">v1 Unconstrained Gate</div>
+                          <div class="gate-card-val" id="gateV1Val">0.119</div>
+                          <div class="gate-card-formula">σ(α) → collapses · ΔAP_S = 0.00</div>
+                        </div>
+                        <div class="gate-card v2">
+                          <div class="gate-card-label">v2 Floored Gate (0 new params)</div>
+                          <div class="gate-card-val" id="gateV2Val">0.207</div>
+                          <div class="gate-card-formula">0.1 + 0.9·σ(α) ≥ 0.10 · ΔAP_S = +0.99</div>
+                        </div>
+                      </div>
+                      <table class="ablation-table" aria-label="RT-DETR v1 vs v2 same-checkpoint COCO deltas">
+                        <thead>
+                          <tr><th>COCO val2017</th><th>v1 Δ</th><th>v2 Δ (Floored + P2/P3)</th></tr>
+                        </thead>
+                        <tbody>
+                          <tr><td><strong>AP_S (small)</strong></td><td>0.00</td><td class="cell-delta">+0.99 (33.26 → 34.25)</td></tr>
+                          <tr><td>AP (overall)</td><td>+0.09</td><td class="cell-best">+0.57 (51.53 → 52.10)</td></tr>
+                          <tr><td>AP_M / AP_L</td><td>+0.10 / +0.20</td><td>+0.42 / +0.50</td></tr>
+                        </tbody>
+                      </table>
+                    </div>
                   </div>
+
+                  <div class="tab-pane" id="rtdetrPaneAblation">
+                    <div class="figure-media light-plate zoomable" data-lightbox-src="https://raw.githubusercontent.com/HatemSaadallah/feedback-augmented-rtdetr/main/report/figures/ablation_bars.png" data-lightbox-caption="Feedback-Augmented RT-DETR: Same-checkpoint ablation on COCO val2017 confirming +0.99 AP_S causal lift." data-lightbox-light="true">
+                      <img src="https://raw.githubusercontent.com/HatemSaadallah/feedback-augmented-rtdetr/main/report/figures/ablation_bars.png" alt="v2 same-checkpoint ablation showing +0.99 AP_S gain" loading="lazy" onerror="this.parentElement.classList.add('img-failed')" />
+                      <span class="zoom-hint">Click to zoom</span>
+                    </div>
+                  </div>
+
                   <figcaption class="figure-caption">
                     Isolating the feedback pathway on identical checkpoints confirms +0.99 AP_S causal lift on small objects.
                   </figcaption>
@@ -2231,7 +3430,7 @@
           </article>
 
           <!-- 05 I'RAB ARABIC NLP -->
-          <article class="work-item reveal" id="work-irab" data-cats="ai">
+          <article class="work-item reveal" id="work-irab" data-cats="ml">
             <button type="button" class="work-summary work-toggle" aria-expanded="false">
               <span class="work-idx">05</span>
               <span class="work-head-col">
@@ -2253,7 +3452,7 @@
                     An explainable Arabic NLP study and system (<em>Per-Word Arabic I'rāb Generation: A Comparison Study with a Cross-Register Audit</em>) evaluating structured grammatical analysis — POS, case, syntactic role, and marker — alongside multi-task diacritization so every prediction carries explicit syntactic justification.
                   </p>
                   <div class="result-callout">
-                    <strong>Two headline findings across 11 systems (MSA news + 5,007-word Quranic MASAQ):</strong> Open-weight scaling from <strong>296M to 13B</strong> (AraT5v2 → AceGPT-13B) on a 77K Haiku-distilled corpus is <strong>teacher-bound</strong> (pairwise McNemar <em>p</em> = 1.000), while cross-register shift breaks the strongest frontier model the most (<strong>+61.7 pp</strong> role-F1 drop on Claude Sonnet 4.5 + RAG).
+                    <strong>Two headline findings across 11 systems (MSA news + 5,007-word Quranic MASAQ):</strong> Open-weight scaling from <strong>296M to 13B</strong> (AraT5v2 → AceGPT-13B) on a 77K Haiku-distilled corpus is <strong>teacher-bound</strong> (pairwise McNemar <em>p</em> = 1.000), while cross-register shift breaks the strongest frontier model the most — a <strong>61.7 pp role-F1 drop</strong> on Claude Sonnet 4.5 + RAG (75.7 → 14.1, retaining just 19%).
                   </div>
                   <div class="tag-row">
                     <span class="tag">PyTorch Lightning</span>
@@ -2269,21 +3468,73 @@
                   </div>
                 </div>
 
-                <!-- Interactive 3-Stage Arabic I'rab Stepper -->
-                <div class="widget-box" aria-label="Interactive Arabic diacritization and grammatical analysis stepper">
+                <!-- Interactive 3-Stage Arabic I'rab Stepper + Cross-Register Audit -->
+                <div class="widget-box" aria-label="Interactive Arabic diacritization and cross-register audit">
                   <div class="widget-header">
-                    <span>INTERACTIVE · MULTI-TASK PIPELINE</span>
-                    <span class="widget-live-tag">STEPPER</span>
-                  </div>
-                  <div class="widget-body">
-                    <div class="irab-steps" role="tablist" aria-label="Arabic NLP pipeline stages">
-                      <button type="button" class="irab-step-btn active" role="tab" aria-selected="true" data-irab-step="0">01 Plain Text</button>
-                      <button type="button" class="irab-step-btn" role="tab" aria-selected="false" data-irab-step="1">02 + Tashkīl</button>
-                      <button type="button" class="irab-step-btn" role="tab" aria-selected="false" data-irab-step="2">03 + I'rāb</button>
+                    <span>INTERACTIVE · I'RĀB &amp; REGISTER AUDIT</span>
+                    <div class="visual-tabs" role="tablist" aria-label="Arabic NLP widget views">
+                      <button type="button" class="visual-tab active" role="tab" aria-selected="true" data-irab-view="stepper">Stepper</button>
+                      <button type="button" class="visual-tab" role="tab" aria-selected="false" data-irab-view="audit">Cross-Register</button>
                     </div>
-                    <div class="irab-stage-box" id="irabStage">
-                      <div class="arabic-sample">ذهب الولد</div>
-                      <div class="irab-gloss">Raw undiacritized input — case endings &amp; vowel marks are absent.</div>
+                  </div>
+
+                  <div class="tab-pane active" id="irabPaneStepper">
+                    <div class="widget-body">
+                      <div class="irab-examples">
+                        <span class="irab-ex-label">Sentence</span>
+                        <div class="preset-row" style="margin-bottom:0;" role="group" aria-label="Arabic example sentences">
+                          <button type="button" class="preset-btn ar-preset-btn active" data-irab-ex="0">ذهب الولد</button>
+                          <button type="button" class="preset-btn ar-preset-btn" data-irab-ex="1">إن العلم نور</button>
+                          <button type="button" class="preset-btn ar-preset-btn" data-irab-ex="2">ما حضر إلا زيد</button>
+                        </div>
+                      </div>
+                      <div class="irab-steps" role="tablist" aria-label="Arabic NLP pipeline stages">
+                        <button type="button" class="irab-step-btn active" role="tab" aria-selected="true" data-irab-step="0">01 Plain Text</button>
+                        <button type="button" class="irab-step-btn" role="tab" aria-selected="false" data-irab-step="1">02 + Tashkīl</button>
+                        <button type="button" class="irab-step-btn" role="tab" aria-selected="false" data-irab-step="2">03 + I'rāb</button>
+                      </div>
+                      <div class="irab-stage-box" id="irabStage">
+                        <div class="arabic-sample">ذهب الولد</div>
+                        <div class="irab-gloss">Stage 01 · Raw undiacritized text — vowels &amp; syntactic case endings are omitted.</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="tab-pane" id="irabPaneAudit">
+                    <div class="xreg-list">
+                      <div>
+                        <div class="xreg-row-head">
+                          <strong>Claude Sonnet 4.5 + RAG</strong>
+                          <span class="xreg-delta">−61.7 pp (retains 19%)</span>
+                        </div>
+                        <div class="xreg-bars">
+                          <div class="xreg-bar-line"><span>MSA News</span><div class="xreg-track"><div class="xreg-fill-msa" style="width:75.7%"></div></div><span>75.7</span></div>
+                          <div class="xreg-bar-line"><span>Quranic</span><div class="xreg-track"><div class="xreg-fill-qur" style="width:14.1%"></div></div><span>14.1</span></div>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="xreg-row-head">
+                          <strong>AceGPT-13B (Fine-tuned)</strong>
+                          <span class="xreg-delta">−38.2 pp</span>
+                        </div>
+                        <div class="xreg-bars">
+                          <div class="xreg-bar-line"><span>MSA News</span><div class="xreg-track"><div class="xreg-fill-msa" style="width:60.4%"></div></div><span>60.4</span></div>
+                          <div class="xreg-bar-line"><span>Quranic</span><div class="xreg-track"><div class="xreg-fill-qur" style="width:22.2%"></div></div><span>22.2</span></div>
+                        </div>
+                      </div>
+                      <div>
+                        <div class="xreg-row-head">
+                          <strong>Stanza (UD Pipeline)</strong>
+                          <span class="xreg-delta stable">+7.2 pp (stable)</span>
+                        </div>
+                        <div class="xreg-bars">
+                          <div class="xreg-bar-line"><span>MSA News</span><div class="xreg-track"><div class="xreg-fill-msa" style="width:10.4%"></div></div><span>10.4</span></div>
+                          <div class="xreg-bar-line"><span>Quranic</span><div class="xreg-track"><div class="xreg-fill-qur stable" style="width:17.6%"></div></div><span>17.6</span></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="figure-caption">
+                      Role-F1 (%) from MSA Gazelle to 5,007-word Quranic MASAQ. Removing MSA retrieval widens Sonnet's drop to 67.0 pp.
                     </div>
                   </div>
                 </div>
@@ -2308,10 +3559,10 @@
             </button>
 
             <div class="work-dossier">
-              <div class="dossier-grid single-col">
+              <div class="dossier-grid">
                 <div class="dossier-copy">
                   <p>
-                    Led engineering as Founding Lead Engineer (team of 3) to build a custom Shopify geo-targeting checkout tailored for GCC &amp; MENA buyers — integrating local payment methods (<strong>Paymob</strong>, <strong>Tabby</strong>, <strong>Tamara</strong>, Stripe), express checkout flows, and multi-currency settlement.
+                    Led engineering as <strong>Founding Lead Engineer</strong> (team of 3) to build a custom Shopify geo-targeting checkout tailored for GCC &amp; MENA buyers — integrating regional payment rails (<strong>Paymob</strong>, <strong>Tabby</strong>, <strong>Tamara</strong>, Stripe), express checkout flows, and multi-currency settlement.
                   </p>
                   <div class="result-callout vermilion">
                     <strong>Commercial traction:</strong> Reached <strong>$10k MRR within 2 months</strong> of launch and supported a <strong>$500k seed round</strong>.
@@ -2324,6 +3575,40 @@
                     <span class="tag">Tabby</span>
                     <span class="tag">Tamara</span>
                     <span class="tag">Stripe</span>
+                  </div>
+                </div>
+
+                <div class="widget-box" aria-label="SellAbroad checkout architecture summary">
+                  <div class="widget-header">
+                    <span>ARCHITECTURE · CROSS-BORDER CHECKOUT</span>
+                    <span class="widget-live-tag">PRODUCTION</span>
+                  </div>
+                  <div class="arch-flow">
+                    <div class="arch-step">
+                      <div class="arch-step-label">01 · Edge Geo-Routing</div>
+                      <div class="arch-step-title">GCC &amp; MENA Buyer Detection</div>
+                      <div class="arch-step-sub">Local currency pricing · RTL-ready express checkout</div>
+                    </div>
+                    <div class="arch-arrow" aria-hidden="true">↓</div>
+                    <div class="arch-step">
+                      <div class="arch-step-label">02 · Orchestrated Payment Rails</div>
+                      <div class="arch-step-title">Paymob · Tabby · Tamara · Stripe</div>
+                      <div class="arch-step-sub">BNPL &amp; regional cards · NestJS webhook settlement</div>
+                    </div>
+                    <div class="aemon-mini-stats" style="margin-top:2px;">
+                      <div class="aemon-mini-stat">
+                        <strong>$10k</strong>
+                        <span>MRR in 60 days</span>
+                      </div>
+                      <div class="aemon-mini-stat">
+                        <strong>$500k</strong>
+                        <span>Seed supported</span>
+                      </div>
+                      <div class="aemon-mini-stat">
+                        <strong>3 Eng</strong>
+                        <span>Team led</span>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -2339,7 +3624,7 @@
       <div class="container">
         <div class="section-head reveal">
           <div>
-            <div class="section-kicker">02 / Hackathons &amp; Competitions</div>
+            <div class="section-kicker">03 / Hackathons &amp; Competitions</div>
             <h2 class="section-title">Built under <em>the clock.</em></h2>
           </div>
           <p class="section-note">
@@ -2348,7 +3633,7 @@
         </div>
 
         <div class="hackathon-spread">
-          <article class="hack-card reveal">
+          <article class="hack-card spotlight-card reveal">
             <div>
               <div class="hack-top-row">
                 <span class="badge badge-vermilion">1st Place · Winner</span>
@@ -2374,7 +3659,7 @@
             </div>
           </article>
 
-          <article class="hack-card cobalt-top reveal">
+          <article class="hack-card cobalt-top spotlight-card reveal">
             <div>
               <div class="hack-top-row">
                 <span class="badge badge-cobalt">Track 3 · Stage 2</span>
@@ -2436,7 +3721,7 @@
       <div class="container">
         <div class="section-head reveal">
           <div>
-            <div class="section-kicker">03 / Experience</div>
+            <div class="section-kicker">04 / Experience</div>
             <h2 class="section-title">Where I've <em>shipped.</em></h2>
           </div>
           <p class="section-note">
@@ -2450,7 +3735,7 @@
             <div>
               <div class="exp-company">SellAbroad</div>
               <div class="exp-meta">May 2025 — Jan 2026<br />UAE (Remote)</div>
-              <span class="badge badge-neutral">Past</span>
+              <span class="badge badge-vermilion">$10k MRR · $500k Seed</span>
             </div>
             <div>
               <div class="exp-role">Founding Lead Engineer</div>
@@ -2468,7 +3753,7 @@
             <div>
               <div class="exp-company">CharityStack</div>
               <div class="exp-meta">2025<br />United States (Remote)</div>
-              <span class="badge badge-neutral">Past</span>
+              <span class="badge badge-neutral">Fintech</span>
             </div>
             <div>
               <div class="exp-role">Senior Software Engineer</div>
@@ -2486,7 +3771,7 @@
             <div>
               <div class="exp-company">Nsave</div>
               <div class="exp-meta">Sep 2023 — Apr 2025<br />United Kingdom (Remote)</div>
-              <span class="badge badge-neutral">YC &amp; Sequoia-backed</span>
+              <span class="badge badge-cobalt">YC &amp; Sequoia-backed</span>
             </div>
             <div>
               <div class="exp-role">Senior Software Engineer</div>
@@ -2504,7 +3789,7 @@
             <div>
               <div class="exp-company">Dash.ps</div>
               <div class="exp-meta">Jul 2022 — Aug 2024<br />Gaza</div>
-              <span class="badge badge-neutral">Past</span>
+              <span class="badge badge-neutral">20+ Microservices</span>
             </div>
             <div>
               <div class="exp-role">Backend Engineer</div>
@@ -2527,25 +3812,25 @@
       <div class="container">
         <div class="section-head reveal">
           <div>
-            <div class="section-kicker">04 / Foundations &amp; Craft</div>
+            <div class="section-kicker">05 / Foundations &amp; Craft</div>
             <h2 class="section-title">Education &amp; <em>stack.</em></h2>
           </div>
           <p class="section-note">
-            Rigorous mathematical and algorithmic foundations paired with modern ML training, Rust systems, and full-stack cloud infrastructure.
+            Mathematical foundations in reinforcement learning and optimization paired with ML compilers, GPU kernels, Rust systems, and cloud infrastructure.
           </p>
         </div>
 
         <div class="edu-spread">
-          <article class="edu-card reveal">
+          <article class="edu-card spotlight-card reveal">
             <div class="edu-date">2025 — Present</div>
             <h3 class="edu-degree">MSc Artificial Intelligence</h3>
             <div class="edu-school">Bocconi University · Milan, Italy</div>
             <p class="edu-notes">
-              Deep Learning · Computer Vision · Reinforcement Learning · Information Theory · Statistics · Applied Mathematics · Computational Neuroscience.
+              <strong>Reinforcement Learning</strong> · Deep Learning · Computer Vision · Optimization · Information Theory · Statistics · Computational Neuroscience.
             </p>
           </article>
 
-          <article class="edu-card reveal">
+          <article class="edu-card spotlight-card reveal">
             <div class="edu-date">2018 — 2022</div>
             <h3 class="edu-degree">BEng Software Engineering</h3>
             <div class="edu-school">Al-Azhar University · Gaza</div>
@@ -2557,47 +3842,47 @@
 
         <div class="stack-grid reveal">
           <div class="stack-col">
-            <div class="stack-title">AI &amp; ML Research</div>
+            <div class="stack-title">RL &amp; Agentic AI</div>
             <ul class="stack-list">
-              <li>PyTorch / Lightning</li>
-              <li>Hugging Face / PEFT</li>
-              <li>LoRA / Unsloth / TRL</li>
-              <li>AgentTune / AuditKIT</li>
-              <li>ONNX / llama.cpp</li>
-              <li>Slurm / A100 HPC</li>
+              <li><a href="#focus" class="stack-link"><span class="stack-link-left">RL / GRPO / DPO</span><span class="stack-proof">→ Pillar I</span></a></li>
+              <li><a href="#work-aemon" class="stack-link" data-open-dossier="work-aemon"><span class="stack-link-left">AgentTune / AuditKIT</span><span class="stack-proof">→ aemon</span></a></li>
+              <li><a href="#work-aemon" class="stack-link" data-open-dossier="work-aemon"><span class="stack-link-left">TRL / Unsloth / PEFT</span><span class="stack-proof">→ aemon</span></a></li>
+              <li><a href="#work-hlab" class="stack-link" data-open-dossier="work-hlab"><span class="stack-link-left">MCP / Tool Guards</span><span class="stack-proof">→ hlab</span></a></li>
+              <li><a href="#work-rtdetr" class="stack-link" data-open-dossier="work-rtdetr"><span class="stack-link-left">PyTorch / Lightning</span><span class="stack-proof">→ RT-DETR</span></a></li>
+              <li><a href="#work-irab" class="stack-link" data-open-dossier="work-irab"><span class="stack-link-left">Hugging Face / Eval</span><span class="stack-proof">→ I'rāb</span></a></li>
             </ul>
           </div>
           <div class="stack-col">
-            <div class="stack-title">Languages</div>
+            <div class="stack-title">ML Compilers &amp; GPU</div>
             <ul class="stack-list">
-              <li>Python</li>
-              <li>TypeScript / JS</li>
-              <li>Rust</li>
-              <li>C / C++</li>
-              <li>SQL</li>
-              <li>LaTeX</li>
+              <li><a href="#focus" class="stack-link"><span class="stack-link-left">MLIR / LLVM / IRs</span><span class="stack-proof">→ Pillar II</span></a></li>
+              <li><a href="#work-rtdetr" class="stack-link" data-open-dossier="work-rtdetr"><span class="stack-link-left">CUDA / Triton Kernels</span><span class="stack-proof">→ RT-DETR</span></a></li>
+              <li><a href="#focus" class="stack-link"><span class="stack-link-left">torch.compile / Inductor</span><span class="stack-proof">→ Pillar II</span></a></li>
+              <li><a href="#work-aemon" class="stack-link" data-open-dossier="work-aemon"><span class="stack-link-left">ONNX / llama.cpp GGUF</span><span class="stack-proof">→ aemon</span></a></li>
+              <li><a href="#work-hlab" class="stack-link" data-open-dossier="work-hlab"><span class="stack-link-left">Slurm / A100 HPC</span><span class="stack-proof">→ hlab</span></a></li>
+              <li><a href="#focus" class="stack-link"><span class="stack-link-left">Kernel &amp; Mem Profiling</span><span class="stack-proof">→ Pillar II</span></a></li>
             </ul>
           </div>
           <div class="stack-col">
-            <div class="stack-title">Backend &amp; Cloud</div>
+            <div class="stack-title">Systems &amp; Languages</div>
             <ul class="stack-list">
-              <li>NestJS / Node.js</li>
-              <li>FastAPI / Django</li>
-              <li>PostgreSQL / Prisma</li>
-              <li>Kafka / SQS / SNS</li>
-              <li>AWS Lambda / EC2 / S3</li>
-              <li>Docker / Linux</li>
+              <li><a href="#work-hlab" class="stack-link" data-open-dossier="work-hlab"><span class="stack-link-left">Rust</span><span class="stack-proof">→ hlab</span></a></li>
+              <li><a href="#hackathons" class="stack-link"><span class="stack-link-left">C / C++</span><span class="stack-proof">→ ACM PCPC</span></a></li>
+              <li><a href="#work-aemon" class="stack-link" data-open-dossier="work-aemon"><span class="stack-link-left">Python</span><span class="stack-proof">→ RL &amp; ML</span></a></li>
+              <li><a href="#work-quo-captain" class="stack-link" data-open-dossier="work-quo-captain"><span class="stack-link-left">TypeScript</span><span class="stack-proof">→ quo-captain</span></a></li>
+              <li><a href="#experience" class="stack-link"><span class="stack-link-left">Linux / Docker</span><span class="stack-proof">→ Production</span></a></li>
+              <li><a href="#work-hlab" class="stack-link" data-open-dossier="work-hlab"><span class="stack-link-left">SQL &amp; LaTeX</span><span class="stack-proof">→ Papers</span></a></li>
             </ul>
           </div>
           <div class="stack-col">
-            <div class="stack-title">Desktop &amp; Web</div>
+            <div class="stack-title">Product &amp; Cloud</div>
             <ul class="stack-list">
-              <li>Tauri 2 / MCP</li>
-              <li>Svelte 5</li>
-              <li>React 19 / Next.js</li>
-              <li>React Native</li>
-              <li>Three.js / Canvas</li>
-              <li>GraphQL / AppSync</li>
+              <li><a href="#work-hlab" class="stack-link" data-open-dossier="work-hlab"><span class="stack-link-left">Tauri 2 / Svelte 5</span><span class="stack-proof">→ hlab</span></a></li>
+              <li><a href="#work-quo-captain" class="stack-link" data-open-dossier="work-quo-captain"><span class="stack-link-left">NestJS / FastAPI</span><span class="stack-proof">→ quo-captain</span></a></li>
+              <li><a href="#work-quo-captain" class="stack-link" data-open-dossier="work-quo-captain"><span class="stack-link-left">PostgreSQL / Prisma</span><span class="stack-proof">→ quo-captain</span></a></li>
+              <li><a href="#experience" class="stack-link"><span class="stack-link-left">Kafka / SQS / AWS</span><span class="stack-proof">→ Nsave</span></a></li>
+              <li><a href="#work-quo-captain" class="stack-link" data-open-dossier="work-quo-captain"><span class="stack-link-left">React 19 / Three.js</span><span class="stack-proof">→ 3D Preview</span></a></li>
+              <li><a href="#experience" class="stack-link"><span class="stack-link-left">GraphQL / AppSync</span><span class="stack-proof">→ Dash.ps</span></a></li>
             </ul>
           </div>
         </div>
@@ -2608,11 +3893,15 @@
     <div class="contact-section" id="contact">
       <div class="container contact-grid">
         <div class="reveal">
-          <div class="section-kicker">05 / Contact</div>
+          <div class="section-kicker">06 / Contact</div>
           <h2 class="contact-headline">Let's build something <em>verifiable.</em></h2>
           <p class="contact-sub">
-            Open to applied ML engineering, AI research collaborations, senior systems roles, and ambitious products. If you care about rigor and craft, drop me a note.
+            Open to roles and research collaborations in <strong>Reinforcement Learning</strong>, <strong>ML Compilers &amp; Inference Systems</strong>, and <strong>Agentic AI</strong> — as well as high-ownership ML systems engineering. If you care about rigor and craft, drop me a note.
           </p>
+          <div class="availability-card">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Based in Milan (CET) · Available for remote &amp; Europe roles</span>
+          </div>
         </div>
 
         <div class="contact-list reveal">
@@ -2670,7 +3959,7 @@
   <footer>
     <div class="container footer-inner">
       <span>© 2026 Hatem Saadallah · Milan, Italy</span>
-      <span>Press <span class="kbd">⌘K</span> or <span class="kbd">/</span> to jump anywhere</span>
+      <span>Press <span class="kbd" data-shortcut-kbd>⌘K</span> or <span class="kbd">/</span> to jump anywhere</span>
       <span>Handcrafted HTML · CSS · Vanilla JS</span>
     </div>
   </footer>
@@ -2691,6 +3980,20 @@
     </div>
   </div>
 
+  <!-- FIGURE LIGHTBOX -->
+  <div class="lightbox-backdrop" id="lightbox" role="dialog" aria-modal="true" aria-label="Figure zoom viewer">
+    <div class="lightbox-panel">
+      <div class="lightbox-head">
+        <span>HIGH-RESOLUTION FIGURE INSPECTOR</span>
+        <button type="button" class="icon-btn" id="lightboxClose" aria-label="Close figure viewer">ESC</button>
+      </div>
+      <div class="lightbox-body" id="lightboxBody">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
   <!-- TOAST -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -2698,6 +4001,12 @@
     (() => {
       const root = document.documentElement;
       const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const isApple = /Mac|iPhone|iPad|iPod/i.test(navigator.platform || navigator.userAgent || '');
+
+      /* ── PLATFORM SHORTCUT LABEL ── */
+      document.querySelectorAll('[data-shortcut-kbd]').forEach(el => {
+        el.textContent = isApple ? '⌘K' : 'Ctrl K';
+      });
 
       /* ── TOAST ── */
       const toastEl = document.getElementById('toast');
@@ -2709,34 +4018,93 @@
         toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
       }
 
-      /* ── THEME (PAPER / INK) ── */
+      /* ── THEME (DARK / INK BY DEFAULT) ── */
       const themeToggle = document.getElementById('themeToggle');
       const themeLabel = document.getElementById('themeLabel');
+      const themeIconSun = document.getElementById('themeIconSun');
+      const themeIconMoon = document.getElementById('themeIconMoon');
+      const themeColorMeta = document.getElementById('themeColorMeta');
       const aemonQualityImg = document.getElementById('aemonQualityImg');
+      const aemonQualityWrap = document.getElementById('aemonQualityWrap');
+      const THEME_STORAGE_KEY = 'hs-theme-v2';
 
-      function applyTheme(theme) {
+      function applyTheme(theme, persist = false) {
         root.setAttribute('data-theme', theme);
-        themeLabel.textContent = theme === 'paper' ? 'Ink' : 'Paper';
+        const isDark = theme === 'ink';
+        themeLabel.textContent = isDark ? 'Paper' : 'Ink';
+        themeIconSun.style.display = isDark ? '' : 'none';
+        themeIconMoon.style.display = isDark ? 'none' : '';
+        if (themeColorMeta) themeColorMeta.setAttribute('content', isDark ? '#090B0F' : '#F4F1EA');
         if (aemonQualityImg) {
-          aemonQualityImg.src = theme === 'ink'
+          const url = isDark
             ? 'https://raw.githubusercontent.com/HatemSaadallah/aemon/main/docs/figures/quality-dark.png'
             : 'https://raw.githubusercontent.com/HatemSaadallah/aemon/main/docs/figures/quality-light.png';
+          aemonQualityImg.src = url;
+          if (aemonQualityWrap) aemonQualityWrap.setAttribute('data-lightbox-src', url);
         }
-        try { localStorage.setItem('hs-theme', theme); } catch (_) {}
+        if (persist) {
+          try { localStorage.setItem(THEME_STORAGE_KEY, theme); } catch (_) {}
+        }
       }
 
-      let initialTheme = 'paper';
+      let initialTheme = 'ink';
       try {
-        const saved = localStorage.getItem('hs-theme');
+        const saved = localStorage.getItem(THEME_STORAGE_KEY);
         if (saved === 'paper' || saved === 'ink') initialTheme = saved;
       } catch (_) {}
-      applyTheme(initialTheme);
+      applyTheme(initialTheme, false);
 
       themeToggle.addEventListener('click', () => {
-        const next = root.getAttribute('data-theme') === 'paper' ? 'ink' : 'paper';
-        applyTheme(next);
-        showToast(`Switched to ${next === 'paper' ? 'Paper (Light)' : 'Ink (Dark)'} mode`);
+        const next = root.getAttribute('data-theme') === 'ink' ? 'paper' : 'ink';
+        applyTheme(next, true);
+        showToast(`Switched to ${next === 'ink' ? 'Ink (Dark)' : 'Paper (Light)'} mode`);
       });
+
+      /* ── SCROLL PROGRESS + ACTIVE NAV SCROLLSPY ── */
+      const scrollProgress = document.getElementById('scrollProgress');
+      function updateScrollProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - window.innerHeight;
+        const ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+        scrollProgress.style.transform = `scaleX(${ratio.toFixed(4)})`;
+      }
+      window.addEventListener('scroll', updateScrollProgress, { passive: true });
+      updateScrollProgress();
+
+      const navAnchors = [...document.querySelectorAll('#navLinks a')];
+      const spySections = navAnchors
+        .map(a => document.querySelector(a.getAttribute('href')))
+        .filter(Boolean);
+
+      if ('IntersectionObserver' in window && spySections.length) {
+        const spyObs = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            const id = '#' + entry.target.id;
+            navAnchors.forEach(a => a.classList.toggle('active', a.getAttribute('href') === id));
+          });
+        }, { rootMargin: '-32% 0px -56% 0px', threshold: 0 });
+        spySections.forEach(sec => spyObs.observe(sec));
+      }
+
+      document.getElementById('brandTop').addEventListener('click', (e) => {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: prefersReduced ? 'auto' : 'smooth' });
+      });
+
+      /* ── POINTER SPOTLIGHT ON CARDS ── */
+      if (!prefersReduced) {
+        document.querySelectorAll('.spotlight-card').forEach(card => {
+          card.addEventListener('pointermove', (e) => {
+            const rect = card.getBoundingClientRect();
+            card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+            card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+          });
+        });
+      }
+
+      /* ── PROOF LEDGER CELLS ARE IMMEDIATELY ACCURATE & CLICKABLE ── */
+      /* (No slow count-from-zero that could flash misleading partial numbers above the fold.) */
 
       /* ── LIVE MILAN CLOCK ── */
       const milanClock = document.getElementById('milanClock');
@@ -2749,10 +4117,11 @@
             minute: '2-digit',
             hour12: false
           }).format(now);
-          const tz = new Intl.DateTimeFormat('en-GB', {
+          const tzRaw = new Intl.DateTimeFormat('en-GB', {
             timeZone: 'Europe/Rome',
             timeZoneName: 'short'
           }).formatToParts(now).find(p => p.type === 'timeZoneName')?.value || 'CET';
+          const tz = tzRaw.replace('GMT+1', 'CET').replace('GMT+2', 'CEST');
           milanClock.textContent = `${time} ${tz}`;
         } catch (_) {
           milanClock.textContent = 'MILAN';
@@ -2775,13 +4144,12 @@
         });
       });
 
-      /* ── HERO ARCHIVAL COORDINATE CANVAS ── */
+      /* ── HERO INTERACTIVE COORDINATE FIELD ── */
       const canvas = document.getElementById('heroCanvas');
       if (canvas && canvas.getContext) {
         const ctx = canvas.getContext('2d');
         let w = 0, h = 0, dpr = 1;
         const pointer = { x: -9999, y: -9999, active: false };
-        let rafId = null;
 
         function resizeCanvas() {
           const rect = canvas.parentElement.getBoundingClientRect();
@@ -2797,10 +4165,11 @@
         function drawGrid(t) {
           ctx.clearRect(0, 0, w, h);
           const style = getComputedStyle(root);
-          const dotRgb = style.getPropertyValue('--dot-rgb').trim() || '20, 20, 19';
-          const accentRgb = style.getPropertyValue('--accent-rgb').trim() || '29, 78, 216';
-          const gap = w < 768 ? 44 : 40;
-          const radius = 155;
+          const dotRgb = style.getPropertyValue('--dot-rgb').trim() || '226, 232, 244';
+          const accentRgb = style.getPropertyValue('--accent-rgb').trim() || '110, 168, 255';
+          const warmRgb = style.getPropertyValue('--warm-rgb').trim() || '255, 120, 73';
+          const gap = w < 768 ? 44 : 38;
+          const radius = 175;
 
           const cols = Math.ceil(w / gap);
           const rows = Math.ceil(h / gap);
@@ -2811,22 +4180,24 @@
               const by = r * gap + 14;
               let x = bx;
               let y = by;
-              let alpha = 0.14;
+              let alpha = 0.13;
               let size = 1.1;
+              let rgb = dotRgb;
 
               if (pointer.active) {
                 const dx = pointer.x - bx;
                 const dy = pointer.y - by;
                 const dist = Math.hypot(dx, dy);
                 if (dist < radius && dist > 0.1) {
-                  const pull = (1 - dist / radius);
-                  x += dx * pull * 0.16;
-                  y += dy * pull * 0.16;
-                  alpha = 0.16 + pull * 0.52;
-                  size = 1.1 + pull * 1.3;
-                  if (pull > 0.45) {
-                    ctx.strokeStyle = `rgba(${accentRgb}, ${(pull - 0.45) * 0.42})`;
-                    ctx.lineWidth = 0.7;
+                  const pull = 1 - dist / radius;
+                  x += dx * pull * 0.17;
+                  y += dy * pull * 0.17;
+                  alpha = 0.16 + pull * 0.58;
+                  size = 1.1 + pull * 1.45;
+                  rgb = pull > 0.72 ? warmRgb : accentRgb;
+                  if (pull > 0.44) {
+                    ctx.strokeStyle = `rgba(${accentRgb}, ${(pull - 0.44) * 0.48})`;
+                    ctx.lineWidth = 0.75;
                     ctx.beginPath();
                     ctx.moveTo(x, y);
                     ctx.lineTo(pointer.x, pointer.y);
@@ -2834,13 +4205,12 @@
                   }
                 }
               } else if (!prefersReduced) {
-                const wave = Math.sin(c * 0.35 + t * 0.0007) * Math.cos(r * 0.35 + t * 0.0005);
-                alpha = 0.11 + (wave + 1) * 0.05;
+                const wave = Math.sin(c * 0.34 + t * 0.00075) * Math.cos(r * 0.34 + t * 0.00055);
+                alpha = 0.10 + (wave + 1) * 0.065;
+                if (wave > 0.76) rgb = accentRgb;
               }
 
-              ctx.fillStyle = alpha > 0.28
-                ? `rgba(${accentRgb}, ${alpha})`
-                : `rgba(${dotRgb}, ${alpha})`;
+              ctx.fillStyle = `rgba(${rgb}, ${alpha})`;
               ctx.beginPath();
               ctx.arc(x, y, size, 0, Math.PI * 2);
               ctx.fill();
@@ -2867,9 +4237,9 @@
         if (!prefersReduced) {
           function loop(ts) {
             if (!document.hidden) drawGrid(ts);
-            rafId = requestAnimationFrame(loop);
+            requestAnimationFrame(loop);
           }
-          rafId = requestAnimationFrame(loop);
+          requestAnimationFrame(loop);
         }
       }
 
@@ -2882,6 +4252,7 @@
         item.classList.toggle('open', open);
         const btn = item.querySelector('.work-toggle');
         if (btn) btn.setAttribute('aria-expanded', String(open));
+        if (!open && item.id === 'work-aemon') resetAemonVideo();
       }
 
       workItems.forEach(item => {
@@ -2924,37 +4295,185 @@
       });
       syncToggleAllLabel();
 
-      /* Direct links that open a dossier */
+      function jumpDossier(id) {
+        filterBtns[0].click();
+        const el = document.getElementById(id);
+        if (el) {
+          setDossierOpen(el, true);
+          syncToggleAllLabel();
+          requestAnimationFrame(() => {
+            el.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
+          });
+        }
+      }
+
       document.querySelectorAll('[data-open-dossier]').forEach(link => {
-        link.addEventListener('click', () => {
+        link.addEventListener('click', (e) => {
           const targetId = link.getAttribute('data-open-dossier');
-          const el = document.getElementById(targetId);
-          if (el) {
-            filterBtns[0].click();
-            setDossierOpen(el, true);
-            syncToggleAllLabel();
-          }
+          if (!targetId) return;
+          e.preventDefault();
+          jumpDossier(targetId);
         });
       });
 
-      /* ── AEMON VISUAL TABS ── */
+      /* ── HLAB GALLERY TABS ── */
+      const hlabSlides = {
+        workflow: {
+          label: 'FIG 1.1 · WORKFLOW DAG',
+          src: 'https://raw.githubusercontent.com/HatemSaadallah/hlab/main/docs/images/workflow.png',
+          alt: 'hlab workflow graph, live substep execution, and studio project chat',
+          caption: 'Approved experiment DAG with live substep verification gates, fingerprint tracking, and studio chat.'
+        },
+        runs: {
+          label: 'FIG 1.2 · LIVE RUNS & METRICS',
+          src: 'https://raw.githubusercontent.com/HatemSaadallah/hlab/main/docs/images/runs.png',
+          alt: 'hlab live runs with per-layer metrics, GPU telemetry, and charts',
+          caption: 'Per-layer training telemetry, GPU assignment, and exact code snapshot recorded for every run.'
+        },
+        fingerprint: {
+          label: 'FIG 1.3 · TAMPER DETECTION GATE',
+          src: 'https://raw.githubusercontent.com/HatemSaadallah/hlab/main/docs/images/fingerprint.png',
+          alt: 'hlab run fingerprint gate catching post-run file tampering',
+          caption: 'Finished runs are hashed: any output modified afterwards backs zero claims until explicitly reviewed.'
+        },
+        compute: {
+          label: 'FIG 1.4 · SLURM & HPC COMPUTE',
+          src: 'https://raw.githubusercontent.com/HatemSaadallah/hlab/main/docs/images/compute-cluster.png',
+          alt: 'hlab Compute tab showing Slurm cluster GPU availability and job queues',
+          caption: 'Monitor Slurm clusters behind per-target VPNs, SSH servers, free GPUs, and queue waits in one view.'
+        }
+      };
+
+      const hlabTabs = document.querySelectorAll('[data-hlab-tab]');
+      const hlabImg = document.getElementById('hlabGalleryImg');
+      const hlabMediaBox = document.getElementById('hlabMediaBox');
+      const hlabFigLabel = document.getElementById('hlabFigLabel');
+      const hlabFigCaption = document.getElementById('hlabFigCaption');
+
+      hlabTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const key = tab.getAttribute('data-hlab-tab');
+          const data = hlabSlides[key];
+          if (!data) return;
+          hlabTabs.forEach(t => {
+            const active = t === tab;
+            t.classList.toggle('active', active);
+            t.setAttribute('aria-selected', String(active));
+          });
+          hlabMediaBox.classList.remove('img-failed');
+          hlabImg.src = data.src;
+          hlabImg.alt = data.alt;
+          hlabFigLabel.textContent = data.label;
+          hlabFigCaption.textContent = data.caption;
+          hlabMediaBox.setAttribute('data-lightbox-src', data.src);
+          hlabMediaBox.setAttribute('data-lightbox-caption', `hlab — ${data.caption}`);
+        });
+      });
+
+      /* ── AEMON VISUAL TABS + GUARD REPLAY + AUTO-PAUSING VIDEO ── */
       const aemonTabs = document.querySelectorAll('[data-aemon-tab]');
       const aemonPanes = {
         matrix: document.getElementById('aemonPaneMatrix'),
+        replay: document.getElementById('aemonPaneReplay'),
+        video: document.getElementById('aemonPaneVideo'),
         slides: document.getElementById('aemonPaneSlides'),
         chart: document.getElementById('aemonPaneChart')
       };
+
+      const aemonVideoSlot = document.getElementById('aemonVideoSlot');
+      const aemonPosterHtml = aemonVideoSlot ? aemonVideoSlot.innerHTML : '';
+
+      function bindAemonPlay() {
+        const btn = document.getElementById('aemonPlayBtn');
+        if (!btn || !aemonVideoSlot) return;
+        btn.addEventListener('click', () => {
+          aemonVideoSlot.innerHTML = `<iframe class="video-iframe" src="https://www.youtube-nocookie.com/embed/ChovfdwBemo?autoplay=1&rel=0" title="aemon Stage 2 Presentation Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+        });
+      }
+      function resetAemonVideo() {
+        if (aemonVideoSlot && aemonVideoSlot.querySelector('iframe')) {
+          aemonVideoSlot.innerHTML = aemonPosterHtml;
+          bindAemonPlay();
+        }
+      }
+      bindAemonPlay();
+
       aemonTabs.forEach(tab => {
         tab.addEventListener('click', () => {
           const key = tab.getAttribute('data-aemon-tab');
-          aemonTabs.forEach(t => t.classList.toggle('active', t === tab));
+          if (key !== 'video') resetAemonVideo();
+          aemonTabs.forEach(t => {
+            const active = t === tab;
+            t.classList.toggle('active', active);
+            t.setAttribute('aria-selected', String(active));
+          });
           Object.entries(aemonPanes).forEach(([k, pane]) => {
             if (pane) pane.classList.toggle('active', k === key);
           });
         });
       });
 
-      /* ── INTERACTIVE QUO-CAPTAIN FORMULA WIDGET ── */
+      const aemonTraces = [
+        {
+          call: 'tool: frame_decision(company="NordicPack", rival_count=3)',
+          body: 'Frames strategic question and registers 3 mutually exclusive explanations (H1: raw-material pass-through lag, H2: customer churn in mid-market, H3: plant utilization drop) before reading evidence.',
+          verdict: 'accepted',
+          tag: 'GUARD PASS · 3 RIVAL HYPOTHESES REGISTERED'
+        },
+        {
+          call: 'tool: record_evidence(hypothesis="H1", doc="Q3_Filing", quote="resin costs surged 18% YoY")',
+          body: 'AuditKIT verbatim substring guard scans Q3_Filing: exact string not found (source states "polypropylene resin input prices rose 14.2% year-on-year"). Hallucinated figure blocked.',
+          verdict: 'refused',
+          tag: 'GUARD REFUSED · NON-VERBATIM QUOTE BLOCKED'
+        },
+        {
+          call: 'tool: record_evidence(hypothesis="H1", doc="Q3_Filing", quote="polypropylene resin input prices rose 14.2% year-on-year")',
+          body: 'Fine-tuned Aya Expanse 8B recovers in 1 step, retrieves exact verbatim span from source dossier, and weighs counter-evidence against H1.',
+          verdict: 'accepted',
+          tag: 'GUARD PASS · EXACT DOSSIER SUBSTRING VERIFIED'
+        },
+        {
+          call: 'tool: propose_falsification_test(favourite="H1", disconfirming_signal="gross margin flat in fixed-price contracts")',
+          body: 'Enforces disconfirmation check before closing report. Full 12-tool run replays deterministically step-by-step (blind judge score: 2.5 / 3.0 · cost: $0.019).',
+          verdict: 'accepted',
+          tag: 'INVESTIGATION COMPLETE · DETERMINISTIC REPLAY OK'
+        }
+      ];
+
+      let traceIdx = 0;
+      const traceBtns = document.querySelectorAll('[data-trace-step]');
+      const traceNextBtn = document.getElementById('traceNextBtn');
+      const traceCard = document.getElementById('aemonTraceCard');
+
+      function renderTrace() {
+        if (!traceCard) return;
+        const item = aemonTraces[traceIdx];
+        traceBtns.forEach((b, i) => {
+          const active = i === traceIdx;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-selected', String(active));
+        });
+        traceCard.innerHTML = `
+          <div class="trace-call">${item.call}</div>
+          <div class="trace-body">${item.body}</div>
+          <span class="trace-verdict ${item.verdict}">${item.tag}</span>
+        `;
+      }
+      traceBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          traceIdx = Number(btn.getAttribute('data-trace-step')) || 0;
+          renderTrace();
+        });
+      });
+      if (traceNextBtn) {
+        traceNextBtn.addEventListener('click', () => {
+          traceIdx = (traceIdx + 1) % aemonTraces.length;
+          renderTrace();
+        });
+      }
+      renderTrace();
+
+      /* ── INTERACTIVE QUO-CAPTAIN FORMULA WIDGET + LIVE BLUEPRINT ── */
       const quoPresets = {
         balcony: {
           w: 2560, h: 1600, qty: 48,
@@ -2982,6 +4501,19 @@
       const quoFormula = document.getElementById('quoFormula');
       const quoProvenance = document.getElementById('quoProvenance');
       const quoPresetBtns = document.querySelectorAll('[data-quo-preset]');
+      const quoPanelRect = document.getElementById('quoPanelRect');
+      const quoMullion = document.getElementById('quoMullion');
+      const quoDimW = document.getElementById('quoDimW');
+      const quoDimH = document.getElementById('quoDimH');
+      const quoAreaSqm = document.getElementById('quoAreaSqm');
+      const quoScalePct = document.getElementById('quoScalePct');
+      const quoBatchSqm = document.getElementById('quoBatchSqm');
+      const quoBarMat = document.getElementById('quoBarMat');
+      const quoBarMdo = document.getElementById('quoBarMdo');
+      const quoBarEng = document.getElementById('quoBarEng');
+      const quoPctMat = document.getElementById('quoPctMat');
+      const quoPctMdo = document.getElementById('quoPctMdo');
+      const quoPctEng = document.getElementById('quoPctEng');
 
       function fmtEur(n) {
         return '€' + n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -2991,13 +4523,60 @@
         const q = Math.max(1, Math.min(500, Number(quoQty.value) || 1));
         const bw = Math.max(600, Math.min(6000, Number(quoWidth.value) || activeQuo.w));
         const bh = Math.max(600, Math.min(4000, Number(quoHeight.value) || activeQuo.h));
+        const areaSqm = (bw * bh) / 1e6;
         const areaRatio = (bw * bh) / activeQuo.refArea;
-        const unit = Math.round((activeQuo.baseMat * areaRatio + activeQuo.mdo + activeQuo.engFixed / q) * 100) / 100;
+        const matCost = activeQuo.baseMat * areaRatio;
+        const mdoCost = activeQuo.mdo;
+        const engCost = activeQuo.engFixed / q;
+        const unit = Math.round((matCost + mdoCost + engCost) * 100) / 100;
         const total = Math.round(unit * q * 100) / 100;
+
         quoUnitCost.textContent = fmtEur(unit);
         quoLineTotal.textContent = fmtEur(total);
-        quoFormula.innerHTML = `<span>fx</span>=ROUND(${activeQuo.baseMat}*(${bw}*${bh}/${(activeQuo.refArea / 1e6).toFixed(2)}e6) + ${activeQuo.mdo} + ${activeQuo.engFixed}/${q}, 2)`;
+        quoFormula.innerHTML = `<span>fx</span>=ROUND(${activeQuo.baseMat}*(${bw}*${bh}/${(activeQuo.refArea / 1e6).toFixed(3)}e6) + ${activeQuo.mdo} + ${activeQuo.engFixed}/${q}, 2)`;
         quoProvenance.textContent = activeQuo.sheet;
+
+        // Live blueprint proportional resize
+        const maxSvgW = 122, maxSvgH = 56;
+        const ratio = bw / bh;
+        let rectW = maxSvgW, rectH = maxSvgW / ratio;
+        if (rectH > maxSvgH) {
+          rectH = maxSvgH;
+          rectW = maxSvgH * ratio;
+        }
+        rectW = Math.max(26, rectW);
+        rectH = Math.max(20, rectH);
+        const rx = Math.round((136 - rectW) / 2);
+        const ry = Math.round(14 + (maxSvgH - rectH) / 2);
+        quoPanelRect.setAttribute('x', rx);
+        quoPanelRect.setAttribute('y', ry);
+        quoPanelRect.setAttribute('width', Math.round(rectW));
+        quoPanelRect.setAttribute('height', Math.round(rectH));
+        const midX = Math.round(rx + rectW / 2);
+        quoMullion.setAttribute('x1', midX);
+        quoMullion.setAttribute('x2', midX);
+        quoMullion.setAttribute('y1', ry);
+        quoMullion.setAttribute('y2', Math.round(ry + rectH));
+        quoDimW.setAttribute('x', midX);
+        quoDimW.setAttribute('y', ry - 4);
+        quoDimW.textContent = `${bw} mm`;
+        quoDimH.setAttribute('x', Math.round(rx + rectW + 6));
+        quoDimH.setAttribute('y', Math.round(ry + rectH / 2 + 3));
+        quoDimH.textContent = `${bh}`;
+
+        quoAreaSqm.textContent = `${areaSqm.toFixed(2)} m²`;
+        quoScalePct.textContent = `${Math.round(areaRatio * 100)}%`;
+        quoBatchSqm.textContent = `${(areaSqm * q).toFixed(1)} m²`;
+
+        const pMat = Math.round((matCost / unit) * 100);
+        const pMdo = Math.round((mdoCost / unit) * 100);
+        const pEng = Math.max(0, 100 - pMat - pMdo);
+        quoBarMat.style.width = `${pMat}%`;
+        quoBarMdo.style.width = `${pMdo}%`;
+        quoBarEng.style.width = `${pEng}%`;
+        quoPctMat.textContent = `${pMat}%`;
+        quoPctMdo.textContent = `${pMdo}%`;
+        quoPctEng.textContent = `${pEng}%`;
       }
 
       quoPresetBtns.forEach(btn => {
@@ -3012,43 +4591,248 @@
           computeQuo();
         });
       });
-
       [quoQty, quoWidth, quoHeight].forEach(inp => inp.addEventListener('input', computeQuo));
       computeQuo();
 
-      /* ── INTERACTIVE ARABIC I'RAB STEPPER ── */
+      /* ── RT-DETR TABS & GATE SIMULATOR ── */
+      const rtdetrTabs = document.querySelectorAll('[data-rtdetr-tab]');
+      const rtdetrPanes = {
+        ablation: document.getElementById('rtdetrPaneAblation'),
+        gate: document.getElementById('rtdetrPaneGate')
+      };
+      rtdetrTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const key = tab.getAttribute('data-rtdetr-tab');
+          rtdetrTabs.forEach(t => {
+            const active = t === tab;
+            t.classList.toggle('active', active);
+            t.setAttribute('aria-selected', String(active));
+          });
+          Object.entries(rtdetrPanes).forEach(([k, pane]) => {
+            if (pane) pane.classList.toggle('active', k === key);
+          });
+        });
+      });
+
+      const gateSlider = document.getElementById('gateAlphaSlider');
+      const gateAlphaVal = document.getElementById('gateAlphaVal');
+      const gateV1Val = document.getElementById('gateV1Val');
+      const gateV2Val = document.getElementById('gateV2Val');
+      const gatePathV1 = document.getElementById('gatePathV1');
+      const gatePathV2 = document.getElementById('gatePathV2');
+      const gateDotV1 = document.getElementById('gateDotV1');
+      const gateDotV2 = document.getElementById('gateDotV2');
+      const gateCursorLine = document.getElementById('gateCursorLine');
+
+      function mapAlphaX(a) {
+        return 24 + ((a + 5) / 8) * 244;
+      }
+      function mapGateY(g) {
+        return 76 - g * 66;
+      }
+
+      if (gatePathV1 && gatePathV2) {
+        const pts1 = [], pts2 = [];
+        for (let i = 0; i <= 64; i++) {
+          const a = -5 + (8 * i) / 64;
+          const s = 1 / (1 + Math.exp(-a));
+          const x = mapAlphaX(a).toFixed(1);
+          pts1.push(`${i === 0 ? 'M' : 'L'}${x},${mapGateY(s).toFixed(1)}`);
+          pts2.push(`${i === 0 ? 'M' : 'L'}${x},${mapGateY(0.1 + 0.9 * s).toFixed(1)}`);
+        }
+        gatePathV1.setAttribute('d', pts1.join(' '));
+        gatePathV2.setAttribute('d', pts2.join(' '));
+      }
+
+      function updateGateSim() {
+        const a = parseFloat(gateSlider.value);
+        const sig = 1 / (1 + Math.exp(-a));
+        const v2 = 0.1 + 0.9 * sig;
+        gateAlphaVal.textContent = a.toFixed(2);
+        gateV1Val.textContent = sig.toFixed(3);
+        gateV2Val.textContent = v2.toFixed(3);
+        const cx = mapAlphaX(a).toFixed(1);
+        if (gateCursorLine) {
+          gateCursorLine.setAttribute('x1', cx);
+          gateCursorLine.setAttribute('x2', cx);
+        }
+        if (gateDotV1) {
+          gateDotV1.setAttribute('cx', cx);
+          gateDotV1.setAttribute('cy', mapGateY(sig).toFixed(1));
+        }
+        if (gateDotV2) {
+          gateDotV2.setAttribute('cx', cx);
+          gateDotV2.setAttribute('cy', mapGateY(v2).toFixed(1));
+        }
+      }
+      if (gateSlider) {
+        gateSlider.addEventListener('input', updateGateSim);
+        updateGateSim();
+      }
+
+      /* ── INTERACTIVE ARABIC I'RAB STEPPER + CROSS-REGISTER TABS ── */
+      const irabViewTabs = document.querySelectorAll('[data-irab-view]');
+      const irabViewPanes = {
+        stepper: document.getElementById('irabPaneStepper'),
+        audit: document.getElementById('irabPaneAudit')
+      };
+      irabViewTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const key = tab.getAttribute('data-irab-view');
+          irabViewTabs.forEach(t => {
+            const active = t === tab;
+            t.classList.toggle('active', active);
+            t.setAttribute('aria-selected', String(active));
+          });
+          Object.entries(irabViewPanes).forEach(([k, pane]) => {
+            if (pane) pane.classList.toggle('active', k === key);
+          });
+        });
+      });
+
+      const irabData = [
+        [
+          `<div class="arabic-sample">ذهب الولد</div>
+           <div class="irab-gloss">Stage 01 · Raw undiacritized text — vowels &amp; syntactic case endings are omitted.</div>`,
+          `<div class="arabic-sample">ذَهَبَ الْوَلَدُ</div>
+           <div class="irab-gloss">Stage 02 · Tashkīl head (15-way) restores full vocalization &amp; nominative ḍamma on الْوَلَدُ.</div>`,
+          `<div class="irab-parse-grid">
+             <div class="irab-token">
+               <span class="ar">ذَهَبَ</span>
+               <span class="role">fiʿl māḍin (past verb)</span>
+               <span class="note">mabnī ʿalā l-fatḥ · justifies final ـَ</span>
+             </div>
+             <div class="irab-token">
+               <span class="ar">الْوَلَدُ</span>
+               <span class="role">fāʿil · marfūʿ (subject)</span>
+               <span class="note">nominative case · justifies final ـُ</span>
+             </div>
+           </div>
+           <div class="irab-gloss">Stage 03 · I'rāb head exposes the grammatical reason behind every predicted diacritic.</div>`
+        ],
+        [
+          `<div class="arabic-sample">إن العلم نور</div>
+           <div class="irab-gloss">Stage 01 · Nominal clause introduced by inna — subject case shifts to accusative.</div>`,
+          `<div class="arabic-sample">إِنَّ الْعِلْمَ نُورٌ</div>
+           <div class="irab-gloss">Stage 02 · Tashkīl restores fatḥa (accusative) on الْعِلْمَ and tanwīn ḍamm on نُورٌ.</div>`,
+          `<div class="irab-parse-grid">
+             <div class="irab-token">
+               <span class="ar">إِنَّ</span>
+               <span class="role">ḥarf tawkīd wa-naṣb</span>
+               <span class="note">governs accusative on its ism</span>
+             </div>
+             <div class="irab-token">
+               <span class="ar">الْعِلْمَ</span>
+               <span class="role">ism inna · manṣūb</span>
+               <span class="note">accusative case · justifies final ـَ</span>
+             </div>
+             <div class="irab-token">
+               <span class="ar">نُورٌ</span>
+               <span class="role">khabar inna · marfūʿ</span>
+               <span class="note">nominative predicate · justifies ـٌ</span>
+             </div>
+           </div>
+           <div class="irab-gloss">Stage 03 · Explicit syntactic role accounts for the inna-governed case inversion.</div>`
+        ],
+        [
+          `<div class="arabic-sample">ما حضر إلا زيد</div>
+           <div class="irab-gloss">Stage 01 · Negative emptied exception (istithnāʾ mufarragh) — 0/9 evaluated LLMs pass this construction in our audit.</div>`,
+          `<div class="arabic-sample">مَا حَضَرَ إِلَّا زَيْدٌ</div>
+           <div class="irab-gloss">Stage 02 · Because the clause before إِلَّا lacks an explicit subject, زَيْدٌ takes nominative ḍamma (not accusative).</div>`,
+          `<div class="irab-parse-grid">
+             <div class="irab-token">
+               <span class="ar">حَضَرَ</span>
+               <span class="role">fiʿl māḍin (negated)</span>
+               <span class="note">requires an explicit fāʿil</span>
+             </div>
+             <div class="irab-token">
+               <span class="ar">إِلَّا</span>
+               <span class="role">adāt ḥaṣr (restriction)</span>
+               <span class="note">inactive under negated missing-subject clause</span>
+             </div>
+             <div class="irab-token">
+               <span class="ar">زَيْدٌ</span>
+               <span class="role">fāʿil · marfūʿ</span>
+               <span class="note">nominative subject · justifies ـٌ (LLMs over-predict manṣūb)</span>
+             </div>
+           </div>
+           <div class="irab-gloss">Stage 03 · Surfaces why targeted construction coverage beats raw parameter scaling.</div>`
+        ]
+      ];
+
+      let irabExampleIdx = 0;
+      let irabStepIdx = 0;
+      const irabExBtns = document.querySelectorAll('[data-irab-ex]');
       const irabStepBtns = document.querySelectorAll('[data-irab-step]');
       const irabStage = document.getElementById('irabStage');
-      const irabStages = [
-        `<div class="arabic-sample">ذهب الولد</div>
-         <div class="irab-gloss">Stage 01 · Raw undiacritized text — vowels &amp; syntactic case endings are omitted.</div>`,
-        `<div class="arabic-sample">ذَهَبَ الْوَلَدُ</div>
-         <div class="irab-gloss">Stage 02 · Tashkīl head (15-way) restores full vocalization &amp; nominative ḍamma on الْوَلَدُ.</div>`,
-        `<div class="irab-parse-grid">
-           <div class="irab-token">
-             <span class="ar">ذَهَبَ</span>
-             <span class="role">fiʿl māḍin (past verb)</span>
-             <span class="note">mabnī ʿalā l-fatḥ · justifies final ـَ</span>
-           </div>
-           <div class="irab-token">
-             <span class="ar">الْوَلَدُ</span>
-             <span class="role">fāʿil · marfūʿ (subject)</span>
-             <span class="note">nominative case · justifies final ـُ</span>
-           </div>
-         </div>
-         <div class="irab-gloss">Stage 03 · I'rāb head (11-way) exposes the grammatical reason behind every predicted diacritic.</div>`
-      ];
+
+      function renderIrab() {
+        irabStage.innerHTML = irabData[irabExampleIdx][irabStepIdx];
+      }
+
+      irabExBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          irabExampleIdx = Number(btn.getAttribute('data-irab-ex')) || 0;
+          irabExBtns.forEach(b => b.classList.toggle('active', b === btn));
+          renderIrab();
+        });
+      });
 
       irabStepBtns.forEach(btn => {
         btn.addEventListener('click', () => {
-          const idx = Number(btn.getAttribute('data-irab-step')) || 0;
+          irabStepIdx = Number(btn.getAttribute('data-irab-step')) || 0;
           irabStepBtns.forEach(b => {
             const active = b === btn;
             b.classList.toggle('active', active);
             b.setAttribute('aria-selected', String(active));
           });
-          irabStage.innerHTML = irabStages[idx] || irabStages[0];
+          renderIrab();
         });
+      });
+
+      /* ── FIGURE LIGHTBOX ── */
+      const lightbox = document.getElementById('lightbox');
+      const lightboxBody = document.getElementById('lightboxBody');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxCaption = document.getElementById('lightboxCaption');
+      const lightboxClose = document.getElementById('lightboxClose');
+      let lightboxOpener = null;
+
+      function openLightbox(src, caption, isLightPlate) {
+        lightboxOpener = document.activeElement;
+        lightboxImg.src = src;
+        lightboxImg.alt = caption || 'High-resolution figure';
+        lightboxCaption.textContent = caption || '';
+        lightboxBody.classList.toggle('light-plate', Boolean(isLightPlate));
+        lightbox.classList.add('open');
+        lightboxClose.focus();
+      }
+      function closeLightbox() {
+        lightbox.classList.remove('open');
+        if (lightboxOpener && typeof lightboxOpener.focus === 'function') lightboxOpener.focus();
+      }
+
+      document.querySelectorAll('.figure-media.zoomable').forEach(box => {
+        box.setAttribute('tabindex', '0');
+        box.setAttribute('role', 'button');
+        const trigger = () => {
+          if (box.classList.contains('img-failed')) return;
+          const src = box.getAttribute('data-lightbox-src') || box.querySelector('img')?.src;
+          const cap = box.getAttribute('data-lightbox-caption') || box.querySelector('img')?.alt || '';
+          const light = box.getAttribute('data-lightbox-light') === 'true';
+          if (src) openLightbox(src, cap, light);
+        };
+        box.addEventListener('click', trigger);
+        box.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            trigger();
+          }
+        });
+      });
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
       });
 
       /* ── COPY EMAIL WITH FALLBACK ── */
@@ -3080,10 +4864,21 @@
       }
 
       document.querySelectorAll('[data-copy-email]').forEach(btn => {
-        btn.addEventListener('click', () => copyText(btn.getAttribute('data-copy-email')));
+        const origLabel = btn.textContent;
+        let btnTimer = null;
+        btn.addEventListener('click', () => {
+          copyText(btn.getAttribute('data-copy-email'));
+          btn.textContent = '✓ Copied';
+          btn.classList.add('copied-ok');
+          clearTimeout(btnTimer);
+          btnTimer = setTimeout(() => {
+            btn.textContent = origLabel;
+            btn.classList.remove('copied-ok');
+          }, 1800);
+        });
       });
 
-      /* ── COMMAND PALETTE (⌘K / /) ── */
+      /* ── COMMAND PALETTE (⌘K / Ctrl K / /) ── */
       const cmdPalette = document.getElementById('cmdPalette');
       const cmdInput = document.getElementById('cmdInput');
       const cmdList = document.getElementById('cmdList');
@@ -3092,36 +4887,30 @@
       let lastFocused = null;
       let activeIdx = 0;
 
-      const commands = [
-        { label: 'Project · hlab (Checked AI Research Studio)', cat: 'Project', run: () => jumpDossier('work-hlab') },
-        { label: 'Project · aemon (Lexsi AI Hackathon Stage 2)', cat: 'Hackathon', run: () => jumpDossier('work-aemon') },
-        { label: 'Project · quo-captain (Var Group Hackathon Winner)', cat: 'Hackathon', run: () => jumpDossier('work-quo-captain') },
-        { label: 'Project · Feedback-Augmented RT-DETR (+0.99 AP_S)', cat: 'Project', run: () => jumpDossier('work-rtdetr') },
-        { label: "Project · Structured I'rāb Reasoning (Arabic NLP)", cat: 'Project', run: () => jumpDossier('work-irab') },
-        { label: 'Section · Hackathons & Awards', cat: 'Section', run: () => scrollToId('hackathons') },
-        { label: 'Section · Experience', cat: 'Section', run: () => scrollToId('experience') },
-        { label: 'Section · Education & Stack', cat: 'Section', run: () => scrollToId('stack') },
-        { label: 'Section · Contact', cat: 'Section', run: () => scrollToId('contact') },
-        { label: 'Action · Toggle Paper / Ink Theme', cat: 'Action', run: () => themeToggle.click() },
-        { label: 'Action · Copy Primary Email', cat: 'Action', run: () => copyText('saadallah.r.hatem@gmail.com') },
-        { label: 'Link · Open GitHub (HatemSaadallah)', cat: 'External', run: () => window.open('https://github.com/HatemSaadallah', '_blank', 'noopener,noreferrer') },
-        { label: 'Link · Open LinkedIn', cat: 'External', run: () => window.open('https://www.linkedin.com/in/hatem-r-sadallah/', '_blank', 'noopener,noreferrer') }
-      ];
-
       function scrollToId(id) {
         const el = document.getElementById(id);
         if (el) el.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth' });
       }
 
-      function jumpDossier(id) {
-        filterBtns[0].click();
-        const el = document.getElementById(id);
-        if (el) {
-          setDossierOpen(el, true);
-          syncToggleAllLabel();
-          el.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth' });
-        }
-      }
+      const commands = [
+        { label: 'Focus · Reinforcement Learning, ML Compilers & Agentic AI', cat: 'Specialty', run: () => scrollToId('focus') },
+        { label: 'Project · hlab (Checked AI Research Studio)', cat: 'Agentic AI', run: () => jumpDossier('work-hlab') },
+        { label: 'Project · aemon (Lexsi AI Hackathon Stage 2)', cat: 'Agentic AI', run: () => jumpDossier('work-aemon') },
+        { label: 'Project · quo-captain (Var Group Hackathon Winner)', cat: 'Hackathon', run: () => jumpDossier('work-quo-captain') },
+        { label: 'Project · Feedback-Augmented RT-DETR (+0.99 AP_S)', cat: 'ML / CUDA', run: () => jumpDossier('work-rtdetr') },
+        { label: "Project · Structured I'rāb Reasoning (Arabic NLP)", cat: 'Research', run: () => jumpDossier('work-irab') },
+        { label: 'Project · SellAbroad ($10k MRR · MENA Checkout)', cat: 'Product', run: () => jumpDossier('work-sellabroad') },
+        { label: 'Section · Hackathons & Awards', cat: 'Section', run: () => scrollToId('hackathons') },
+        { label: 'Section · Experience', cat: 'Section', run: () => scrollToId('experience') },
+        { label: 'Section · Education & Stack (RL · Compilers · Agents)', cat: 'Section', run: () => scrollToId('stack') },
+        { label: 'Section · Contact', cat: 'Section', run: () => scrollToId('contact') },
+        { label: 'Action · Toggle Ink (Dark) / Paper (Light) Theme', cat: 'Action', run: () => themeToggle.click() },
+        { label: 'Action · Expand / Collapse All Project Dossiers', cat: 'Action', run: () => toggleAllBtn.click() },
+        { label: 'Action · Copy Primary Email (Gmail)', cat: 'Action', run: () => copyText('saadallah.r.hatem@gmail.com') },
+        { label: 'Action · Copy Academic Email (Bocconi)', cat: 'Action', run: () => copyText('hatem.saadallah@studbocconi.it') },
+        { label: 'Link · Open GitHub (HatemSaadallah)', cat: 'External', run: () => window.open('https://github.com/HatemSaadallah', '_blank', 'noopener,noreferrer') },
+        { label: 'Link · Open LinkedIn', cat: 'External', run: () => window.open('https://www.linkedin.com/in/hatem-r-sadallah/', '_blank', 'noopener,noreferrer') }
+      ];
 
       let filtered = commands;
 
@@ -3143,6 +4932,9 @@
             <span class="cmd-item-cat">${c.cat}</span>
           </button>
         `).join('');
+
+        const activeBtn = cmdList.querySelector('.cmd-item.active');
+        if (activeBtn) activeBtn.scrollIntoView({ block: 'nearest' });
 
         cmdList.querySelectorAll('.cmd-item').forEach(btn => {
           btn.addEventListener('click', () => {
@@ -3180,6 +4972,14 @@
       });
 
       document.addEventListener('keydown', (e) => {
+        if (lightbox.classList.contains('open')) {
+          if (e.key === 'Escape') {
+            e.preventDefault();
+            closeLightbox();
+          }
+          return;
+        }
+
         const inField = ['INPUT', 'TEXTAREA'].includes(document.activeElement?.tagName);
         if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
           e.preventDefault();
@@ -3216,11 +5016,10 @@
         }
       });
 
-      /* ── SCROLL REVEAL ── */
+      /* ── SCROLL REVEAL (Progressive Enhancement) ── */
       const reveals = document.querySelectorAll('.reveal');
-      if (prefersReduced || !('IntersectionObserver' in window)) {
-        reveals.forEach(el => el.classList.add('visible'));
-      } else {
+      if (!prefersReduced && 'IntersectionObserver' in window) {
+        const vh = window.innerHeight || 900;
         const obs = new IntersectionObserver((entries) => {
           entries.forEach(entry => {
             if (entry.isIntersecting) {
@@ -3228,8 +5027,15 @@
               obs.unobserve(entry.target);
             }
           });
-        }, { threshold: 0.06 });
-        reveals.forEach(el => obs.observe(el));
+        }, { threshold: 0.01, rootMargin: '0px 0px -10px 0px' });
+
+        reveals.forEach(el => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top > vh * 0.96) {
+            el.classList.add('will-reveal');
+            obs.observe(el);
+          }
+        });
       }
     })();
   </script>
