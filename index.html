@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="dark light" />
   <meta name="theme-color" id="themeColorMeta" content="#090B0F" />
   <title>Hatem Saadallah — Reinforcement Learning, ML Compilers &amp; Agentic AI</title>
-  <meta name="description" content="Hatem Saadallah — Machine Learning Engineer &amp; Senior Software Engineer specialized in Reinforcement Learning, ML Compilers, and Agentic AI. MSc AI at Bocconi University in Milan. Var Group Hackathon 2026 Winner (quo-captain), Lexsi AI Hackathon 2026 Stage 2 (aemon), hlab, RT-DETR." />
+  <meta name="description" content="Hatem Saadallah — Machine Learning Engineer &amp; Senior Software Engineer specialized in Reinforcement Learning, ML Compilers, and Agentic AI. MSc AI at Bocconi University in Milan. Var Group Hackathon 2026 Winner (quo-captain), Lexsi AI Hackathon 2026 Stage 2 (aemon), hlab, RT-DETR, LPL reproduction." />
   <link rel="canonical" href="https://hatemsaadallah.github.io/HatemSaadallah/" />
 
   <!-- Open Graph / Social Preview -->
@@ -1247,7 +1247,7 @@
       line-height: 1.5;
     }
 
-    /* Visual Tabs (shared across hlab, aemon, rtdetr, irab) */
+    /* Visual Tabs (shared across hlab, aemon, rtdetr, lpl, irab) */
     .visual-tabs {
       display: flex;
       flex-wrap: wrap;
@@ -1390,6 +1390,10 @@
     }
     .mini-bar-fill.cobalt { background: var(--cobalt); }
     .mini-bar-fill.vermilion { background: var(--vermilion); }
+    .ablation-table .cell-note {
+      font-size: 10px;
+      color: var(--muted);
+    }
 
     .aemon-mini-stats {
       display: grid;
@@ -2944,15 +2948,15 @@
             <h2 class="section-title">Specimen <em>ledger.</em></h2>
           </div>
           <p class="section-note">
-            Agentic systems, post-training &amp; architecture studies, hackathon builds, and production infrastructure. Expand any entry for live simulators or ablations.
+            Agentic systems, post-training, architecture &amp; reproduction studies, hackathon builds, and production infrastructure. Expand any entry for live simulators or ablations.
           </p>
         </div>
 
         <div class="work-toolbar reveal">
           <div class="filter-group" role="tablist" aria-label="Filter selected work">
-            <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All (6)</button>
+            <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All (7)</button>
             <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="agents">Agentic AI &amp; RL (3)</button>
-            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="ml">ML &amp; Compilers (4)</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="ml">ML &amp; Compilers (5)</button>
             <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="hackathons">Hackathons (2)</button>
             <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="systems">Production Systems (3)</button>
           </div>
@@ -3429,10 +3433,246 @@
             </div>
           </article>
 
-          <!-- 05 I'RAB ARABIC NLP -->
-          <article class="work-item reveal" id="work-irab" data-cats="ml">
+          <!-- 05 LATENT PREDICTIVE LEARNING (REPRODUCTION & EXTENSION) -->
+          <article class="work-item reveal" id="work-lpl" data-cats="ml">
             <button type="button" class="work-summary work-toggle" aria-expanded="false">
               <span class="work-idx">05</span>
+              <span class="work-head-col">
+                <span class="work-name-row">
+                  <span class="work-name">Latent Predictive Learning</span>
+                  <span class="badge badge-neutral">Comp. Neuroscience · Reproduction</span>
+                </span>
+                <span class="work-sub">Halvagal &amp; Zenke (Nat. Neurosci. 2023) · Reproduction &amp; Extension</span>
+              </span>
+              <span class="work-oneliner">Independent reproduction of a local self-supervised learning rule: 8 reproduction workstreams plus 2 original extensions on Slurm HPC.</span>
+              <span class="work-metric">LL-LPL 59.66% (paper 59.4%)</span>
+              <span class="work-chevron" aria-hidden="true">+</span>
+            </button>
+
+            <div class="work-dossier">
+              <div class="dossier-grid">
+                <div class="dossier-copy">
+                  <p>
+                    An independent reproduction and extension of <em>Latent Predictive Learning</em> (Halvagal &amp; Zenke, <em>Nature Neuroscience</em>, 2023), a local learning rule the authors propose as biologically plausible. Bocconi University Computational Neuroscience study with <strong>Nour Jennane</strong>: <strong>10 experimental workstreams</strong> (8 reproductions + 2 original extensions) run as <strong>130 Slurm jobs</strong>, using 367.4 NVIDIA A100 MIG (4g.40gb) slice-hours plus 556.2 CPU-only core-hours (2,762.9 total core-hours).
+                  </p>
+                  <p>
+                    Single neuron (Fig. 2) and CIFAR-10 Table 1 reproduce as <strong>Strong</strong>; the spiking network (Fig. 5, 7/7 pre-registered criteria across 4/4 seeds), MNIST (Supp. S4) and IT Swap (Fig. 4, under the authors' notebook protocol) as <strong>Sound</strong>; STL-10 and 3D Shapes remain <strong>Exploratory</strong>. On 3D Shapes, LPL's disentanglement (0.518) exceeds raw pixels (0.380) and <code>pred_off</code> (0.212), while its shape linear-readout accuracy (91.33%) trails raw pixels (98.15%).
+                  </p>
+                  <div class="result-callout">
+                    <strong>CIFAR-10 VGG-11 (Table 1, Strong):</strong> layer-local LPL <strong>59.66 ± 0.56%</strong> (paper 59.4 ± 0.4%), end-to-end LPL <strong>69.93 ± 0.31%</strong> (paper 70.4%), supervised end-to-end <strong>87.15 ± 0.11%</strong> (paper 87.1%), contrastive 66.01 ± 0.50% at L8 (paper 67.4%; 75.04% at L6). The study also surfaced a participation-ratio (PR) discrepancy between the authors' published code (~34) and Extended Data Fig. 9c (~14.5).
+                  </div>
+                  <div class="result-callout vermilion">
+                    <strong>Two original extensions.</strong> <strong>(1) STDP metaplasticity phase diagram (post-hoc):</strong> the published parameters (mean 20 Hz, σ² = 0.1) did not produce classic asymmetric STDP; a 56-cell mean-rate × spike-rate-variance sweep maps 4 regimes (13 all-LTP, 25 classic Hebbian, 11 all-LTD, 7 emergent anti-Hebbian at σ² = 100). 10–15 Hz gives textbook biphasic STDP (+0.29 / −0.32), while 20 Hz lies just past a BCM-like phase boundary. <strong>(2) Layer-local VICReg vs. LPL (Exploratory):</strong> re-scored on the exact 10,000-image validation probe, matched LPL reaches <strong>60.18 ± 0.27%</strong> vs. 54.54 ± 0.19% for default-coefficient (25, 25, 1) VICReg at L8 (VICReg peaks at 57.12% at L5): <strong>+5.65 ± 0.46 pp</strong> across all 3 seeds. Default coefficients only, not an exhaustive VICReg sweep.
+                  </div>
+                  <div class="tag-row">
+                    <span class="tag">Self-Supervised Learning</span>
+                    <span class="tag">VGG-11</span>
+                    <span class="tag">Spiking Networks</span>
+                    <span class="tag">STDP</span>
+                    <span class="tag">Slurm</span>
+                    <span class="tag">A100 MIG</span>
+                    <span class="tag">Jupyter</span>
+                  </div>
+                  <div class="link-row">
+                    <a href="https://github.com/HatemSaadallah/latent-predictive-learning-study" target="_blank" rel="noopener noreferrer" class="doc-link">Repository →</a>
+                    <a href="https://github.com/HatemSaadallah/latent-predictive-learning-study/blob/main/research/experiments/results.md" target="_blank" rel="noopener noreferrer" class="doc-link">Results Report →</a>
+                    <a href="https://github.com/HatemSaadallah/latent-predictive-learning-study/blob/main/presentation/lpl_talk.pdf" target="_blank" rel="noopener noreferrer" class="doc-link">Slides (PDF) →</a>
+                    <a href="https://github.com/HatemSaadallah/latent-predictive-learning-study/tree/main/notebooks" target="_blank" rel="noopener noreferrer" class="doc-link">Notebooks →</a>
+                  </div>
+                </div>
+
+                <figure class="figure-box">
+                  <div class="figure-bar">
+                    <span id="lplFigLabel">FIG 5.1 · SCORECARD</span>
+                    <div class="visual-tabs" role="tablist" aria-label="Latent Predictive Learning visual views">
+                      <button type="button" class="visual-tab active" role="tab" aria-selected="true" data-lpl-tab="scorecard">Scorecard</button>
+                      <button type="button" class="visual-tab" role="tab" aria-selected="false" data-lpl-tab="stl10">STL-10</button>
+                      <button type="button" class="visual-tab" role="tab" aria-selected="false" data-lpl-tab="vicreg">VICReg</button>
+                      <button type="button" class="visual-tab" role="tab" aria-selected="false" data-lpl-tab="stdp">STDP</button>
+                      <button type="button" class="visual-tab" role="tab" aria-selected="false" data-lpl-tab="spiking">Spiking</button>
+                    </div>
+                  </div>
+
+                  <div class="tab-pane active" id="lplPaneScorecard">
+                    <div class="ablation-table-wrap">
+                      <table class="ablation-table" aria-label="Latent Predictive Learning reproduction scorecard: published vs reproduced values">
+                        <thead>
+                          <tr>
+                            <th>Workstream</th>
+                            <th>Paper</th>
+                            <th>Reproduced</th>
+                            <th>Verdict</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td><strong>CIFAR-10 · LL-LPL</strong></td>
+                            <td>59.4 ± 0.4</td>
+                            <td>59.66 ± 0.56</td>
+                            <td>Strong</td>
+                          </tr>
+                          <tr>
+                            <td>CIFAR-10 · E2E LPL</td>
+                            <td>70.4</td>
+                            <td>69.93 ± 0.31</td>
+                            <td>Strong</td>
+                          </tr>
+                          <tr>
+                            <td>CIFAR-10 · Supervised</td>
+                            <td>87.1</td>
+                            <td>87.15 ± 0.11</td>
+                            <td>Strong</td>
+                          </tr>
+                          <tr>
+                            <td>CIFAR-10 · Contrastive</td>
+                            <td>67.4</td>
+                            <td>66.01 ± 0.50 (L8)<br /><span class="cell-note">L6 · 75.04</span></td>
+                            <td>Strong</td>
+                          </tr>
+                          <tr>
+                            <td>STL-10 · LPL<br /><span class="cell-note">modified protocol</span></td>
+                            <td>63.2</td>
+                            <td>64.46 ± 0.20</td>
+                            <td>Exploratory</td>
+                          </tr>
+                          <tr>
+                            <td>Spiking · Fig. 5</td>
+                            <td>—</td>
+                            <td>7/7 criteria · 4/4 seeds</td>
+                            <td>Sound</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                      <div class="aemon-mini-stats">
+                        <div class="aemon-mini-stat">
+                          <strong>8 + 2</strong>
+                          <span>Reproductions + extensions</span>
+                        </div>
+                        <div class="aemon-mini-stat">
+                          <strong>130</strong>
+                          <span>Slurm HPC jobs</span>
+                        </div>
+                        <div class="aemon-mini-stat">
+                          <strong>367.4</strong>
+                          <span>A100 MIG slice-h</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="tab-pane" id="lplPaneStl10">
+                    <div class="figure-media light-plate zoomable" data-lightbox-src="https://raw.githubusercontent.com/HatemSaadallah/latent-predictive-learning-study/main/research/experiments/stl10/figures/stl10_summary.png" data-lightbox-caption="LPL STL-10 Fig. 3 ablations (Exploratory, 21/21 runs, 400 epochs, modified 100k-unlabeled / batch-256 / 4k-probe protocol)." data-lightbox-light="true">
+                      <img src="https://raw.githubusercontent.com/HatemSaadallah/latent-predictive-learning-study/main/research/experiments/stl10/figures/stl10_summary.png" alt="STL-10 ablation summary: full LPL vs pred_off, hebb_off and decorr_off" loading="lazy" onerror="this.parentElement.classList.add('img-failed')" />
+                      <span class="zoom-hint">Click to zoom</span>
+                    </div>
+                    <div class="ablation-table-wrap">
+                      <table class="ablation-table" aria-label="STL-10 ablation probe accuracies (modified protocol)">
+                        <thead>
+                          <tr><th>STL-10 Condition</th><th>Acc. (%)</th><th>Outcome</th></tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td><strong>Full LPL</strong></td>
+                            <td>
+                              64.46 ± 0.20
+                              <div class="mini-bar-track"><div class="mini-bar-fill cobalt" style="width:64.46%"></div></div>
+                            </td>
+                            <td>Paper 63.2 · modified protocol</td>
+                          </tr>
+                          <tr>
+                            <td>decorr_off</td>
+                            <td>
+                              19.96
+                              <div class="mini-bar-track"><div class="mini-bar-fill" style="width:19.96%"></div></div>
+                            </td>
+                            <td>PR 1.02 · dimensional collapse</td>
+                          </tr>
+                          <tr>
+                            <td>pred_off</td>
+                            <td>
+                              15.67
+                              <div class="mini-bar-track"><div class="mini-bar-fill" style="width:15.67%"></div></div>
+                            </td>
+                            <td>PR 165.2</td>
+                          </tr>
+                          <tr>
+                            <td>hebb_off</td>
+                            <td>
+                              10.00
+                              <div class="mini-bar-track"><div class="mini-bar-fill" style="width:10%"></div></div>
+                            </td>
+                            <td>Silent</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+
+                  <div class="tab-pane" id="lplPaneVicreg">
+                    <div class="figure-media light-plate zoomable" data-lightbox-src="https://raw.githubusercontent.com/HatemSaadallah/latent-predictive-learning-study/main/research/experiments/table_s2/figures/vicreg_vs_lpl.png" data-lightbox-caption="Extension 2 (Exploratory): default-coefficient (25, 25, 1) layer-local VICReg vs matched LPL on CIFAR-10, re-scored on the exact 10,000-image validation probe. Not an exhaustive VICReg sweep." data-lightbox-light="true">
+                      <img src="https://raw.githubusercontent.com/HatemSaadallah/latent-predictive-learning-study/main/research/experiments/table_s2/figures/vicreg_vs_lpl.png" alt="Layer-local VICReg vs LPL on CIFAR-10 alongside the Table 1 reproduction" loading="lazy" onerror="this.parentElement.classList.add('img-failed')" />
+                      <span class="zoom-hint">Click to zoom</span>
+                    </div>
+                    <div class="ablation-table-wrap">
+                      <div class="aemon-mini-stats" style="margin-top:0;">
+                        <div class="aemon-mini-stat">
+                          <strong>60.18 ± 0.27</strong>
+                          <span>Matched LPL · 10k val probe</span>
+                        </div>
+                        <div class="aemon-mini-stat">
+                          <strong>54.54 ± 0.19</strong>
+                          <span>VICReg L8 · peak 57.12 @ L5</span>
+                        </div>
+                        <div class="aemon-mini-stat">
+                          <strong>+5.65 pp</strong>
+                          <span>± 0.46 · all 3 seeds</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="tab-pane" id="lplPaneStdp">
+                    <div class="figure-media light-plate zoomable" data-lightbox-src="https://raw.githubusercontent.com/HatemSaadallah/latent-predictive-learning-study/main/research/experiments/stdp/runs/stdp-fig6-813941/figures/stdp_phase_diagram.png" data-lightbox-caption="Extension 1 (post-hoc): STDP metaplasticity phase diagram over mean rate × spike-rate variance (56 cells, 4 regimes)." data-lightbox-light="true">
+                      <img src="https://raw.githubusercontent.com/HatemSaadallah/latent-predictive-learning-study/main/research/experiments/stdp/runs/stdp-fig6-813941/figures/stdp_phase_diagram.png" alt="STDP metaplasticity phase diagram across mean firing rate and spike-rate variance" loading="lazy" onerror="this.parentElement.classList.add('img-failed')" />
+                      <span class="zoom-hint">Click to zoom</span>
+                    </div>
+                    <div class="ablation-table-wrap">
+                      <div class="aemon-mini-stats" style="margin-top:0;">
+                        <div class="aemon-mini-stat">
+                          <strong>56 cells</strong>
+                          <span>Rate × variance sweep</span>
+                        </div>
+                        <div class="aemon-mini-stat">
+                          <strong>13·25·11·7</strong>
+                          <span>LTP · Hebb · LTD · anti</span>
+                        </div>
+                        <div class="aemon-mini-stat">
+                          <strong>10–15 Hz</strong>
+                          <span>Biphasic +0.29 / −0.32</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="tab-pane" id="lplPaneSpiking">
+                    <div class="figure-media light-plate zoomable" data-lightbox-src="https://raw.githubusercontent.com/HatemSaadallah/latent-predictive-learning-study/main/research/experiments/spiking/figures/spiking_summary.png" data-lightbox-caption="LPL spiking network (Fig. 5, Sound): 20/20 runs, 7/7 pre-registered criteria supported across 4/4 seeds." data-lightbox-light="true">
+                      <img src="https://raw.githubusercontent.com/HatemSaadallah/latent-predictive-learning-study/main/research/experiments/spiking/figures/spiking_summary.png" alt="Spiking network LPL reproduction summary across 4 seeds" loading="lazy" onerror="this.parentElement.classList.add('img-failed')" />
+                      <span class="zoom-hint">Click to zoom</span>
+                    </div>
+                  </div>
+
+                  <figcaption class="figure-caption" id="lplFigCaption">
+                    Published vs. reproduced values (%, ± as reported). Verdicts are the study's own evidence ratings (Strong / Sound / Exploratory); STL-10 used a modified 100k-unlabeled / batch-256 / 4k-probe protocol, so it is not like-for-like.
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06 I'RAB ARABIC NLP -->
+          <article class="work-item reveal" id="work-irab" data-cats="ml">
+            <button type="button" class="work-summary work-toggle" aria-expanded="false">
+              <span class="work-idx">06</span>
               <span class="work-head-col">
                 <span class="work-name-row">
                   <span class="work-name">Structured I'rāb Reasoning</span>
@@ -3542,10 +3782,10 @@
             </div>
           </article>
 
-          <!-- 06 SELLABROAD -->
+          <!-- 07 SELLABROAD -->
           <article class="work-item reveal" id="work-sellabroad" data-cats="systems">
             <button type="button" class="work-summary work-toggle" aria-expanded="false">
-              <span class="work-idx">06</span>
+              <span class="work-idx">07</span>
               <span class="work-head-col">
                 <span class="work-name-row">
                   <span class="work-name">SellAbroad</span>
@@ -4670,6 +4910,57 @@
         updateGateSim();
       }
 
+      /* ── LATENT PREDICTIVE LEARNING: SCORECARD & FIGURE TABS ── */
+      const lplViews = {
+        scorecard: {
+          label: 'FIG 5.1 · SCORECARD',
+          caption: "Published vs. reproduced values (%, ± as reported). Verdicts are the study's own evidence ratings (Strong / Sound / Exploratory); STL-10 used a modified 100k-unlabeled / batch-256 / 4k-probe protocol, so it is not like-for-like."
+        },
+        stl10: {
+          label: 'FIG 5.2 · STL-10 ABLATIONS',
+          caption: 'STL-10 Fig. 3 ablations (Exploratory, 21/21 runs, 400 epochs): removing decorrelation collapses the representation (PR 1.02); removing the Hebbian term leaves it silent.'
+        },
+        vicreg: {
+          label: 'FIG 5.3 · VICREG VS LPL',
+          caption: 'Extension 2 (Exploratory): default-coefficient (25, 25, 1) layer-local VICReg vs. matched LPL, re-scored on the exact 10,000-image validation probe. Not an exhaustive VICReg sweep.'
+        },
+        stdp: {
+          label: 'FIG 5.4 · STDP PHASE DIAGRAM',
+          caption: 'Extension 1 (post-hoc): 10–15 Hz yields textbook biphasic STDP; the published 20 Hz setting lies just past a BCM-like phase boundary. 7 anti-Hebbian cells emerge at σ² = 100.'
+        },
+        spiking: {
+          label: 'FIG 5.5 · SPIKING NETWORK',
+          caption: 'Spiking network (Fig. 5, Sound): 20/20 runs, 7/7 pre-registered criteria supported across 4/4 seeds.'
+        }
+      };
+      const lplTabs = document.querySelectorAll('[data-lpl-tab]');
+      const lplPanes = {
+        scorecard: document.getElementById('lplPaneScorecard'),
+        stl10: document.getElementById('lplPaneStl10'),
+        vicreg: document.getElementById('lplPaneVicreg'),
+        stdp: document.getElementById('lplPaneStdp'),
+        spiking: document.getElementById('lplPaneSpiking')
+      };
+      const lplFigLabel = document.getElementById('lplFigLabel');
+      const lplFigCaption = document.getElementById('lplFigCaption');
+      lplTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const key = tab.getAttribute('data-lpl-tab');
+          const view = lplViews[key];
+          if (!view) return;
+          lplTabs.forEach(t => {
+            const active = t === tab;
+            t.classList.toggle('active', active);
+            t.setAttribute('aria-selected', String(active));
+          });
+          Object.entries(lplPanes).forEach(([k, pane]) => {
+            if (pane) pane.classList.toggle('active', k === key);
+          });
+          if (lplFigLabel) lplFigLabel.textContent = view.label;
+          if (lplFigCaption) lplFigCaption.textContent = view.caption;
+        });
+      });
+
       /* ── INTERACTIVE ARABIC I'RAB STEPPER + CROSS-REGISTER TABS ── */
       const irabViewTabs = document.querySelectorAll('[data-irab-view]');
       const irabViewPanes = {
@@ -4898,6 +5189,7 @@
         { label: 'Project · aemon (Lexsi AI Hackathon Stage 2)', cat: 'Agentic AI', run: () => jumpDossier('work-aemon') },
         { label: 'Project · quo-captain (Var Group Hackathon Winner)', cat: 'Hackathon', run: () => jumpDossier('work-quo-captain') },
         { label: 'Project · Feedback-Augmented RT-DETR (+0.99 AP_S)', cat: 'ML / CUDA', run: () => jumpDossier('work-rtdetr') },
+        { label: 'Project · Latent Predictive Learning (Halvagal & Zenke reproduction)', cat: 'Research', run: () => jumpDossier('work-lpl') },
         { label: "Project · Structured I'rāb Reasoning (Arabic NLP)", cat: 'Research', run: () => jumpDossier('work-irab') },
         { label: 'Project · SellAbroad ($10k MRR · MENA Checkout)', cat: 'Product', run: () => jumpDossier('work-sellabroad') },
         { label: 'Section · Hackathons & Awards', cat: 'Section', run: () => scrollToId('hackathons') },

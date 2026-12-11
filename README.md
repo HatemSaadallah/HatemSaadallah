@@ -144,6 +144,38 @@
 <table>
   <tr>
     <td width="55%" valign="top">
+      <h4>🧠 <a href="https://github.com/HatemSaadallah/latent-predictive-learning-study">Latent Predictive Learning: reproducing Halvagal &amp; Zenke (2023)</a></h4>
+      <p><sub>Computational Neuroscience · Self-Supervised Learning · Reproduction &amp; Extension</sub></p>
+      <p>
+        An independent reproduction and extension of <em>Latent Predictive Learning</em> (Halvagal &amp; Zenke, <em>Nature Neuroscience</em>, 2023), a local learning rule the authors propose as biologically plausible. A Bocconi Computational Neuroscience study with Nour Jennane: <strong>10 workstreams</strong> (8 reproductions + 2 original extensions) across <strong>130 Slurm jobs</strong>, using 367.4 A100 MIG (4g.40gb) slice-hours + 556.2 CPU-only core-hours.
+      </p>
+      <p>
+        <strong>Reproduction (CIFAR-10 VGG-11, Table 1, Strong):</strong> layer-local LPL <strong>59.66 ± 0.56%</strong> (paper 59.4 ± 0.4%), end-to-end LPL <strong>69.93 ± 0.31%</strong> (paper 70.4%), supervised <strong>87.15 ± 0.11%</strong> (paper 87.1%). Spiking network (Fig. 5, Sound): <strong>7/7</strong> pre-registered criteria supported across 4/4 seeds.
+      </p>
+      <p>
+        <strong>Two original extensions:</strong> a post-hoc <strong>STDP metaplasticity phase diagram</strong> (56-cell rate × variance sweep, 4 regimes) showing 10–15 Hz yields textbook biphasic STDP while the published 20 Hz lies just past a BCM-like boundary; and an exploratory <strong>layer-local VICReg vs. LPL</strong> comparison where matched LPL leads default-coefficient VICReg by <strong>+5.65 ± 0.46 pp</strong> at L8 across 3 seeds (VICReg peaks at 57.12% at L5; not an exhaustive VICReg sweep).
+      </p>
+      <p>
+        <em>Self-Supervised Learning · VGG-11 · Spiking Networks · STDP · Slurm · A100 MIG · Jupyter</em>
+      </p>
+      <p>
+        <a href="https://github.com/HatemSaadallah/latent-predictive-learning-study">📦 Repo</a> &nbsp;·&nbsp;
+        <a href="https://github.com/HatemSaadallah/latent-predictive-learning-study/blob/main/research/experiments/results.md">📊 Results report</a> &nbsp;·&nbsp;
+        <a href="https://github.com/HatemSaadallah/latent-predictive-learning-study/blob/main/presentation/lpl_talk.pdf">🎤 Slides</a> &nbsp;·&nbsp;
+        <a href="https://github.com/HatemSaadallah/latent-predictive-learning-study/tree/main/notebooks">📓 Notebooks</a>
+      </p>
+    </td>
+    <td width="45%" valign="top">
+      <a href="https://github.com/HatemSaadallah/latent-predictive-learning-study">
+        <img src="https://raw.githubusercontent.com/HatemSaadallah/latent-predictive-learning-study/main/research/experiments/table_s2/figures/vicreg_vs_lpl.png" alt="CIFAR-10 Table 1 reproduction and exploratory layer-local VICReg (default coefficients) vs LPL comparison" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="55%" valign="top">
       <h4>🔤 <a href="https://github.com/HatemSaadallah/structured-irab-reasoning">Structured I'rāb Reasoning &amp; Arabic Diacritization</a></h4>
       <p><sub>Arabic NLP · Multi-task Learning · Cross-Register Audit</sub></p>
       <p>
@@ -238,6 +270,7 @@
 - 🎯 **Reinforcement learning & post-training** — sequential decision-making, multi-turn policy & trajectory optimization (`RL`, `GRPO`, `DPO`), non-gameable mechanical verifiers, and credit assignment over tool-using rollouts.
 - ⚙️ **ML compilers, GPU kernels & runtimes** — graph capture and compiler IR lowering (`torch.compile` / TorchInductor, `MLIR`, `LLVM`, `ONNX`), operator fusion & custom `CUDA` / `Triton` kernels, A100 profiling, and quantized C++/Rust inference (`llama.cpp` GGUF).
 - 🤖 **Agentic AI & checked research workflows** — building [hlab](https://github.com/HatemSaadallah/hlab) (a Rust/Tauri studio where coding agents plan, run, and verify ML studies through mechanical gates) and [aemon](https://github.com/HatemSaadallah/aemon) (distilling auditable investigative agents into small open models with guarded tools).
+- 🧠 **Biologically plausible learning rules** — independent reproduction & extension of Latent Predictive Learning ([LPL](https://github.com/HatemSaadallah/latent-predictive-learning-study)) across CIFAR-10, STL-10, spiking networks, and STDP.
 - 🔬 **Vision & cross-register reasoning** — small-object transformer feedback refinement ([RT-DETR](https://github.com/HatemSaadallah/feedback-augmented-rtdetr)) and structured cross-register grammatical evaluation ([I'rāb](https://github.com/HatemSaadallah/structured-irab-reasoning)).
 
 ---
