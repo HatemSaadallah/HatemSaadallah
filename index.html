@@ -2954,11 +2954,11 @@
 
         <div class="work-toolbar reveal">
           <div class="filter-group" role="tablist" aria-label="Filter selected work">
-            <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All (7)</button>
-            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="agents">Agentic AI &amp; RL (3)</button>
-            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="ml">ML &amp; Compilers (5)</button>
+            <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All (8)</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="agents">Agentic AI &amp; RL (4)</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="ml">ML &amp; Compilers (6)</button>
             <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="hackathons">Hackathons (2)</button>
-            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="systems">Production Systems (3)</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="systems">Production Systems (4)</button>
           </div>
           <button type="button" class="expand-all-btn" id="toggleAllDossiers">Expand all dossiers</button>
         </div>
@@ -3782,10 +3782,152 @@
             </div>
           </article>
 
-          <!-- 07 SELLABROAD -->
-          <article class="work-item reveal" id="work-sellabroad" data-cats="systems">
+          <!-- 07 TONJ AI -->
+          <article class="work-item reveal" id="work-tonj-ai" data-cats="agents ml systems">
             <button type="button" class="work-summary work-toggle" aria-expanded="false">
               <span class="work-idx">07</span>
+              <span class="work-head-col">
+                <span class="work-name-row">
+                  <span class="work-name">Tonj AI</span>
+                  <span class="badge badge-cobalt">Imperfect-Info RL · Rust Systems</span>
+                </span>
+                <span class="work-sub">Determinized ISMCTS · State–Action Actor–Critic · Authoritative Rust Server</span>
+              </span>
+              <span class="work-oneliner">Real-time two-player Levantine card game with per-viewer projection, Elo matchmaking, and an A100-trained neural prior for ISMCTS.</span>
+              <span class="work-metric">96.3% Val Acc · 56% vs Heuristic</span>
+              <span class="work-chevron" aria-hidden="true">+</span>
+            </button>
+
+            <div class="work-dossier">
+              <div class="dossier-grid">
+                <div class="dossier-copy">
+                  <p>
+                    Full-stack multiplayer engine for <strong>Tonj</strong> (Russian Bank / Crapette), a 104-card imperfect-information game with variable-length combo turns and automatic <em>Tonj</em> penalties. A pure Rust domain layer and single-writer Axum/Tokio <code>MatchActor</code> own every match, projecting only visible state per viewer so buried reserves and face-down hands never leave the server.
+                  </p>
+                  <p>
+                    Built with an expanding-window <strong>Elo matchmaking queue</strong> (<code>±100 + 50/10s</code> up to <code>±500</code>, 6 rank tiers from <em>Novice</em> to <em>Sultan</em>, idempotent settlement), 4 profile-saved Levantine parlour themes, PvP-only WebSocket chat and quick reactions, humanized Arab AI opponents with circular SVG crests, and runtime-synthesized Web Audio SFX.
+                  </p>
+                  <div class="result-callout">
+                    <strong>A100 training &amp; paired evaluation:</strong> Fixed self-play livelocks (0% → <strong>99.9%</strong> completion across 8,000 games, <strong>2.17M</strong> non-forced decision positions) and trained a permutation-invariant state–action actor–critic on an NVIDIA A100 MIG. Behavioral cloning reaches <strong>96.3%</strong> game-split validation accuracy and beats the heuristic <strong>56.0% (56–44)</strong> on 100 paired duplicate-deal games in pure policy-only mode.
+                  </div>
+                  <div class="result-callout vermilion">
+                    <strong>RL finding:</strong> Pure latest-vs-latest tempered PPO self-play edges BC in mirror play (<strong>51–48</strong>) but drifts against the reserve-first heuristic (<strong>40–60</strong>) without a mixed opponent pool and KL anchor — so the promotion gate automatically retains the BC checkpoint for ISMCTS root priors.
+                  </div>
+                  <div class="tag-row">
+                    <span class="tag">Rust / Axum / Tokio</span>
+                    <span class="tag">PyTorch</span>
+                    <span class="tag">ISMCTS</span>
+                    <span class="tag">BC + PPO</span>
+                    <span class="tag">FastAPI</span>
+                    <span class="tag">React 19 / TS</span>
+                    <span class="tag">MongoDB</span>
+                    <span class="tag">Web Audio API</span>
+                  </div>
+                  <div class="link-row">
+                    <a href="https://github.com/HatemSaadallah/tonj-ai" target="_blank" rel="noopener noreferrer" class="doc-link">Repository →</a>
+                    <a href="https://github.com/HatemSaadallah/tonj-ai#ai-architecture--training-methodology" target="_blank" rel="noopener noreferrer" class="doc-link">Training &amp; Math Write-up →</a>
+                    <a href="https://github.com/HatemSaadallah/tonj-ai/blob/main/RULES.md" target="_blank" rel="noopener noreferrer" class="doc-link">Rules Specification →</a>
+                  </div>
+                </div>
+
+                <figure class="figure-box">
+                  <div class="figure-bar">
+                    <span id="tonjFigLabel">FIG 7.1 · A100 PAIRED EVALUATION</span>
+                    <div class="visual-tabs" role="tablist" aria-label="Tonj AI visual views">
+                      <button type="button" class="visual-tab active" role="tab" aria-selected="true" data-tonj-tab="scorecard">Scorecard</button>
+                      <button type="button" class="visual-tab" role="tab" aria-selected="false" data-tonj-tab="gameplay">Gameplay</button>
+                      <button type="button" class="visual-tab" role="tab" aria-selected="false" data-tonj-tab="lobby">Lobby &amp; Elo</button>
+                      <button type="button" class="visual-tab" role="tab" aria-selected="false" data-tonj-tab="pvp">PvP &amp; Themes</button>
+                    </div>
+                  </div>
+
+                  <div class="tab-pane active" id="tonjPaneScorecard">
+                    <div class="ablation-table-wrap">
+                      <table class="ablation-table" aria-label="Tonj AI 100-game paired duplicate-deal evaluation on A100">
+                        <thead>
+                          <tr>
+                            <th>Matchup (100 paired deals)</th>
+                            <th>Win Rate</th>
+                            <th>Takeaway</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td><strong>BC (greedy) vs Heuristic</strong></td>
+                            <td>
+                              56.0% (56–44)
+                              <div class="mini-bar-track"><div class="mini-bar-fill cobalt" style="width:56%"></div></div>
+                            </td>
+                            <td>Selected as ISMCTS prior</td>
+                          </tr>
+                          <tr>
+                            <td>PPO (greedy) vs BC (greedy)</td>
+                            <td>
+                              51.0% (51–48)
+                              <div class="mini-bar-track"><div class="mini-bar-fill cobalt" style="width:51%"></div></div>
+                            </td>
+                            <td>Mirror edge · 1 unfinished</td>
+                          </tr>
+                          <tr>
+                            <td>PPO (greedy) vs Heuristic</td>
+                            <td>
+                              40.0% (40–60)
+                              <div class="mini-bar-track"><div class="mini-bar-fill" style="width:40%"></div></div>
+                            </td>
+                            <td>Unanchored self-play drift</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                      <div class="aemon-mini-stats">
+                        <div class="aemon-mini-stat">
+                          <strong>2.17M</strong>
+                          <span>Training positions</span>
+                        </div>
+                        <div class="aemon-mini-stat">
+                          <strong>96.3%</strong>
+                          <span>Val policy acc (BC)</span>
+                        </div>
+                        <div class="aemon-mini-stat">
+                          <strong>244</strong>
+                          <span>Rust + Python tests</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="tab-pane" id="tonjPaneGameplay">
+                    <div class="figure-media zoomable" data-lightbox-src="https://raw.githubusercontent.com/HatemSaadallah/tonj-ai/main/docs/screenshots/match-velvet-ai.png" data-lightbox-caption="Tonj AI live PvAI table on Velvet &amp; Brass felt against a humanized Arab AI opponent with Jawaker-style crests, Elo pills, and circular turn timer.">
+                      <img src="https://raw.githubusercontent.com/HatemSaadallah/tonj-ai/main/docs/screenshots/match-velvet-ai.png" alt="Tonj AI live match table on Velvet and Brass felt against Hard AI opponent Omar" loading="lazy" onerror="this.parentElement.classList.add('img-failed')" />
+                      <span class="zoom-hint">Click to zoom</span>
+                    </div>
+                  </div>
+
+                  <div class="tab-pane" id="tonjPaneLobby">
+                    <div class="figure-media zoomable" data-lightbox-src="https://raw.githubusercontent.com/HatemSaadallah/tonj-ai/main/docs/screenshots/lobby-velvet.png" data-lightbox-caption="Levantine card parlour lobby with Ranked Elo Matchmaking, Private Invite Tables, AI Challenge, and Leaderboard.">
+                      <img src="https://raw.githubusercontent.com/HatemSaadallah/tonj-ai/main/docs/screenshots/lobby-velvet.png" alt="Tonj AI lobby showing Ranked Match, Private Table, Challenge AI, and Elo rank badge" loading="lazy" onerror="this.parentElement.classList.add('img-failed')" />
+                      <span class="zoom-hint">Click to zoom</span>
+                    </div>
+                  </div>
+
+                  <div class="tab-pane" id="tonjPanePvp">
+                    <div class="figure-media zoomable" data-lightbox-src="https://raw.githubusercontent.com/HatemSaadallah/tonj-ai/main/docs/screenshots/match-pvp-midnight.png" data-lightbox-caption="Midnight Royal parlour theme during a live ranked PvP match with the slide-out WebSocket chat drawer and quick phrases.">
+                      <img src="https://raw.githubusercontent.com/HatemSaadallah/tonj-ai/main/docs/screenshots/match-pvp-midnight.png" alt="Tonj AI PvP match on Midnight Royal theme with live table chat drawer open" loading="lazy" onerror="this.parentElement.classList.add('img-failed')" />
+                      <span class="zoom-hint">Click to zoom</span>
+                    </div>
+                  </div>
+
+                  <figcaption class="figure-caption" id="tonjFigCaption">
+                    Paired duplicate-deal evaluation (50 deals × 2 seat swaps to cancel first-player advantage). Automated gate retains the 56.0% BC checkpoint over drifted unanchored PPO.
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <!-- 08 SELLABROAD -->
+          <article class="work-item reveal" id="work-sellabroad" data-cats="systems">
+            <button type="button" class="work-summary work-toggle" aria-expanded="false">
+              <span class="work-idx">08</span>
               <span class="work-head-col">
                 <span class="work-name-row">
                   <span class="work-name">SellAbroad</span>
@@ -4961,6 +5103,52 @@
         });
       });
 
+      /* ── TONJ AI: EVALUATION SCORECARD & LIVE SCREENSHOT TABS ── */
+      const tonjViews = {
+        scorecard: {
+          label: 'FIG 7.1 · A100 PAIRED EVALUATION',
+          caption: 'Paired duplicate-deal evaluation (50 deals × 2 seat swaps to cancel first-player advantage). Automated gate retains the 56.0% BC checkpoint over drifted unanchored PPO.'
+        },
+        gameplay: {
+          label: 'FIG 7.2 · LIVE MATCH & AI',
+          caption: 'Velvet & Brass tabletop against a humanized Arab AI opponent (Hard · 1400 Elo) with Jawaker-style crests, circular turn timer, and instant drag-and-drop.'
+        },
+        lobby: {
+          label: 'FIG 7.3 · RANKED LOBBY',
+          caption: 'Parlour lobby with expanding-window Ranked Matchmaking (±100 → ±500 Elo), Private Invite Tables, AI Difficulty selector, and Elo Leaderboard.'
+        },
+        pvp: {
+          label: 'FIG 7.4 · PVP CHAT & THEMES',
+          caption: 'Midnight Royal theme (one of four profile-saved parlour themes) in a live ranked PvP match with rate-limited WebSocket chat and quick reactions.'
+        }
+      };
+      const tonjTabs = document.querySelectorAll('[data-tonj-tab]');
+      const tonjPanes = {
+        scorecard: document.getElementById('tonjPaneScorecard'),
+        gameplay: document.getElementById('tonjPaneGameplay'),
+        lobby: document.getElementById('tonjPaneLobby'),
+        pvp: document.getElementById('tonjPanePvp')
+      };
+      const tonjFigLabel = document.getElementById('tonjFigLabel');
+      const tonjFigCaption = document.getElementById('tonjFigCaption');
+      tonjTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const key = tab.getAttribute('data-tonj-tab');
+          const view = tonjViews[key];
+          if (!view) return;
+          tonjTabs.forEach(t => {
+            const active = t === tab;
+            t.classList.toggle('active', active);
+            t.setAttribute('aria-selected', String(active));
+          });
+          Object.entries(tonjPanes).forEach(([k, pane]) => {
+            if (pane) pane.classList.toggle('active', k === key);
+          });
+          if (tonjFigLabel) tonjFigLabel.textContent = view.label;
+          if (tonjFigCaption) tonjFigCaption.textContent = view.caption;
+        });
+      });
+
       /* ── INTERACTIVE ARABIC I'RAB STEPPER + CROSS-REGISTER TABS ── */
       const irabViewTabs = document.querySelectorAll('[data-irab-view]');
       const irabViewPanes = {
@@ -5191,6 +5379,7 @@
         { label: 'Project · Feedback-Augmented RT-DETR (+0.99 AP_S)', cat: 'ML / CUDA', run: () => jumpDossier('work-rtdetr') },
         { label: 'Project · Latent Predictive Learning (Halvagal & Zenke reproduction)', cat: 'Research', run: () => jumpDossier('work-lpl') },
         { label: "Project · Structured I'rāb Reasoning (Arabic NLP)", cat: 'Research', run: () => jumpDossier('work-irab') },
+        { label: 'Project · Tonj AI (Imperfect-Info RL · ISMCTS · Rust)', cat: 'RL / Systems', run: () => jumpDossier('work-tonj-ai') },
         { label: 'Project · SellAbroad ($10k MRR · MENA Checkout)', cat: 'Product', run: () => jumpDossier('work-sellabroad') },
         { label: 'Section · Hackathons & Awards', cat: 'Section', run: () => scrollToId('hackathons') },
         { label: 'Section · Experience', cat: 'Section', run: () => scrollToId('experience') },

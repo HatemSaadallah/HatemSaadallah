@@ -176,6 +176,33 @@
 <table>
   <tr>
     <td width="55%" valign="top">
+      <h4>🃏 <a href="https://github.com/HatemSaadallah/tonj-ai">Tonj AI: multiplayer Levantine card engine &amp; imperfect-information RL</a></h4>
+      <p><sub>Reinforcement Learning · Determinized ISMCTS · Authoritative Rust Systems</sub></p>
+      <p>
+        Real-time two-player <strong>Tonj</strong> (Russian Bank / Crapette) built end-to-end: a pure Rust domain engine and single-writer Axum/Tokio <code>MatchActor</code> server with per-viewer hidden-card projection, expanding-window Elo matchmaking &amp; leaderboard, 4 profile-saved parlour themes, PvP chat/reactions, and a React 19 + TypeScript SPA with synthesized Web Audio SFX.
+      </p>
+      <p>
+        <strong>Imperfect-information AI (NVIDIA A100 MIG):</strong> Determinized ISMCTS paired with a permutation-invariant PyTorch state–action actor–critic trained on <strong>2.17M positions</strong> from 8,000 cycle-free self-play games (0% → <strong>99.9%</strong> completion). Behavioral cloning reaches <strong>96.3%</strong> validation policy accuracy and beats the heuristic <strong>56.0% (56–44)</strong> on 100 paired duplicate-deal games in pure policy-only mode, while unanchored PPO self-play drifts against the heuristic (<strong>40–60</strong>) despite edging BC in mirror play (<strong>51–48</strong>).
+      </p>
+      <p>
+        <em>Rust (Axum / Tokio) · PyTorch · ISMCTS · PPO / BC · FastAPI · React 19 · TypeScript · MongoDB · Docker</em>
+      </p>
+      <p>
+        <a href="https://github.com/HatemSaadallah/tonj-ai">📦 Repo</a> &nbsp;·&nbsp;
+        <a href="https://hatemsaadallah.github.io/HatemSaadallah/#work-tonj-ai">🃏 Portfolio Dossier</a>
+      </p>
+    </td>
+    <td width="45%" valign="top">
+      <a href="https://github.com/HatemSaadallah/tonj-ai">
+        <img src="https://raw.githubusercontent.com/HatemSaadallah/tonj-ai/main/docs/screenshots/match-velvet-ai.png" alt="Tonj AI: Velvet and Brass Levantine card parlour live match against humanized AI opponent" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="55%" valign="top">
       <h4>🔤 <a href="https://github.com/HatemSaadallah/structured-irab-reasoning">Structured I'rāb Reasoning &amp; Arabic Diacritization</a></h4>
       <p><sub>Arabic NLP · Multi-task Learning · Cross-Register Audit</sub></p>
       <p>
@@ -267,7 +294,7 @@
 
 ### 🎯 What I'm working on
 
-- 🎯 **Reinforcement learning & post-training** — sequential decision-making, multi-turn policy & trajectory optimization (`RL`, `GRPO`, `DPO`), non-gameable mechanical verifiers, and credit assignment over tool-using rollouts.
+- 🎯 **Reinforcement learning & post-training** — sequential decision-making, multi-turn policy & trajectory optimization (`RL`, `GRPO`, `DPO`, `PPO`), non-gameable mechanical verifiers, and imperfect-information game search ([Tonj AI](https://github.com/HatemSaadallah/tonj-ai)).
 - ⚙️ **ML compilers, GPU kernels & runtimes** — graph capture and compiler IR lowering (`torch.compile` / TorchInductor, `MLIR`, `LLVM`, `ONNX`), operator fusion & custom `CUDA` / `Triton` kernels, A100 profiling, and quantized C++/Rust inference (`llama.cpp` GGUF).
 - 🤖 **Agentic AI & checked research workflows** — building [hlab](https://github.com/HatemSaadallah/hlab) (a Rust/Tauri studio where coding agents plan, run, and verify ML studies through mechanical gates) and [aemon](https://github.com/HatemSaadallah/aemon) (distilling auditable investigative agents into small open models with guarded tools).
 - 🧠 **Biologically plausible learning rules** — independent reproduction & extension of Latent Predictive Learning ([LPL](https://github.com/HatemSaadallah/latent-predictive-learning-study)) across CIFAR-10, STL-10, spiking networks, and STDP.
